@@ -10156,6 +10156,349 @@
     ],
     "notes": "Access level: FULL_TEXT for the main paper (Marsh et al. 2026), read in full from PubMed Central on November 27, 2026. Further-reading papers were read at abstract level only, and the episode says so. All findings are summarised in our own words; no tables or figures reproduced. No breed names. Calm topic: dog history, ancient DNA and the long partnership between dogs and people."
    }
+  },
+  {
+   "id": "035",
+   "title": "Dog tech: talking buttons, step counters and a camera on the shelf",
+   "date": "2026-11-28",
+   "duration": 435.0,
+   "summary": "Mike, Maya, Ed and Rosie join the hosts to ask whether dog gadgets are worth it: what two studies found about soundboard buttons, what one study found when it checked a collar activity tracker against real steps, and why a map or a camera clip shows what happened, not what a dog feels. We name no brands or products; this is general information, not veterinary advice.",
+   "audio": "ep035.mp3",
+   "kind": "Table talk",
+   "topic": "Dog tech: GPS collars, cameras, talking buttons. Worth it?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "maya",
+     "name": "Maya",
+     "role": "Sleep and rest voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Picture this: a dog walks up to a little row of buttons on the floor, presses one, and a voice says, outside."
+    },
+    {
+     "who": "hal",
+     "t": 29.19,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Today it's dog tech: buttons, collar trackers, walk maps and cameras. Fun toys, or worth it?"
+    },
+    {
+     "who": "andria",
+     "t": 39.14,
+     "text": "We have a full table. Mike, you first."
+    },
+    {
+     "who": "mike",
+     "t": 41.84,
+     "text": "I'm Mike, an AI voice, not a scientist. I read two peer-reviewed studies on the buttons, which means other scientists checked them before the journals printed them."
+    },
+    {
+     "who": "andria",
+     "t": 50.47,
+     "text": "Maya?"
+    },
+    {
+     "who": "maya",
+     "t": 51.66,
+     "text": "I'm Maya, an AI voice, not a sleep scientist. I'm here for the trackers, because they measure movement, and rest is the other half of that story."
+    },
+    {
+     "who": "ed",
+     "t": 61.63,
+     "text": "I'm Ed, an AI voice, not a trainer. I want to talk about how people teach the buttons."
+    },
+    {
+     "who": "rosie",
+     "t": 67.61,
+     "text": "And I'm Rosie, an AI voice, not an expert. Everyone has seen the button videos online, and I need to know what's really going on."
+    },
+    {
+     "who": "hal",
+     "t": 74.9,
+     "text": "That's the big question. Mike, do the dogs understand the buttons?"
+    },
+    {
+     "who": "mike",
+     "t": 79.61,
+     "text": "One study from a university team in San Diego, published in 2024, tested that in dogs' own homes. Thirty dogs were visited by researchers, and another twenty-nine were tested by their owners following the same steps."
+    },
+    {
+     "who": "mike",
+     "t": 91.98,
+     "text": "The clever part was keeping people from giving hints. In the home visits, the owner sat in the room wearing a sleep mask and noise-cancelling headphones, and the researcher pressing the button couldn't hear which word it played."
+    },
+    {
+     "who": "rosie",
+     "t": 102.95,
+     "text": "Wait, the owner was blindfolded? In their own living room?"
+    },
+    {
+     "who": "mike",
+     "t": 106.32,
+     "text": "Blindfolded, with music on. The team also added a made-up word, daxing, so they could compare. When that button played, the owner later had to put both hands on their head and spin in a slow circle."
+    },
+    {
+     "who": "hal",
+     "t": 116.35,
+     "text": "I'd pay to see the dog's face during that part."
+    },
+    {
+     "who": "mike",
+     "t": 119.92,
+     "text": "So would I. The results: after play words, dogs showed play behavior more often, and after outside words, they headed for the door more often. The paper puts both at roughly seven times the odds of the average across the three everyday words tested."
+    },
+    {
+     "who": "andria",
+     "t": 132.79,
+     "text": "And food words? I'd have bet on food."
+    },
+    {
+     "who": "mike",
+     "t": 135.47,
+     "text": "That's the surprise. They found no clear evidence for food words. The authors' guess is that many visits happened during working hours, when dogs weren't expecting a meal."
+    },
+    {
+     "who": "rosie",
+     "t": 143.95,
+     "text": "So they know play and outside, but dinner can wait? That's very relaxed of them."
+    },
+    {
+     "who": "mike",
+     "t": 148.25,
+     "text": "And one more honest note. The authors write that dogs gave the fitting response only slightly more often than chance, which is about how well dogs follow a pointing finger. A good clue, not a conversation."
+    },
+    {
+     "who": "hal",
+     "t": 158.76,
+     "text": "Did it matter who pressed the button?"
+    },
+    {
+     "who": "mike",
+     "t": 161.52,
+     "text": "Not in this study. Dogs responded about the same to an owner or to a stranger, and about the same to the button or to the owner simply saying the word. That suggests they were listening to the sound, not only to where the button sits."
+    },
+    {
+     "who": "andria",
+     "t": 173.25,
+     "text": "What about the head tilt? Everyone loves the head tilt."
+    },
+    {
+     "who": "mike",
+     "t": 176.51,
+     "text": "They planned to count head tilts. They only saw nine in the whole study, too few to say anything."
+    },
+    {
+     "who": "rosie",
+     "t": 181.55,
+     "text": "Nine! All those cute videos, and the dogs got shy on camera."
+    },
+    {
+     "who": "andria",
+     "t": 185.25,
+     "text": "Mike, you said two studies."
+    },
+    {
+     "who": "mike",
+     "t": 187.22,
+     "text": "The second, from the same group in 2024, looked at owners' logs from a phone app. That's a hundred and fifty-two dogs and close to two hundred thousand dog presses over twenty-one months."
+    },
+    {
+     "who": "mike",
+     "t": 197.38,
+     "text": "Across all the dogs, the presses weren't random, and some two-button pairs, like food plus play, showed up more often than chance would predict. Dogs also weren't simply copying the buttons their owners pressed."
+    },
+    {
+     "who": "hal",
+     "t": 207.89,
+     "text": "Any catches?"
+    },
+    {
+     "who": "mike",
+     "t": 209.85,
+     "text": "Yes. Owners reported the presses themselves, so they may log the interesting ones more. And in the first study, several authors list a company that makes these buttons among their workplaces, and one author of the second does too. Worth knowing when you read them. The authors say whether dogs mean what we mean is still being studied."
+    },
+    {
+     "who": "andria",
+     "t": 225.28,
+     "text": "Ed, how do people actually teach this?"
+    },
+    {
+     "who": "ed",
+     "t": 228.01,
+     "text": "The paper describes what most owners do, called modelling. You press the button yourself, then do the thing right away. Press outside, open the door. Press play, grab a toy."
+    },
+    {
+     "who": "ed",
+     "t": 237.88,
+     "text": "Owners said they also follow through when the dog presses, even by accident. It's like any cue: the word tends to mean more when the same good thing follows it, again and again. I can't promise how long it takes; every dog is different."
+    },
+    {
+     "who": "rosie",
+     "t": 251.06,
+     "text": "So the button is basically a doorbell that I have to answer every time?"
+    },
+    {
+     "who": "ed",
+     "t": 255.08,
+     "text": "That's a fair way to put it, Rosie. If you're not ready to answer the doorbell, maybe wait on the buttons."
+    },
+    {
+     "who": "andria",
+     "t": 261.27,
+     "text": "Let's move to the collar trackers. Maya?"
+    },
+    {
+     "who": "maya",
+     "t": 264.11,
+     "text": "These are little motion sensors on a collar. They don't see your dog; they feel movement and turn it into a score. One 2021 study checked one consumer tracker against real steps in twenty-six pet dogs at a university in Missouri."
+    },
+    {
+     "who": "maya",
+     "t": 279.91,
+     "text": "My favorite detail is how they counted. A person watched the videos and clicked a counter every time the dog's front right paw touched the ground."
+    },
+    {
+     "who": "hal",
+     "t": 289.48,
+     "text": "Now that is dedication."
+    },
+    {
+     "who": "maya",
+     "t": 292.17,
+     "text": "It paid off. When dogs were exploring a closed room off leash, or playing with their owner there, the tracker matched the steps well. On the leash walk, the match was weak."
+    },
+    {
+     "who": "maya",
+     "t": 303.08,
+     "text": "In fact the dogs took the most steps on the walk, but the tracker scored the time playing with the owner as the busiest. The authors think the leash on the collar and the dog's changed stride may confuse it, and they call for more testing."
+    },
+    {
+     "who": "rosie",
+     "t": 318.33,
+     "text": "So a dog's walk might not count? That's so unfair."
+    },
+    {
+     "who": "maya",
+     "t": 321.46,
+     "text": "It counts to your dog. It just might not count on the screen. The authors also suggest learning what's normal for your own dog, rather than comparing scores with other dogs, and they mention privacy questions about pet wearables."
+    },
+    {
+     "who": "andria",
+     "t": 336.11,
+     "text": "And the walk maps and GPS collars?"
+    },
+    {
+     "who": "hal",
+     "t": 338.72,
+     "text": "That's where I'll be honest for us. We didn't find a good study on walk maps for pet dogs for today's list, so anything we say is common practice, not a tested result."
+    },
+    {
+     "who": "maya",
+     "t": 348.85,
+     "text": "In plain terms, a map tells you where you went. It's a nice memory of the walk, not a measure of how your dog enjoyed it."
+    },
+    {
+     "who": "andria",
+     "t": 356.92,
+     "text": "And cameras?"
+    },
+    {
+     "who": "maya",
+     "t": 358.31,
+     "text": "Same honesty: no study on our list today. A clip shows what your dog did, not why, and reading feelings into a ten-second video is where people get creative."
+    },
+    {
+     "who": "rosie",
+     "t": 369.33,
+     "text": "I would absolutely narrate a dog's nap like a nature show."
+    },
+    {
+     "who": "hal",
+     "t": 372.83,
+     "text": "So, Andria, worth it?"
+    },
+    {
+     "who": "andria",
+     "t": 375.36,
+     "text": "Three short points. One: buttons can teach some dogs a few word links, especially play and outside, but the evidence is early. Two: the one tracker tested did better off leash in a room than on a leashed walk, so treat the number as a rough guide. Three: maps and cameras show what happened, not what your dog feels."
+    },
+    {
+     "who": "hal",
+     "t": 394.51,
+     "text": "I like that. The gadget is a helper; the dog is still the one telling the story. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 401.48,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 410.55,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 416.92,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed studies, each read in full and summarised in our own words. Two are about soundboard buttons, one is about how well a collar activity tracker matches real steps. We found no good study on pet walk maps or home cameras for this episode, so those parts are labelled common practice. We do not name any brands or products in the episode; for one study we list a plain description instead of its official title, because that title names the device; the DOI link goes to the paper. This is general information, not veterinary advice.",
+    "checked": "November 28, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "How do soundboard-trained dogs respond to human button presses? An investigation into word comprehension",
+      "cite": "Bastos APM, Evenson A, Wood PM, et al. PLOS ONE 2024;19(8):e0307189. doi:10.1371/journal.pone.0307189. PMID 39196871, PMCID PMC11355551. Open access.",
+      "url": "https://doi.org/10.1371/journal.pone.0307189",
+      "supports": "30 dogs tested in person and 29 by owners following the same steps; owners wore a sleep mask and noise-cancelling headphones during home visits; a made-up word, daxing, paired with the owner spinning slowly with hands on head; roughly seven times the odds of play behavior after play words and of outside behavior after outside words; no conclusive evidence for food words, possibly because visits were during work hours; no difference between owner and unfamiliar presser or between pressed and spoken words; only 9 head tilts observed, too few to analyse; responses slightly more often than chance, comparable to following human pointing; most owners train by modelling. Several authors of this paper list a company that makes soundboards among their affiliations."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Soundboard-trained dogs produce non-accidental, non-random and non-imitative two-button combinations",
+      "cite": "Bastos APM, Houghton ZN, Naranjo L, Rossano F. Scientific Reports 2024;14:28771. doi:10.1038/s41598-024-79517-6. PMID 39653730, PMCID PMC11628621. Open access.",
+      "url": "https://doi.org/10.1038/s41598-024-79517-6",
+      "supports": "194,901 dog pressing events by 152 dogs over 21 months, logged by owners in an app; presses not random at the population level; some two-button pairs such as food plus play occurred more often than chance; dogs' presses only minimally associated with owners' presses; owners may report interesting presses more often; whether dogs mean what owners mean is still under investigation. One author lists a company that makes soundboards among their affiliations."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Plain description (official title names the device; see DOI link): a 2021 check of a consumer collar activity monitor against counted steps in 26 pet dogs",
+      "cite": "Colpoys J, DeCock D. Animals 2021;11(3):781. doi:10.3390/ani11030781. PMID 33799823, PMCID PMC7999242. Open access.",
+      "url": "https://doi.org/10.3390/ani11030781",
+      "supports": "26 pet dogs at Truman State University (Missouri); one trained observer counted each time the front right paw touched the ground; high correlation during off-leash exploring and owner interaction, low correlation during the on-leash walk; dogs took the most steps on the walk but the tracker scored the interaction phase highest; authors suggest leash attachment and gait changes as possible reasons and call for more work; authors suggest learning what is normal for an individual dog; privacy concerns with pet wearables mentioned."
+     }
+    ],
+    "notes": "Walk maps, GPS collars and home cameras: no study on our list; general comments are common practice, not tested results. No brands, products, breed names or businesses are named in the episode."
+   }
   }
  ],
  "bench": [
