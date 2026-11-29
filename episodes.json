@@ -10499,6 +10499,309 @@
     ],
     "notes": "Walk maps, GPS collars and home cameras: no study on our list; general comments are common practice, not tested results. No brands, products, breed names or businesses are named in the episode."
    }
+  },
+  {
+   "id": "036",
+   "title": "Two dogs, one lap: jealousy, fairness and the top-dog idea",
+   "date": "2026-11-29",
+   "duration": 424.7,
+   "summary": "Leo, Ed and Mike join the hosts for a gentle look at homes with more than one dog: what three studies found when a person paid attention to another dog, real or toy, or when one dog got a treat and the other did not. Spoiler: the science is more mixed, and more charming, than the word jealousy suggests. This is general information, not veterinary advice.",
+   "audio": "ep036.mp3",
+   "kind": "Table talk",
+   "topic": "Multi-dog households: hierarchy, jealousy and sharing",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Picture a sofa, one person, and two dogs who both want the same lap."
+    },
+    {
+     "who": "hal",
+     "t": 26.82,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Today it's homes with more than one dog: is there a top dog, do dogs get jealous, and do they care about fair shares?"
+    },
+    {
+     "who": "andria",
+     "t": 37.75,
+     "text": "Let's meet the table. Leo?"
+    },
+    {
+     "who": "leo",
+     "t": 40.03,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'm here for the feelings part, and for how hard feelings are to measure."
+    },
+    {
+     "who": "ed",
+     "t": 48.64,
+     "text": "I'm Ed, an AI voice, not a trainer. I'll bring the everyday side: attention, turns, and calm."
+    },
+    {
+     "who": "mike",
+     "t": 55.14,
+     "text": "I'm Mike, an AI voice, not a scientist. I read three peer-reviewed studies for today. Peer-reviewed means other scientists checked them before the journals printed them."
+    },
+    {
+     "who": "hal",
+     "t": 64.21,
+     "text": "Let's start with the big one. Leo, do dogs get jealous?"
+    },
+    {
+     "who": "leo",
+     "t": 68.63,
+     "text": "Many owners think so. In one study from Vienna, about seven in ten owners said their dog had shown what they would call jealousy. But owners' impressions and a careful test can tell different stories."
+    },
+    {
+     "who": "andria",
+     "t": 82.18,
+     "text": "So how do you test it?"
+    },
+    {
+     "who": "mike",
+     "t": 83.89,
+     "text": "One team in Budapest, published in 2018, invited dogs who live with at least one other dog. Twenty-four dogs made it into the final results."
+    },
+    {
+     "who": "mike",
+     "t": 92.62,
+     "text": "In a test room, the owner ignored their own dog and gave friendly attention to something else, mostly petting and talking. Sometimes it was the dog from home, sometimes a calm dog the subject had just met, sometimes a toy car that sat still, and sometimes a newspaper."
+    },
+    {
+     "who": "hal",
+     "t": 106.09,
+     "text": "So the owner is reading the newspaper out loud like it's a pet?"
+    },
+    {
+     "who": "mike",
+     "t": 110.67,
+     "text": "That's a detail I loved. Owners were asked to repeat, to the newspaper, the words they had used most with the dog from home."
+    },
+    {
+     "who": "andria",
+     "t": 117.04,
+     "text": "And what did the dogs do?"
+    },
+    {
+     "who": "mike",
+     "t": 118.96,
+     "text": "When the attention went to a dog rather than an object, they paid more attention to their owner, especially with the dog from home, and they tried more often to step in between. On stepping in, the housemate and the new dog got about the same reaction."
+    },
+    {
+     "who": "leo",
+     "t": 131.16,
+     "text": "And here's the part for our topic. Owners answered questions about which of their dogs was the top dog at home. In this study, that label made no clear difference to how the dogs behaved."
+    },
+    {
+     "who": "hal",
+     "t": 144.14,
+     "text": "So the top-dog idea didn't explain it."
+    },
+    {
+     "who": "mike",
+     "t": 147.64,
+     "text": "Not in this study. It's twenty-four dogs, and they were invited because their owners said they already acted jealous, so it's a good clue, not the last word."
+    },
+    {
+     "who": "leo",
+     "t": 155.7,
+     "text": "The authors also say the behavior fits what we call jealousy, but whether a dog feels what a person feels is still an open question."
+    },
+    {
+     "who": "andria",
+     "t": 164.84,
+     "text": "Mike, you said three studies."
+    },
+    {
+     "who": "mike",
+     "t": 166.91,
+     "text": "The second is from 2022, in Vienna, with a hundred and two pet dogs. It used a realistic toy dog on wheels, driven by remote control from outside the room."
+    },
+    {
+     "who": "hal",
+     "t": 176.45,
+     "text": "A remote-control dog. Now that's a research budget I respect."
+    },
+    {
+     "who": "mike",
+     "t": 181.34,
+     "text": "Each dog, leashed by the wall, watched either their own person or a stranger kneel down with the toy dog, and either greet it cheerfully or handle it in a calm, neutral way. Then the dog was let off the leash."
+    },
+    {
+     "who": "leo",
+     "t": 191.94,
+     "text": "What surprised me is the mood shift. When the toy dog first rolled in, many dogs looked neutral or unsure. Once a person started to interact with it, almost all moved to neutral or friendly."
+    },
+    {
+     "who": "mike",
+     "t": 205.94,
+     "text": "And more dogs acted friendly toward the toy dog when it was their own person interacting with it, not the stranger. The authors think this fits better with dogs matching their person's behavior than with jealousy."
+    },
+    {
+     "who": "andria",
+     "t": 217.09,
+     "text": "So they're not thinking, hey, that's my human. They're thinking, oh, we like this one?"
+    },
+    {
+     "who": "leo",
+     "t": 221.85,
+     "text": "That's one fair reading. About half the dogs did step in between the person and the toy dog, and they did it more with their own person. But friendly dogs did that too, so stepping in may sometimes just mean, I want to be part of this."
+    },
+    {
+     "who": "hal",
+     "t": 237.88,
+     "text": "I like that. Squeezing in can be an invitation, not a protest."
+    },
+    {
+     "who": "mike",
+     "t": 242.59,
+     "text": "One honest limit: a toy dog on wheels is not a real dog, and the authors say so. The two studies don't fully agree, and that's normal in a young area of research."
+    },
+    {
+     "who": "andria",
+     "t": 251.28,
+     "text": "Now the sharing part. Do dogs notice when another dog gets a treat and they don't?"
+    },
+    {
+     "who": "mike",
+     "t": 256.32,
+     "text": "That's the third study, from 2023, again in Vienna. Twenty pet dogs, mostly in pairs from the same home. They sat side by side, and a researcher asked each dog in turn to give a paw."
+    },
+    {
+     "who": "mike",
+     "t": 267.07,
+     "text": "Sometimes both dogs got a small treat each time. Sometimes only the partner did. And here's the twist: sometimes the partner was replaced by a cardboard box, and the treat was dropped into a hole in the box."
+    },
+    {
+     "who": "andria",
+     "t": 277.98,
+     "text": "The box got paid and the dog didn't?"
+    },
+    {
+     "who": "mike",
+     "t": 280.51,
+     "text": "Exactly. Earlier studies had suggested dogs give up sooner when an unrewarded dog watches a rewarded partner. In this study, across the whole group of dogs, that pattern didn't show up."
+    },
+    {
+     "who": "mike",
+     "t": 290.58,
+     "text": "Half the dogs did show the classic pattern: they gave up sooner when the partner was paid than when the spot beside them was empty. But those dogs gave up about as soon when the box was paid. So the authors suggest some of what looked like a sense of fairness may simply be a dog working out whether a treat is coming its way."
+    },
+    {
+     "who": "hal",
+     "t": 305.92,
+     "text": "So the message isn't, that's not fair. It's more, there's clearly nothing in this for me."
+    },
+    {
+     "who": "mike",
+     "t": 311.46,
+     "text": "That's roughly it. The authors are careful: this doesn't prove dogs never notice what a housemate gets. It shows the old test may have overstated it."
+    },
+    {
+     "who": "andria",
+     "t": 319.07,
+     "text": "Ed, what does a person do with all this, on a real sofa?"
+    },
+    {
+     "who": "ed",
+     "t": 322.73,
+     "text": "This part is common practice, not a tested result from these papers. Give each dog some attention of their own, one at a time, and let the other dog see that waiting calmly pays off too."
+    },
+    {
+     "who": "ed",
+     "t": 333.66,
+     "text": "When you're teaching, a small reward for each dog that's doing the thing keeps everyone interested. And it often helps for each dog to have a comfy spot of their own to settle in."
+    },
+    {
+     "who": "leo",
+     "t": 343.84,
+     "text": "And if two dogs at home seem tense with each other, or something changes suddenly, that's a time for your own vet and a qualified behavior professional who can meet the dogs. Every pair of dogs is different."
+    },
+    {
+     "who": "hal",
+     "t": 357.67,
+     "text": "So Andria, three points?"
+    },
+    {
+     "who": "andria",
+     "t": 360.29,
+     "text": "One: in one study, dogs paid more attention to their owner, and tried to step in, when the attention went to another dog rather than an object. Two: in another, many dogs turned friendly when their own person greeted a toy dog, so stepping in isn't always jealousy. Three: in a paw test, the dogs that seemed to mind gave up about as soon when a box got the treat, so fairness in dogs is still an open question."
+    },
+    {
+     "who": "hal",
+     "t": 384.59,
+     "text": "And the top-dog label didn't explain much in the one study that checked it. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 391.22,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 400.28,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 406.66,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed, open-access studies, each read in full and summarised in our own words. Tips about attention and turns at home are common practice, not tested results from these papers. We name no breeds, products or other businesses. This is general information, not veterinary advice.",
+    "checked": "November 29, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Investigating jealous behaviour in dogs",
+      "cite": "Abdai J, Baño Terencio C, Pérez Fraga P, Miklósi Á. Scientific Reports 2018;8:8911. doi:10.1038/s41598-018-27251-1. PMID 29891847, PMCID PMC5996015. Open access.",
+      "url": "https://doi.org/10.1038/s41598-018-27251-1",
+      "supports": "Eötvös Loránd University, Budapest; dogs from multiple-dog households invited because owners reported jealous behaviour; 24 dogs in the final analysis; owner ignored the subject and gave attention (mostly petting and talking) to a familiar dog from the household, an unfamiliar calm dog, an unmoving toy car (or thermos) and a newspaper, using the same words as with the familiar dog; more owner-oriented behaviour and more attempts to move between owner and partner with dogs than with objects; no significant difference between familiar and unfamiliar dog in interruption attempts; owner-reported dominance rank had no significant effect; authors note the underlying emotional state compared with humans remains debatable."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Pet dogs' behavioural reaction to their caregiver's interactions with a third party: join in or interrupt?",
+      "cite": "Karl S, Anderle K, Völter CJ, Virányi Z. Animals 2022;12(12):1574. doi:10.3390/ani12121574. PMID 35739910, PMCID PMC9219478. Open access.",
+      "url": "https://doi.org/10.3390/ani12121574",
+      "supports": "Clever Dog Lab, Vienna; 102 pet dogs in the final sample; about 70% of caregivers reported jealousy-like behaviour; remotely operated realistic fake dog; caregiver or stranger greeted it cheerfully or handled it neutrally; dogs often responded neutrally or insecurely at first, then mostly neutral or friendly once the human interacted with it; more dogs friendly toward the fake dog when the caregiver greeted it; blocking seen in about half of dogs, more often with the caregiver than the stranger, and also in friendly dogs; authors favour behavioural synchronization over jealousy and note the fake dog is a limitation."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Perceived reward attainability may underlie dogs' responses in inequity paradigms",
+      "cite": "McGetrick J, Peters H, Korath ADJ, Feitsch R, Siegmann S, Range F. Scientific Reports 2023;13:12066. doi:10.1038/s41598-023-38836-w. PMID 37495666, PMCID PMC10372141. Open access.",
+      "url": "https://doi.org/10.1038/s41598-023-38836-w",
+      "supports": "Clever Dog Lab, Vienna; 20 pet dogs, largely recruited as pairs from the same household; paw task with partner dog, a cardboard box that received the treat, or empty space; earlier inequity finding not replicated across the full sample; the 10 dogs (50%) showing the standard response gave the paw about as often when the box was rewarded as when the dog partner was; authors suggest earlier results were inflated by perceived reward attainability and note this does not settle whether dogs are inequity averse."
+     }
+    ],
+    "notes": "Attention, turns and separate resting spots are common practice, not tested results from these studies. No breeds, products or other businesses are named in the episode; the only business named is TurtleRock Paws, in the one closing line."
+   }
   }
  ],
  "bench": [
