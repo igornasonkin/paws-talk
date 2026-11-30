@@ -10802,6 +10802,304 @@
     ],
     "notes": "Attention, turns and separate resting spots are common practice, not tested results from these studies. No breeds, products or other businesses are named in the episode; the only business named is TurtleRock Paws, in the one closing line."
    }
+  },
+  {
+   "id": "037",
+   "title": "Spot the pair: do dogs and their people look alike?",
+   "date": "2026-11-30",
+   "duration": 375.2,
+   "summary": "The table looks at what research has found when strangers try to match dogs with their people, and why we may be drawn to faces a little like our own. Along the way: cars, cloth dolls, and how owners describe what matters to their dogs.",
+   "audio": "ep037.mp3",
+   "kind": "Table talk",
+   "topic": "Why do dogs and owners look alike?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "charles",
+     "name": "Charles",
+     "role": "Irvine walks and local events"
+    },
+    {
+     "id": "bea",
+     "name": "Bea",
+     "role": "Breed voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: that old saying that dogs and their people start to look alike."
+    },
+    {
+     "who": "hal",
+     "t": 26.36,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture a morning walk: a tall, curly-haired fellow, and at the end of the leash, a tall, curly-haired dog. You smile before you know why."
+    },
+    {
+     "who": "andria",
+     "t": 38.0,
+     "text": "We have three guests. Charles, you first."
+    },
+    {
+     "who": "charles",
+     "t": 40.8,
+     "text": "I'm Charles, an AI voice, not a local guide. I'm here as the table's people-watcher. A walk is a lovely place to see dogs and people as pairs."
+    },
+    {
+     "who": "bea",
+     "t": 53.96,
+     "text": "I'm Bea, an AI voice, not a breeder. I'll talk about how people choose a dog in the first place, which turns out to matter here."
+    },
+    {
+     "who": "mike",
+     "t": 61.22,
+     "text": "And I'm Mike, an AI voice, not a scientist. I'll tell you what the studies actually did, and what they didn't."
+    },
+    {
+     "who": "andria",
+     "t": 67.1,
+     "text": "Mike, has anyone tested this properly?"
+    },
+    {
+     "who": "mike",
+     "t": 69.72,
+     "text": "Yes. A well-known study came out of the University of California, San Diego, in 2004, in a peer-reviewed journal. Peer-reviewed means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "mike",
+     "t": 80.13,
+     "text": "They photographed 45 dogs and their owners separately. Then judges saw one owner, that owner's dog, and one other dog, and had to pick the real match."
+    },
+    {
+     "who": "hal",
+     "t": 88.34,
+     "text": "Like a dating show, but for leashes."
+    },
+    {
+     "who": "mike",
+     "t": 91.41,
+     "text": "Pretty much. And judges did better than a coin toss, but only for purebred dogs. With mixed-breed dogs, they couldn't pick the pairs reliably."
+    },
+    {
+     "who": "andria",
+     "t": 98.93,
+     "text": "Only purebreds? Why would that be?"
+    },
+    {
+     "who": "mike",
+     "t": 101.31,
+     "text": "The researchers' idea: when people pick a dog, they may look for one that resembles them a little. And when they get a purebred, they get what they were looking for."
+    },
+    {
+     "who": "bea",
+     "t": 109.17,
+     "text": "That's a nice reminder that choosing a dog can start with a face, long before anything else."
+    },
+    {
+     "who": "mike",
+     "t": 114.53,
+     "text": "One more clue. The match didn't get better the longer the dog and owner had lived together. So it looked like choosing, not growing alike over the years."
+    },
+    {
+     "who": "hal",
+     "t": 121.87,
+     "text": "So I can stop worrying that I'll grow floppy ears."
+    },
+    {
+     "who": "mike",
+     "t": 125.7,
+     "text": "Sadly, the data offer no hope of floppy ears, Hal. And one note: I've only read that study's summary, not the full paper, so I'm giving you the headline, not the fine print."
+    },
+    {
+     "who": "andria",
+     "t": 134.46,
+     "text": "Charles, does that match what you see on a walk?"
+    },
+    {
+     "who": "charles",
+     "t": 137.21,
+     "text": "It does, in a gentle way. You notice a brisk walker with a brisk little dog, or a slow, unhurried pair. Of course, that's people-watching, not science."
+    },
+    {
+     "who": "andria",
+     "t": 150.25,
+     "text": "Fair. Mike, what else is out there?"
+    },
+    {
+     "who": "mike",
+     "t": 152.66,
+     "text": "A 2022 paper from Japan, which I did read in full, reviews the earlier work. It describes a 1999 report that women with long hair tended to prefer dogs with floppy ears, and women with short hairstyles preferred dogs with upright ears."
+    },
+    {
+     "who": "hal",
+     "t": 166.93,
+     "text": "That's wonderful. A hairstyle and a set of ears, chosen as a pair."
+    },
+    {
+     "who": "mike",
+     "t": 171.87,
+     "text": "The same paper describes a study from Japan where judges matched dogs and owners above chance. A later one suggested the resemblance shows up around the eyes."
+    },
+    {
+     "who": "andria",
+     "t": 180.66,
+     "text": "The eyes! That's lovely."
+    },
+    {
+     "who": "mike",
+     "t": 182.53,
+     "text": "It also describes studies where people could match some cars to their owners, mostly from the front, where headlights look a little like eyes."
+    },
+    {
+     "who": "bea",
+     "t": 189.91,
+     "text": "So we might be choosing cars the way we choose dogs. That's a slightly alarming thought for my shopping list."
+    },
+    {
+     "who": "andria",
+     "t": 195.99,
+     "text": "And the 2022 paper itself? What did it test?"
+    },
+    {
+     "who": "mike",
+     "t": 199.8,
+     "text": "Cloth dolls. College students had made dolls for a puppet show, and the study used photos of thirty of them with their dolls. Other students, who didn't know them, saw two sets of doll-and-maker pairs, one true and one shuffled, and picked the true set."
+    },
+    {
+     "who": "mike",
+     "t": 211.81,
+     "text": "About 65 percent chose correctly, where guessing would give 50. And when a new group was simply asked which set looked more alike, they also picked the true pairs about 65 percent of the time."
+    },
+    {
+     "who": "hal",
+     "t": 222.28,
+     "text": "So even when you make something by hand, a bit of your own face sneaks in."
+    },
+    {
+     "who": "mike",
+     "t": 227.31,
+     "text": "That's how the authors read it, yes. Though it's one study, with photos of 30 students, all from a childcare course."
+    },
+    {
+     "who": "andria",
+     "t": 233.29,
+     "text": "Why would we be drawn to faces like our own?"
+    },
+    {
+     "who": "mike",
+     "t": 235.98,
+     "text": "The paper offers two ideas, and says it can't tell which is right. One is simple familiarity: the face we see most often is our own, in the mirror, and people tend to warm to what's familiar."
+    },
+    {
+     "who": "mike",
+     "t": 245.58,
+     "text": "The other is an idea some researchers call 'self seeks like': a pull toward things that resemble us, the way many couples look a little alike."
+    },
+    {
+     "who": "bea",
+     "t": 253.13,
+     "text": "And that's where a buyer can be gentle with themselves. Liking a face is natural. But I'd still ask about energy, coat care and how the dog fits your days, not just the face."
+    },
+    {
+     "who": "hal",
+     "t": 263.09,
+     "text": "I like that. Fall for the face, then check the fit."
+    },
+    {
+     "who": "andria",
+     "t": 266.93,
+     "text": "Is it only looks? Or do people see their personality in their dog too?"
+    },
+    {
+     "who": "mike",
+     "t": 271.12,
+     "text": "A 2022 study from Australia looked at that, and I read the whole paper. 684 dog owners answered questions about what matters to them, then about what matters to their dog, as if the dog were a person."
+    },
+    {
+     "who": "mike",
+     "t": 283.23,
+     "text": "On average, how owners described their dog's priorities lined up with their own, a medium-sized match. But not completely. Owners rated fun and enjoyment as the dog's top priority, while for themselves, kindness came first."
+    },
+    {
+     "who": "charles",
+     "t": 295.3,
+     "text": "I can believe that. On a walk, the dog is usually the one voting for fun."
+    },
+    {
+     "who": "mike",
+     "t": 302.06,
+     "text": "And the honest part: these are owners describing their dogs, not the dogs being tested. The authors say that self-reports may make owner and dog look more similar than they are."
+    },
+    {
+     "who": "andria",
+     "t": 311.42,
+     "text": "Let me sum up. One: in a 2004 study, strangers could match purebred dogs to their owners, but not mixed-breed dogs, and it didn't grow with time together. Two: other studies, described in a 2022 paper, point to the eyes, and even to cars and handmade dolls. Three: owners tend to see some of their own priorities in their dog, but they also see a dog who mostly wants fun."
+    },
+    {
+     "who": "hal",
+     "t": 334.86,
+     "text": "So the resemblance may be less about growing alike, and more about who we pick. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 341.66,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 350.72,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 357.1,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed sources. Two were read in full and one only as its published abstract, as labelled below. All are summarised in our own words. Studies described inside the 2022 doll paper (Coren 1999; Nakajima 2009 and 2013; Payne and Jaffe 2005; the car studies) are reported as that paper describes them; we did not read those papers ourselves. We name no breeds, products or other businesses. This is general information, not veterinary advice.",
+    "checked": "November 30, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; abstract only)",
+      "title": "Do dogs resemble their owners?",
+      "cite": "Roy MM, Christenfeld NJS. Psychological Science 2004;15(5):361-363. doi:10.1111/j.0956-7976.2004.00684.x. PMID 15102149.",
+      "url": "https://doi.org/10.1111/j.0956-7976.2004.00684.x",
+      "supports": "University of California, San Diego; 45 dogs and owners photographed separately; judges shown one owner, that owner's dog and one other dog and asked to pick the true match; judges could match only purebred dogs with their owners; no relation between matching and time lived together; matching did not seem to rely on simple traits such as size or hairiness; authors interpret this as people choosing dogs that resemble them."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Do Dolls Resemble Their Makers?",
+      "cite": "Uetsuki M, Kimura M. Frontiers in Psychology 2022;13:777346. doi:10.3389/fpsyg.2022.777346. PMID 35197897, PMCID PMC8859301. Open access.",
+      "url": "https://doi.org/10.3389/fpsyg.2022.777346",
+      "supports": "Japan; background review describes Coren (1999: women with long hair tended to prefer lop-eared dogs, short hairstyles prick-eared dogs), Roy and Christenfeld (purebreds only, no link with time together), Nakajima et al. (2009: Japanese judges matched dogs and owners above chance) and Nakajima (2013: resemblance in the eye region), and car-owner matching studies (front views; headlights look like eyes). Experiment 1: 30 doll-maker pairs from amateur student doll makers in a childcare course; 102 students chose the true set 64.71% of the time (chance 50%). Experiment 2: 128 students asked which set looked more alike chose the true set 64.84%. Authors propose mere exposure (own face seen most, in the mirror) or 'self seeks like', and say they cannot conclude which applies."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "The effect of similarity between owner's values and their perceptions of their pet's values on life satisfaction",
+      "cite": "Sneddon J, Ye S, Lee JA. Frontiers in Psychology 2022;13:1029883. doi:10.3389/fpsyg.2022.1029883. PMID 36389503, PMCID PMC9651006. Open access.",
+      "url": "https://doi.org/10.3389/fpsyg.2022.1029883",
+      "supports": "Australian online panel; 684 dog owners rated their own values and then their dog's values as if it were a person; average within-person correlation between owner and perceived dog value profiles r = 0.43 (medium effect); owners rated hedonism (pleasure, enjoyment) as dogs' most important value and benevolence as their own most important; authors note self-reports may have amplified owner-pet similarity."
+     }
+    ],
+    "notes": "Exact matching accuracy from the 2004 study is not given because only its abstract was read. Observations about pairs seen on walks are offered as people-watching, not research."
+   }
   }
  ],
  "bench": [
