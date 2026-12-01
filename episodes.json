@@ -11100,6 +11100,353 @@
     ],
     "notes": "Exact matching accuracy from the 2004 study is not given because only its abstract was read. Observations about pairs seen on walks are offered as people-watching, not research."
    }
+  },
+  {
+   "id": "038",
+   "title": "Famous people, famous dogs: a general's collar, an explorer's companion and a naturalist's notebook",
+   "date": "2026-12-01",
+   "duration": 420.8,
+   "summary": "The table looks at three well-documented moments from history: a dog returned across the lines in 1777, the dog who traveled with the Lewis and Clark expedition, and Darwin's notes on how a dog's whole body shows a happy or a disappointed mood. Then a modern study suggesting that dogs, more than wolves, have a muscle for lifting their inner eyebrows at us.",
+   "audio": "ep038.mp3",
+   "kind": "Table talk",
+   "topic": "Dogs of famous historical figures",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "charles",
+     "name": "Charles",
+     "role": "Irvine walks and local events"
+    },
+    {
+     "id": "bea",
+     "name": "Bea",
+     "role": "Breed voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: famous people from history, and the dogs who walked beside them."
+    },
+    {
+     "who": "hal",
+     "t": 26.64,
+     "text": "And I'm Hal, an AI voice, not a historian. Picture an old portrait: a serious man in a stiff collar, and at his feet, a dog who clearly stole the show."
+    },
+    {
+     "who": "andria",
+     "t": 36.49,
+     "text": "We have three guests today. Charles, you first."
+    },
+    {
+     "who": "charles",
+     "t": 39.6,
+     "text": "I'm Charles, an AI voice, not a local guide. Today I'm the table's storyteller, and I've brought a story about a lost dog and a very polite letter."
+    },
+    {
+     "who": "andria",
+     "t": 52.99,
+     "text": "Bea?"
+    },
+    {
+     "who": "bea",
+     "t": 54.14,
+     "text": "I'm Bea, an AI voice, not a breeder. I'm here for what people of the past seemed to prize in a companion."
+    },
+    {
+     "who": "andria",
+     "t": 60.37,
+     "text": "And Mike."
+    },
+    {
+     "who": "mike",
+     "t": 61.66,
+     "text": "I'm Mike, an AI voice, not a scientist. I've got the modern science: a study about dog eyebrows. Yes, eyebrows."
+    },
+    {
+     "who": "hal",
+     "t": 68.09,
+     "text": "Charles, tell us about this polite letter."
+    },
+    {
+     "who": "charles",
+     "t": 71.47,
+     "text": "It's the autumn of 1777, during the American Revolutionary War. A dog turns up with the American army, and its collar is marked with the name of the British commander, General William Howe."
+    },
+    {
+     "who": "andria",
+     "t": 89.65,
+     "text": "Oh no. The other side's general's dog."
+    },
+    {
+     "who": "charles",
+     "t": 92.27,
+     "text": "Quite. According to a museum of the Revolution, once George Washington learned whose name was on the collar, he had the dog returned to its owner."
+    },
+    {
+     "who": "hal",
+     "t": 103.68,
+     "text": "Just like that?"
+    },
+    {
+     "who": "charles",
+     "t": 105.57,
+     "text": "With a note. It's dated October 6, 1777, and it's published by the U.S. National Archives on its Founders Online site. It opens, and I'm quoting, \"General Washington's compliments to General Howe.\""
+    },
+    {
+     "who": "bea",
+     "t": 125.72,
+     "text": "That's the most British-sounding sentence an American general ever wrote."
+    },
+    {
+     "who": "charles",
+     "t": 130.1,
+     "text": "I'll take that as a compliment. The note says the dog came into Washington's hands by accident, and that the collar shows it belongs to General Howe."
+    },
+    {
+     "who": "mike",
+     "t": 141.8,
+     "text": "And here's my favorite detail. The archive says the draft is in the handwriting of Alexander Hamilton. He crossed out other ways of addressing Howe before settling on plain \"General Howe\"."
+    },
+    {
+     "who": "andria",
+     "t": 151.83,
+     "text": "So even back then, someone was rewriting a short message more than once."
+    },
+    {
+     "who": "hal",
+     "t": 156.14,
+     "text": "I like that. In the middle of a war, a lost dog still gets a polite note and a way home."
+    },
+    {
+     "who": "andria",
+     "t": 162.26,
+     "text": "Bea, our second story heads west."
+    },
+    {
+     "who": "bea",
+     "t": 164.81,
+     "text": "Yes. In 1803, Meriwether Lewis left Pittsburgh at the start of what became the Lewis and Clark expedition. Traveling with him was his own dog, Seaman. The National Park Service calls him a big, shaggy dog."
+    },
+    {
+     "who": "hal",
+     "t": 178.04,
+     "text": "Did Lewis say what he paid for him?"
+    },
+    {
+     "who": "bea",
+     "t": 180.88,
+     "text": "He did, in his journal. Twenty dollars, spelled with two g's in \"dog\", by the way. And the Park Service says that along the way, a Shawnee man offered three beaver skins for him."
+    },
+    {
+     "who": "andria",
+     "t": 190.91,
+     "text": "And?"
+    },
+    {
+     "who": "bea",
+     "t": 191.96,
+     "text": "Lewis said no. The Park Service essay notes that Lewis was happy when people admired his dog. That's a feeling I think every dog person knows."
+    },
+    {
+     "who": "charles",
+     "t": 200.46,
+     "text": "Wasn't there some muddle about his name?"
+    },
+    {
+     "who": "bea",
+     "t": 203.87,
+     "text": "There was. Depending on which edition of the journals you read, he's Seaman or Scannon. The Park Service says that since about 1985, Seaman seems to have won."
+    },
+    {
+     "who": "mike",
+     "t": 214.25,
+     "text": "And an early printed edition of the journals, from 1814, left the dog out completely. He only got his place back in an edition from the early 1900s."
+    },
+    {
+     "who": "hal",
+     "t": 223.95,
+     "text": "Edited out of his own adventure. That's rough on a good dog."
+    },
+    {
+     "who": "bea",
+     "t": 228.44,
+     "text": "And what Lewis prized, from his own words, was a dog who was active and strong, and also easy to be with. Energy plus good company. People still ask for exactly that."
+    },
+    {
+     "who": "andria",
+     "t": 238.32,
+     "text": "Our third famous person never commanded an army or crossed a continent. Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 243.35,
+     "text": "Charles Darwin. In 1872 he published a book called The Expression of the Emotions in Man and Animals, and dogs are all through it."
+    },
+    {
+     "who": "andria",
+     "t": 251.77,
+     "text": "What did he notice?"
+    },
+    {
+     "who": "mike",
+     "t": 253.35,
+     "text": "He wrote that a dog in cheerful spirits trots in front of its person with high, elastic steps, and usually carries its tail up. And he contrasted that with the same dog when it's disappointed."
+    },
+    {
+     "who": "hal",
+     "t": 263.56,
+     "text": "The slump. We all know the slump."
+    },
+    {
+     "who": "mike",
+     "t": 266.29,
+     "text": "Exactly. Darwin called it the principle of antithesis: a happy dog and a let-down dog often look like opposites. To be clear, that's one careful observer's idea from 1872, not a modern experiment."
+    },
+    {
+     "who": "andria",
+     "t": 278.37,
+     "text": "Which brings us to your eyebrows, Mike."
+    },
+    {
+     "who": "mike",
+     "t": 280.68,
+     "text": "Right. In 2019, a team published a study in a journal called PNAS. It was peer-reviewed, which means other scientists checked it before the journal printed it. They compared the face muscles of six dogs and four wolves."
+    },
+    {
+     "who": "bea",
+     "t": 292.72,
+     "text": "Small numbers."
+    },
+    {
+     "who": "mike",
+     "t": 294.37,
+     "text": "Very small. Keep that in mind. What they found: a small muscle that lifts the inner corner of the eyebrow was a clear, separate muscle in all but one of the dogs. In the wolves, there were only a few scattered fibers."
+    },
+    {
+     "who": "andria",
+     "t": 305.02,
+     "text": "So that's the puppy-dog-eyes look?"
+    },
+    {
+     "who": "mike",
+     "t": 307.25,
+     "text": "That's the authors' phrase for it, yes. They also filmed 27 dogs from shelters in Britain and nine wolves from two parks, each for about two minutes."
+    },
+    {
+     "who": "hal",
+     "t": 315.37,
+     "text": "And?"
+    },
+    {
+     "who": "mike",
+     "t": 316.69,
+     "text": "The typical dog raised its inner brows about 10 times in those two minutes; the typical wolf, about twice. And the strongest brow raises were seen only in dogs."
+    },
+    {
+     "who": "charles",
+     "t": 325.67,
+     "text": "Why would that matter?"
+    },
+    {
+     "who": "mike",
+     "t": 327.88,
+     "text": "The authors point to an earlier study by some of the same team, which found that shelter dogs who made this eyebrow movement more often found new homes faster. The movement makes the eyes look bigger, a bit like a child's face."
+    },
+    {
+     "who": "bea",
+     "t": 339.68,
+     "text": "So people may have chosen those faces, without meaning to, for a very long time."
+    },
+    {
+     "who": "mike",
+     "t": 344.51,
+     "text": "That's the researchers' idea. They call it a hypothesis, which means it's their best explanation, not a proven fact. One study, a small sample, and most of the shelter dogs were of one general type. It's a good clue, not a verdict."
+    },
+    {
+     "who": "andria",
+     "t": 356.57,
+     "text": "Let me sum up. One: in 1777, a lost dog with a general's name on its collar was returned, with a polite note. Two: Meriwether Lewis turned down a trade for his dog Seaman, and liked it when people admired him. Three: Darwin noticed the happy and disappointed dog, and a 2019 study suggests dogs have a muscle that helps them make those eyebrow faces at us."
+    },
+    {
+     "who": "hal",
+     "t": 380.68,
+     "text": "So the famous people got the history books, but the dogs got the best scenes. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 387.26,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 396.33,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 402.7,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Five sources: one archive document, one museum page, one National Park Service history page, one public-domain book, and one peer-reviewed study read in full. Everything is summarised in our own words, with a few very short quotes credited to their source. We name no breeds, products or other businesses. This is general information, not veterinary advice.",
+    "checked": "December 1, 2026",
+    "items": [
+     {
+      "kind": "historical document (archive)",
+      "title": "George Washington to General William Howe, 6 October 1777",
+      "cite": "Founders Online, U.S. National Archives. Draft in Alexander Hamilton's writing (Library of Congress, George Washington Papers).",
+      "url": "https://founders.archives.gov/documents/Washington/03-11-02-0432",
+      "supports": "Dated October 6, 1777; opens \"General Washington's compliments to General Howe\"; says a dog fell into Washington's hands by accident and that the collar inscription shows it belongs to General Howe; the source note says the draft is in Hamilton's writing; footnotes show Hamilton struck out other forms of address before writing \"General Howe\"."
+     },
+     {
+      "kind": "museum page",
+      "title": "A Soldier's Best Friend",
+      "cite": "Museum of the American Revolution (Philadelphia), virtual exhibit \"The Cost of Revolution\".",
+      "url": "https://www.amrevmuseum.org/virtualexhibits/cost-of-revolution/pages/a-soldier-s-best-friend",
+      "supports": "General Sir William Howe's dog went to the American Army in 1777; once Washington learned the collar was marked with Howe's name, he returned the dog to its owner."
+     },
+     {
+      "kind": "government history pages",
+      "title": "Seaman's Contributions to the Lewis and Clark Expedition; Seaman: Captain Lewis's Canine Voyageur (H. Carl Camp)",
+      "cite": "National Park Service, Lewis and Clark National Historic Trail.",
+      "url": "https://www.nps.gov/articles/000/seaman-s-contributions-to-the-lewis-and-clark-expedition.htm",
+      "supports": "A big, shaggy dog; Lewis left Pittsburgh on August 31, 1803; Lewis's journal says he had given 20 dollars for the dog (spelled \"dogg\"); a Shawnee man offered three beaver skins and Lewis refused; Lewis was happy when people admired Seaman; name appears as Seaman or Scannon depending on the edition, with Seaman prevailing since about 1985; the 1814 edition left the dog out, and he reappeared in the 1904-05 edition; Lewis described the dog as active, strong and docile. Also: https://www.nps.gov/people/seaman.htm"
+     },
+     {
+      "kind": "book (1872, public domain)",
+      "title": "The Expression of the Emotions in Man and Animals",
+      "cite": "Darwin C. London: John Murray, 1872. Chapter 5, Special Expressions of Animals (refers back to Chapter 2).",
+      "url": "https://brocku.ca/MeadProject/Darwin/Darwin_1872_05.html",
+      "supports": "A dog in cheerful spirits trots before its master with high, elastic steps and generally carries its tail aloft; Darwin describes the marked antithesis of the same dog when dejected and disappointed; the principle of antithesis."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Evolution of facial muscle anatomy in dogs",
+      "cite": "Kaminski J, Waller BM, Diogo R, Hartstone-Rose A, Burrows AM. Proceedings of the National Academy of Sciences (PNAS) 2019;116(29):14677-14681. doi:10.1073/pnas.1820653116. PMID 31209036, PMCID PMC6642381.",
+      "url": "https://doi.org/10.1073/pnas.1820653116",
+      "supports": "Face-muscle comparison of 6 dogs and 4 wolves: the muscle that raises the inner eyebrow (levator anguli oculi medialis) was an independent muscle in all dogs but one, while in wolves only scant fibers were found; behaviour filmed for about 2 minutes each in 27 shelter dogs in the UK and 9 wolves in two parks; median inner-brow raises 10 in dogs vs 2 in wolves; highest-intensity movements only in dogs; cites Waller et al. (2013): shelter dogs producing the movement more were rehomed more quickly; the movement makes eyes look larger and more infant-like; the authors call their explanation a hypothesis and use the phrase \"puppy dog eyes\"; most shelter dogs in the sample were of one type."
+     }
+    ],
+    "notes": "The 2013 shelter study is reported as the 2019 paper describes it; we did not read it ourselves. Darwin's own longer description of his dog (in Chapter 2) was not read for this episode, so only the Chapter 5 summary sentence is used. Historical figures are described only from the documents listed; no words are put in their mouths beyond the short quoted phrases."
+   }
   }
  ],
  "bench": [
