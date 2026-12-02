@@ -11447,6 +11447,379 @@
     ],
     "notes": "The 2013 shelter study is reported as the 2019 paper describes it; we did not read it ourselves. Darwin's own longer description of his dog (in Chapter 2) was not read for this episode, so only the Chapter 5 summary sentence is used. Historical figures are described only from the documents listed; no words are put in their mouths beyond the short quoted phrases."
    }
+  },
+  {
+   "id": "039",
+   "title": "Working dogs, visiting dogs: what service dogs and therapy dogs really do",
+   "date": "2026-12-02",
+   "duration": 469.6,
+   "summary": "The table sorts out two dog jobs that people often mix up: service dogs, trained to do specific tasks for one person with a disability, and therapy dogs, who visit many people. Then a look at the research on how visiting dogs themselves seem to experience the work, and what seems to help them.",
+   "audio": "ep039.mp3",
+   "kind": "Table talk",
+   "topic": "Therapy dogs and service dogs: what they really do",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: two dog jobs people often mix up, service dogs and therapy dogs."
+    },
+    {
+     "who": "hal",
+     "t": 27.57,
+     "text": "And I'm Hal, an AI voice, not a dog handler. Picture a library on a quiet afternoon: a calm dog on a mat, and a line of people waiting to say hello."
+    },
+    {
+     "who": "andria",
+     "t": 37.63,
+     "text": "We have three guests. Ed, you first."
+    },
+    {
+     "who": "ed",
+     "t": 40.18,
+     "text": "I'm Ed, an AI voice, not a trainer. I'm here for how these dogs are trained, and why the two jobs ask such different things."
+    },
+    {
+     "who": "andria",
+     "t": 48.19,
+     "text": "Leo?"
+    },
+    {
+     "who": "leo",
+     "t": 49.38,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'm here for the dog's side of the story: how visiting dogs seem to feel about the work."
+    },
+    {
+     "who": "andria",
+     "t": 59.39,
+     "text": "And Rosie."
+    },
+    {
+     "who": "rosie",
+     "t": 60.77,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'll admit it, I thought every dog in a vest was a therapy dog."
+    },
+    {
+     "who": "hal",
+     "t": 67.11,
+     "text": "Ed, let's start there. What's the difference?"
+    },
+    {
+     "who": "ed",
+     "t": 70.34,
+     "text": "A service dog, as the U.S. Justice Department's guidance page describes it, is a dog individually trained to do work or perform tasks for a person with a disability."
+    },
+    {
+     "who": "ed",
+     "t": 80.99,
+     "text": "The page gives examples like guiding people who are blind, alerting people who are deaf, and pulling a wheelchair."
+    },
+    {
+     "who": "rosie",
+     "t": 88.15,
+     "text": "So it's about a specific job for one specific person."
+    },
+    {
+     "who": "ed",
+     "t": 91.62,
+     "text": "Exactly. A review article in the journal Animals says assistance dogs, the wider family that includes service dogs, are usually trained and placed with a single person, until they're ready to retire. Some are even trained to ignore other people."
+    },
+    {
+     "who": "rosie",
+     "t": 105.71,
+     "text": "Ignore other people? Even me? I'm very friendly."
+    },
+    {
+     "who": "ed",
+     "t": 108.72,
+     "text": "Even friendly people. For some of these dogs, that's part of the training."
+    },
+    {
+     "who": "andria",
+     "t": 113.47,
+     "text": "And a therapy dog?"
+    },
+    {
+     "who": "ed",
+     "t": 115.15,
+     "text": "A therapy dog goes the other way. The same review says these dogs may work with many different people over their careers, and may be expected to seek people out and greet them."
+    },
+    {
+     "who": "ed",
+     "t": 125.45,
+     "text": "The authors even describe a dog's excited bark of hello as something that can be welcome in some therapy settings, because it can make a person feel really special."
+    },
+    {
+     "who": "hal",
+     "t": 135.47,
+     "text": "I like that. One dog's job is to tune people out, and the other dog's job is to tune people in."
+    },
+    {
+     "who": "andria",
+     "t": 142.21,
+     "text": "Is this a new idea, dogs in these settings?"
+    },
+    {
+     "who": "leo",
+     "t": 145.12,
+     "text": "Not at all. The same review says that in the 1930s, Sigmund Freud's dog, Jofi, joined his sessions. According to the authors, Jofi would lie near people who were calm and move away from people who were tense."
+    },
+    {
+     "who": "hal",
+     "t": 160.98,
+     "text": "So the dog was reading the room before anyone else did."
+    },
+    {
+     "who": "leo",
+     "t": 165.12,
+     "text": "That's how the story goes. It's a historical account, not a study, but it's a lovely one."
+    },
+    {
+     "who": "rosie",
+     "t": 171.51,
+     "text": "Okay, real-life question. I see a dog in a vest at the store. Can I pet it?"
+    },
+    {
+     "who": "ed",
+     "t": 175.97,
+     "text": "This part is common courtesy, not a study. If a dog looks like it's working, talk to the person, not the dog, and ask before you pet. That goes for any dog, really."
+    },
+    {
+     "who": "rosie",
+     "t": 185.69,
+     "text": "Talk to the person, not the dog. Got it. Even if the dog is very cute."
+    },
+    {
+     "who": "ed",
+     "t": 189.86,
+     "text": "Especially then."
+    },
+    {
+     "who": "andria",
+     "t": 191.76,
+     "text": "Leo, now the dog's side. Do therapy dogs actually enjoy their visits?"
+    },
+    {
+     "who": "leo",
+     "t": 196.61,
+     "text": "Here's what one review found. Researchers in Vienna and Germany looked at twelve peer-reviewed studies on therapy dog welfare, published from 2017 to 2021. Peer-reviewed means other scientists checked the work before the journal printed it."
+    },
+    {
+     "who": "leo",
+     "t": 214.47,
+     "text": "Across those studies, the reviewers say no study reported acute signs of distress, and when signs of arousal went up, they mostly stayed within the normal range."
+    },
+    {
+     "who": "hal",
+     "t": 225.85,
+     "text": "That sounds encouraging."
+    },
+    {
+     "who": "leo",
+     "t": 228.43,
+     "text": "It is, with a caution. Most of these studies were small. Eight of the twelve had fewer than ten dogs. So it's a set of good clues, not a final answer."
+    },
+    {
+     "who": "rosie",
+     "t": 239.02,
+     "text": "What kinds of places were these visits?"
+    },
+    {
+     "who": "leo",
+     "t": 241.59,
+     "text": "All sorts. The settings included kindergartens, schools and university campuses."
+    },
+    {
+     "who": "andria",
+     "t": 247.62,
+     "text": "So what seemed to help the dogs, and what didn't?"
+    },
+    {
+     "who": "leo",
+     "t": 250.42,
+     "text": "A few things stood out in the review. Long trips to the visit, about fifty to sixty minutes, were linked with higher arousal. And dogs seemed calmer when they visited familiar places regularly."
+    },
+    {
+     "who": "leo",
+     "t": 263.57,
+     "text": "The reviewers also suggest letting a dog explore a new room in its own time before the visit starts."
+    },
+    {
+     "who": "rosie",
+     "t": 270.7,
+     "text": "Like walking into a party and finding the snacks first."
+    },
+    {
+     "who": "leo",
+     "t": 274.04,
+     "text": "Very much like that. And one more: dogs seemed less comfortable when people crowded around them, held them still, or did things directly to them."
+    },
+    {
+     "who": "hal",
+     "t": 283.97,
+     "text": "Can people tell when their dog has had enough?"
+    },
+    {
+     "who": "leo",
+     "t": 287.48,
+     "text": "The review lists the behaviors seen most often in one study: panting, lip licking and yawning. And in that same study, the more stressed handlers thought their dog was, the higher the dog's stress hormone tended to be."
+    },
+    {
+     "who": "hal",
+     "t": 302.23,
+     "text": "So the people who know the dog best were reading it pretty well."
+    },
+    {
+     "who": "leo",
+     "t": 306.51,
+     "text": "In that study, yes. But it also cuts the other way. In a study on university campuses, handlers who felt more stressed themselves had dogs who showed more stress behaviors."
+    },
+    {
+     "who": "rosie",
+     "t": 318.47,
+     "text": "Wait, so if I'm nervous, my dog is nervous?"
+    },
+    {
+     "who": "leo",
+     "t": 321.4,
+     "text": "The two went together in that study. It doesn't tell us which one causes which. But a calm handler is a nice thing for any dog."
+    },
+    {
+     "who": "andria",
+     "t": 329.79,
+     "text": "Ed, how do you choose the right dog for this?"
+    },
+    {
+     "who": "ed",
+     "t": 332.58,
+     "text": "The review I mentioned has a lovely example. Imagine a dog who doesn't really want to be petted on a couch for hours. That job isn't a good fit."
+    },
+    {
+     "who": "ed",
+     "t": 341.2,
+     "text": "But the same dog might love a busier job, fetching a ball again and again. The point is to match the dog to the job, not the other way around."
+    },
+    {
+     "who": "hal",
+     "t": 350.13,
+     "text": "Not every dog wants to be a lap dog. Some want to be a fetch dog."
+    },
+    {
+     "who": "ed",
+     "t": 355.07,
+     "text": "And the authors say the dog needs a place to rest away from people, like a bed or a crate, and ideally a choice about whether to take part."
+    },
+    {
+     "who": "leo",
+     "t": 363.54,
+     "text": "One more surprise from that review. In an earlier experiment it describes, registered visiting dogs and ordinary pet dogs showed similar stress signs when strangers patted their heads, grabbed their harnesses and hugged them."
+    },
+    {
+     "who": "rosie",
+     "t": 379.14,
+     "text": "So the hug is for us, not for them."
+    },
+    {
+     "who": "leo",
+     "t": 381.6,
+     "text": "In that experiment, at least. So ask the person first, and give the dog a choice."
+    },
+    {
+     "who": "andria",
+     "t": 387.26,
+     "text": "And puppies? Can a puppy be a therapy dog?"
+    },
+    {
+     "who": "leo",
+     "t": 390.09,
+     "text": "The authors of that twelve-study review argue that puppies aren't ready for these settings yet. They suggest gentle, gradual new experiences first."
+    },
+    {
+     "who": "andria",
+     "t": 400.89,
+     "text": "Let me sum up. One: a service dog is trained to do specific tasks for one person with a disability, and some are trained to ignore other people. Two: a therapy dog visits many people, and may be expected to greet and engage with them."
+    },
+    {
+     "who": "andria",
+     "t": 415.83,
+     "text": "Three: the research on visiting dogs is small but mostly reassuring. Shorter trips and familiar places seem to help, and the reviewers suggest giving dogs time to explore and a choice about taking part."
+    },
+    {
+     "who": "hal",
+     "t": 428.63,
+     "text": "And for the rest of us: talk to the person, not the dog, and ask before you pet. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 435.33,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary or legal advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 445.11,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 451.49,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three sources: one U.S. government guidance page and two peer-reviewed open-access articles, both read in full. Everything is summarised in our own words. We name no breeds, products or businesses, and no organization other than the government agency and journals we cite. This is general information, not veterinary or legal advice.",
+    "checked": "December 2, 2026",
+    "items": [
+     {
+      "kind": "government guidance",
+      "title": "ADA Requirements: Service Animals",
+      "cite": "U.S. Department of Justice, Civil Rights Division, ADA.gov. Originally issued July 1, 2011; last updated February 28, 2020.",
+      "url": "https://www.ada.gov/resources/service-animals-2010-requirements/",
+      "supports": "Service animals are defined as dogs individually trained to do work or perform tasks for people with disabilities; examples include guiding people who are blind, alerting people who are deaf, and pulling a wheelchair."
+     },
+     {
+      "kind": "review (peer-reviewed; full text read)",
+      "title": "Dog Welfare, Well-Being and Behavior: Considerations for Selection, Evaluation and Suitability for Animal-Assisted Therapy",
+      "cite": "Winkle M, Johnson A, Mills D. Animals (Basel) 2020;10(11):2188. doi:10.3390/ani10112188. PMID 33238376, PMCID PMC7700550. Open access.",
+      "url": "https://doi.org/10.3390/ani10112188",
+      "supports": "In the 1930s Freud's dog Jofi joined his sessions, lying beside calm people and moving away from tense ones; assistance dogs are trained for tasks for one person's disability, typically placed with a single person until retirement, and may be trained to ignore other people; dogs in therapy work may work with many clients over their careers, and an excited bark of greeting can make a client feel special; example of a dog unsuited to being petted on a couch for hours who might enjoy an active fetching job; dogs need a rest place such as a bed or crate away from people; ideally dogs can choose whether to take part; describes an earlier study (Mongillo et al.) in which registered and pet dogs showed similar stress signs when unknown people patted their heads, grabbed their harnesses and hugged them."
+     },
+     {
+      "kind": "review (peer-reviewed; full text read)",
+      "title": "Therapy Dog Welfare Revisited: A Review of the Literature",
+      "cite": "Glenk LM, Foltin S. Veterinary Sciences 2021;8(10):226. doi:10.3390/vetsci8100226. PMID 34679056, PMCID PMC8538106. Open access.",
+      "url": "https://doi.org/10.3390/vetsci8100226",
+      "supports": "Twelve peer-reviewed studies from 2017 to 2021; settings included kindergarten, school and university campus; eight of twelve studies had fewer than ten dogs; no acute distress reported in any study and arousal markers mostly within the physiological range; transport of 50 to 60 minutes linked with higher arousal; familiar settings and regular visits linked with less arousal; recommends letting dogs explore each setting in their own time; being surrounded, restrained, or having recipients carry out actions on the dog linked with less comfort; most frequent stress behaviors in one study were panting, lip licking and yawning, and handler-perceived stress correlated with dog salivary cortisol; in an on-campus study handler self-reported stress was related to more stress behaviors in the dog; the authors argue puppies are not mature enough for these settings and favor gradual exposure."
+     }
+    ],
+    "notes": "The Freud story and the hug study are reported as the Winkle review describes them; we did not read the original sources. Findings are associations from small studies and do not show cause. The courtesy tip (talk to the person, ask before petting) is common courtesy, not a study result."
+   }
   }
  ],
  "bench": [
