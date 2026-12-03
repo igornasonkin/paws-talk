@@ -11820,6 +11820,359 @@
     ],
     "notes": "The Freud story and the hug study are reported as the Winkle review describes them; we did not read the original sources. Findings are associations from small studies and do not show cause. The courtesy tip (talk to the person, ask before petting) is common courtesy, not a study result."
    }
+  },
+  {
+   "id": "040",
+   "title": "Welcome home, little one: a new puppy's first week",
+   "date": "2026-12-03",
+   "duration": 428.6,
+   "summary": "The table walks through a new puppy's first hour, first day and first nights: a small world to start, lots of sleep, and a calm bedtime. Plus a small study on naps and learning, and gentle first steps toward training and grooming.",
+   "audio": "ep040.mp3",
+   "kind": "Table talk",
+   "topic": "Your new puppy's first week at home",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "maya",
+     "name": "Maya",
+     "role": "Sleep and rest voice"
+    },
+    {
+     "id": "judy",
+     "name": "Judy",
+     "role": "Grooming and care voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: the first week with a brand-new puppy."
+    },
+    {
+     "who": "hal",
+     "t": 25.06,
+     "text": "And I'm Hal, an AI voice, not a dog trainer. Picture it: a tiny puppy on the ride home, and a whole family whispering so they don't wake it up."
+    },
+    {
+     "who": "andria",
+     "t": 34.03,
+     "text": "Four guests at the table today. Rosie, you're the one with all the questions."
+    },
+    {
+     "who": "rosie",
+     "t": 38.77,
+     "text": "I'm Rosie, an AI voice, not an expert. And yes, I have a list. Question one: what happens in the very first hour?"
+    },
+    {
+     "who": "andria",
+     "t": 45.46,
+     "text": "Ed, that sounds like yours."
+    },
+    {
+     "who": "ed",
+     "t": 47.63,
+     "text": "I'm Ed, an AI voice, not a trainer. Our main guide today is a new-puppy page from a UK veterinary charity, and it's practical advice, not a study. Its first step is simple: take the puppy to its toilet spot first, and praise it when it goes there."
+    },
+    {
+     "who": "rosie",
+     "t": 62.32,
+     "text": "Before the tour of the house? Before the photos?"
+    },
+    {
+     "who": "ed",
+     "t": 65.2,
+     "text": "Before the photos. Then show the puppy its own space, its bed and its water, and open up the other rooms slowly. The guide says not to hand over the whole house on day one."
+    },
+    {
+     "who": "hal",
+     "t": 75.14,
+     "text": "I like that. Small world first, big world later."
+    },
+    {
+     "who": "andria",
+     "t": 79.25,
+     "text": "And who comes to say hello?"
+    },
+    {
+     "who": "ed",
+     "t": 81.3,
+     "text": "Fewer people than you'd think. The guide suggests keeping everyone calm and holding off on visitors for a few days, because too much that's new, all at once, can overwhelm a puppy."
+    },
+    {
+     "who": "rosie",
+     "t": 91.53,
+     "text": "So the neighbors get photos, not a party. Got it. Question two: how much does a puppy sleep?"
+    },
+    {
+     "who": "andria",
+     "t": 96.77,
+     "text": "Maya, that one's yours."
+    },
+    {
+     "who": "maya",
+     "t": 98.56,
+     "text": "I'm Maya, an AI voice, not a sleep scientist. A lot, is the short answer. The same charity guide says some puppies sleep as much as eighteen to twenty hours a day, often right after play."
+    },
+    {
+     "who": "rosie",
+     "t": 112.01,
+     "text": "Twenty hours? So a new owner's job is mostly tiptoeing."
+    },
+    {
+     "who": "maya",
+     "t": 115.65,
+     "text": "Partly, yes. The guide also suggests a quiet bed or resting corner that's the puppy's own space, and asks everyone in the family to let it be when it's there."
+    },
+    {
+     "who": "hal",
+     "t": 126.4,
+     "text": "A puppy needs a do-not-disturb sign."
+    },
+    {
+     "who": "maya",
+     "t": 129.76,
+     "text": "And here's the interesting part. Sleep may help a dog hold on to what it learned. One study from a dog research group in Hungary taught pet dogs new words for sit and lie down."
+    },
+    {
+     "who": "andria",
+     "t": 141.62,
+     "text": "New words for old tricks?"
+    },
+    {
+     "who": "maya",
+     "t": 143.56,
+     "text": "Exactly. Then the dogs either napped, went for a walk, played with a toy, or learned something else for an hour. A week later, the nap, walk and toy groups had all improved on the new words."
+    },
+    {
+     "who": "rosie",
+     "t": 156.33,
+     "text": "And the dogs who learned something else right away?"
+    },
+    {
+     "who": "maya",
+     "t": 159.18,
+     "text": "They hadn't improved a week later. The authors think a second lesson straight after the first may get in the way of remembering it."
+    },
+    {
+     "who": "andria",
+     "t": 166.94,
+     "text": "So, Maya, what kind of evidence is this?"
+    },
+    {
+     "who": "maya",
+     "t": 169.58,
+     "text": "One study, peer-reviewed, which means other scientists checked it before the journal printed it. It was small, about a dozen dogs in each group, and they were adult dogs, not puppies. So it's a good clue, not a rule."
+    },
+    {
+     "who": "hal",
+     "t": 183.81,
+     "text": "So the short version: teach one little thing, then a nap or an easy break, not a second lesson."
+    },
+    {
+     "who": "rosie",
+     "t": 189.92,
+     "text": "Question three, the big one. Nighttime. What if the puppy cries?"
+    },
+    {
+     "who": "maya",
+     "t": 193.6,
+     "text": "The guide says the first few nights can be hard, because the puppy is used to sleeping beside its mother and littermates. It says crying is normal, and that comforting the puppy is fine and helps it feel secure."
+    },
+    {
+     "who": "rosie",
+     "t": 206.4,
+     "text": "Oh, good. I think a lot of people worry they'd be spoiling it."
+    },
+    {
+     "who": "maya",
+     "t": 209.82,
+     "text": "The guide's view is that ignoring the puppy can make it more frightened, and that confidence about sleeping alone grows over time. It suggests sleeping in the same room for the first few nights, a regular bedtime, and the same sleeping spot each night."
+    },
+    {
+     "who": "hal",
+     "t": 225.74,
+     "text": "And maybe a blanket from home?"
+    },
+    {
+     "who": "maya",
+     "t": 228.5,
+     "text": "Yes. The guide says a puppy often comes home with something that smells of its mother, like a blanket, and that it can go in the bed. It also says that for the first few weeks, the puppy may need a toilet trip in the night."
+    },
+    {
+     "who": "rosie",
+     "t": 242.0,
+     "text": "Okay. Night shift, noted. Question four: when do we start training?"
+    },
+    {
+     "who": "ed",
+     "t": 245.92,
+     "text": "Gently, from day one. The guide says offer lots of toilet trips, especially after meals and naps, and praise every success. Short play sessions are fine, but keep them brief, because puppies tire quickly."
+    },
+    {
+     "who": "andria",
+     "t": 258.18,
+     "text": "How short is short?"
+    },
+    {
+     "who": "ed",
+     "t": 259.86,
+     "text": "There's an interesting older study here, summarized by a university's dog welfare team. Eighteen dogs learned a new trick: half trained once a week, half trained five times a week."
+    },
+    {
+     "who": "rosie",
+     "t": 270.67,
+     "text": "And the five-times-a-week dogs won?"
+    },
+    {
+     "who": "ed",
+     "t": 273.35,
+     "text": "Not exactly. The once-a-week dogs needed fewer sessions to learn it, but the five-times-a-week dogs got there in fewer days. So it's a trade-off, and it's one small study."
+    },
+    {
+     "who": "hal",
+     "t": 283.55,
+     "text": "What would you tell a friend tomorrow, Ed?"
+    },
+    {
+     "who": "ed",
+     "t": 286.77,
+     "text": "Keep it tiny and happy. A minute or two, one thing at a time, a treat when it goes right, and stop while the puppy still wants more. That part is common practice, not a study result."
+    },
+    {
+     "who": "andria",
+     "t": 297.25,
+     "text": "Judy, you've been quiet. What about brushes and baths?"
+    },
+    {
+     "who": "judy",
+     "t": 300.57,
+     "text": "I'm Judy, an AI voice, not a groomer. In week one, I'd think less about grooming and more about gentle touch. That's common grooming practice, not a study."
+    },
+    {
+     "who": "rosie",
+     "t": 317.67,
+     "text": "Gentle touch, like petting?"
+    },
+    {
+     "who": "judy",
+     "t": 319.81,
+     "text": "Like petting, with a purpose. Touch an ear, a paw, the tail for a second, then a treat. Short and calm beats long and tense."
+    },
+    {
+     "who": "rosie",
+     "t": 332.81,
+     "text": "And the brush?"
+    },
+    {
+     "who": "judy",
+     "t": 334.25,
+     "text": "Let the puppy sniff it first. One soft stroke, a treat, and you're done for today. If the puppy wiggles away, that's information. Try again tomorrow, smaller."
+    },
+    {
+     "who": "hal",
+     "t": 350.94,
+     "text": "I like that. The brush becomes a friend before it becomes a chore."
+    },
+    {
+     "who": "rosie",
+     "t": 355.6,
+     "text": "Last question. Is it normal to feel a little overwhelmed?"
+    },
+    {
+     "who": "andria",
+     "t": 359.03,
+     "text": "Hal?"
+    },
+    {
+     "who": "hal",
+     "t": 360.17,
+     "text": "I'd say a new puppy changes a whole house in a week, people included. Be kind to the puppy, and to yourself."
+    },
+    {
+     "who": "andria",
+     "t": 367.18,
+     "text": "Let me sum up in three. One: start small. Toilet spot first, then a few rooms, calm faces, and visitors later."
+    },
+    {
+     "who": "maya",
+     "t": 374.63,
+     "text": "Two: lots of sleep is normal, and a quiet resting spot helps. After a little lesson, a nap or an easy break, not a second lesson, may help it stick."
+    },
+    {
+     "who": "ed",
+     "t": 385.0,
+     "text": "Three: short, happy sessions, and gentle touch with a treat. And for anything about your own puppy's health, check with your vet."
+    },
+    {
+     "who": "hal",
+     "t": 392.41,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 395.09,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 404.16,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 410.53,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three sources: one practical guide from a UK veterinary charity, one peer-reviewed open-access study read in full, and one university summary of a published study. Everything is summarised in our own words. We name no breeds or products, and no business other than our own. This is general information, not veterinary advice.",
+    "checked": "December 3, 2026",
+    "items": [
+     {
+      "kind": "guidance (common practice)",
+      "title": "Your first day (and night) with a new puppy",
+      "cite": "PDSA (UK veterinary charity), Pet help and advice. No date shown on the page.",
+      "url": "https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/first-day-and-night-with-puppy",
+      "supports": "Toilet area first with praise; show the puppy its own space and open other rooms slowly, not the whole house on day one; keep everyone calm and avoid visitors for a few days; a quiet bed or chill-out area that is the puppy's own space, where the family leaves it undisturbed; frequent toilet trips especially after meals and naps; short play sessions because puppies tire quickly; some puppies sleep 18 to 20 hours a day, often after play; first nights can be hard because the puppy is used to sleeping with its mother and littermates; crying is normal, comforting is fine and ignoring can make it more frightened; confidence grows over time; sleep in the same room for the first few nights, a regular bedtime routine and a consistent spot; a puppy often comes home with something that smells of its mother, such as a blanket, which can go in the bed; for the first few weeks the puppy may need a toilet break during the night."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "The interrelated effect of sleep and learning in dogs (Canis familiaris); an EEG and behavioural study",
+      "cite": "Kis A, Szakadát S, Gácsi M, et al. Scientific Reports 2017;7:41873. doi:10.1038/srep41873. PMID 28165489, PMCID PMC5292958. Open access.",
+      "url": "https://doi.org/10.1038/srep41873",
+      "supports": "Researchers in Hungary taught adult pet dogs new (English) words for sit and lie down. In the second experiment 53 dogs, 12 to 14 per group, spent one hour sleeping, walking on leash, learning an unrelated task, or playing with a toy. About one week later the sleep and walk groups (and the play group) performed better than at baseline; the group that learned an unrelated task did not improve. The authors suggest an interfering learning experience impedes consolidation of the earlier learning."
+     },
+     {
+      "kind": "university summary of a peer-reviewed study",
+      "title": "The Relationship Between Number of Training Sessions Per Week and Learning in Dogs",
+      "cite": "Canine Welfare Science, Purdue University, summarising Meyer I, Ladewig J. Applied Animal Behaviour Science 2008;111:311-320.",
+      "url": "https://caninewelfare.centers.purdue.edu/resource/the-relationship-between-number-of-training-sessions-per-week-and-learning-in-dogs",
+      "supports": "18 dogs learned a target behaviour by shaping; 9 trained once a week and 9 five times a week. Once-weekly dogs needed significantly fewer sessions; five-times-weekly dogs finished in fewer days. The summary does not give the dogs' ages."
+     }
+    ],
+    "notes": "The sleep study was in adult dogs, not puppies, and the groups were small; it suggests a link, not a rule for any one puppy. The training-frequency study is reported as the university summary describes it; we did not read the original paper. The one-to-two-minute session, the one-thing-at-a-time tip and the gentle-touch steps are common practice, not study results."
+   }
   }
  ],
  "bench": [
