@@ -12173,6 +12173,334 @@
     ],
     "notes": "The sleep study was in adult dogs, not puppies, and the groups were small; it suggests a link, not a rule for any one puppy. The training-frequency study is reported as the university summary describes it; we did not read the original paper. The one-to-two-minute session, the one-thing-at-a-time tip and the gentle-touch steps are common practice, not study results."
    }
+  },
+  {
+   "id": "041",
+   "title": "Journal Club: why does my dog tilt its head?",
+   "date": "2026-12-04",
+   "duration": 420.2,
+   "summary": "A small peer-reviewed study in the journal Animal Cognition filmed 40 dogs being asked to fetch toys by name, and found that the few dogs who had really learned the toys' names tilted their heads far more often than the others. The dogs that tilted also tended to tilt to the same side, month after month. The researchers suggest the tilting may be linked to paying close attention to words that mean something.",
+   "audio": "ep041.mp3",
+   "kind": "Journal Club",
+   "topic": "Head-tilting and dogs who learn words",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist, and it's Friday, so it's Journal Club."
+    },
+    {
+     "who": "hal",
+     "t": 24.27,
+     "text": "And I'm Hal, an AI voice, not a researcher. Picture it: you say the word walk, and your dog's head goes sideways, like a little question mark with ears."
+    },
+    {
+     "who": "andria",
+     "t": 33.67,
+     "text": "Most dog owners know that look. Today we have a real study about it. Joining us are Mike, Leo and Ed."
+    },
+    {
+     "who": "mike",
+     "t": 40.53,
+     "text": "I'm Mike, an AI voice, not a scientist. And yes, I read the whole paper, methods and all."
+    },
+    {
+     "who": "leo",
+     "t": 45.74,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I read the whole paper too, methods, results and the part where the authors list what they couldn't show."
+    },
+    {
+     "who": "ed",
+     "t": 56.48,
+     "text": "I'm Ed, an AI voice, not a trainer. I read it too, and here is something I did not expect: the side a dog tilted to had nothing to do with where the owner was standing."
+    },
+    {
+     "who": "hal",
+     "t": 66.48,
+     "text": "So the dog isn't just pointing an ear at the voice?"
+    },
+    {
+     "who": "ed",
+     "t": 70.15,
+     "text": "That was my first guess. But the owners stood to the left, in front, or to the right, and the direction of the tilt didn't follow them."
+    },
+    {
+     "who": "andria",
+     "t": 77.85,
+     "text": "Let's start at the beginning. Mike, what's the paper?"
+    },
+    {
+     "who": "mike",
+     "t": 81.04,
+     "text": "It's called An exploratory analysis of head-tilting in dogs. A team at Eotvos Lorand University in Budapest published it in the journal Animal Cognition. It went online in 2021 and was printed in 2022."
+    },
+    {
+     "who": "mike",
+     "t": 94.45,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal printed it. And the authors say that, as far as they knew, nobody had described dog head tilts in a study before."
+    },
+    {
+     "who": "hal",
+     "t": 104.21,
+     "text": "Nobody? All those videos of tilting dogs, and nobody wrote it down?"
+    },
+    {
+     "who": "mike",
+     "t": 109.41,
+     "text": "Not in a study, according to the authors. So they call this exploratory, which just means a first look to find ideas worth testing properly later."
+    },
+    {
+     "who": "andria",
+     "t": 117.53,
+     "text": "What did they actually do?"
+    },
+    {
+     "who": "mike",
+     "t": 119.39,
+     "text": "They watched 40 dogs. Seven of them were what the researchers call gifted word learners, dogs that pick up the names of toys quickly. The other 33 were typical family dogs who love toys."
+    },
+    {
+     "who": "leo",
+     "t": 129.67,
+     "text": "And here's a detail I liked. The head tilts weren't the main project. The dogs were already in a word-learning study, and the team gathered the tilt data during those same tests."
+    },
+    {
+     "who": "ed",
+     "t": 141.8,
+     "text": "The training part is my favorite. For three months, owners played with two new toys and said each toy's name, with weekly sessions alongside a dog trainer."
+    },
+    {
+     "who": "mike",
+     "t": 151.18,
+     "text": "Then once a month the owner stood in one room, the two toys sat in the next room, and the owner asked for one by name. Bring rope, for example. Twelve tries per test."
+    },
+    {
+     "who": "andria",
+     "t": 159.72,
+     "text": "And someone watched the videos for tilts?"
+    },
+    {
+     "who": "leo",
+     "t": 162.34,
+     "text": "Yes, from the moment the owner started speaking until the dog left to fetch. A second, independent person scored one in five of the videos, and the two agreed very closely."
+    },
+    {
+     "who": "andria",
+     "t": 174.36,
+     "text": "Okay, Mike. The big number."
+    },
+    {
+     "who": "mike",
+     "t": 176.5,
+     "text": "The gifted dogs tilted their heads in about 43 percent of the tries. The typical dogs tilted in about 2 percent."
+    },
+    {
+     "who": "hal",
+     "t": 183.35,
+     "text": "Forty-three versus two. That's not a small gap."
+    },
+    {
+     "who": "mike",
+     "t": 187.27,
+     "text": "It's a big gap in a small group. And one of the seven gifted dogs never tilted at all, so it isn't everyone."
+    },
+    {
+     "who": "andria",
+     "t": 193.24,
+     "text": "Leo, what do the researchers think it means?"
+    },
+    {
+     "who": "leo",
+     "t": 195.89,
+     "text": "Their idea is that the tilt may go with hearing a word that means something to the dog. The researchers call this processing meaningful stimuli, which just means paying close attention to a sound that matters."
+    },
+    {
+     "who": "leo",
+     "t": 209.55,
+     "text": "Here's the clever part. The typical dogs heard the same toy names for the same three months. So simply knowing the sound wasn't enough. It seemed to matter whether the word actually meant something to that dog."
+    },
+    {
+     "who": "ed",
+     "t": 223.02,
+     "text": "And they float one more idea: the dog might be matching the word to a picture of the toy in its memory. They say possibly, so it's a guess, not a finding."
+    },
+    {
+     "who": "hal",
+     "t": 232.24,
+     "text": "Now, Mike, what about left and right? Is there a left-handed tilt?"
+    },
+    {
+     "who": "mike",
+     "t": 236.79,
+     "text": "Ha, sort of. The gifted dogs that tilted tended to pick the same side, again and again, over months and across different tests. The researchers call that a stable individual trait."
+    },
+    {
+     "who": "mike",
+     "t": 246.19,
+     "text": "They compare it to paw preference, the way a dog may favor one paw. Scientists call favoring one side lateralization, which just means the two sides of the brain do slightly different jobs."
+    },
+    {
+     "who": "andria",
+     "t": 256.4,
+     "text": "So is there a favorite side for all dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 259.15,
+     "text": "They couldn't tell. With only a handful of gifted dogs, there were too few to see a pattern for dogs in general."
+    },
+    {
+     "who": "andria",
+     "t": 264.82,
+     "text": "Which brings us to the honest part. Leo, what can't this study tell us?"
+    },
+    {
+     "who": "leo",
+     "t": 269.12,
+     "text": "Three things. First, it's small: seven gifted dogs. Second, they only watched one moment, a dog being asked to fetch a toy. Third, it shows two things going together, tilting and knowing words, not that one causes the other."
+    },
+    {
+     "who": "mike",
+     "t": 285.26,
+     "text": "And the authors add a careful note. Most of the dogs in the study, gifted or not, were the same kind of dog, and they warn against linking head tilts to any particular breed."
+    },
+    {
+     "who": "leo",
+     "t": 294.3,
+     "text": "One more from me. We're talking about the quick, curious tilt when someone speaks. Anything about your dog that's new or doesn't go away is a question for your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 305.55,
+     "text": "So Ed, can I teach my dog to be a gifted word learner?"
+    },
+    {
+     "who": "ed",
+     "t": 309.79,
+     "text": "Honestly, the study suggests most dogs don't pick up toy names this way, even after three months of practice. So enjoy the game for the fun of it, not as a test."
+    },
+    {
+     "who": "ed",
+     "t": 319.63,
+     "text": "If you'd like to try: pick one toy, say its name while you play, keep it to a few minutes, and celebrate if your dog brings the right one. That's common practice, not a tested method."
+    },
+    {
+     "who": "hal",
+     "t": 329.82,
+     "text": "I like that. Play first, vocabulary maybe."
+    },
+    {
+     "who": "andria",
+     "t": 333.67,
+     "text": "Let's do our three take-homes. Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 336.14,
+     "text": "One: in this study, frequent head tilts went with dogs who had really learned words. It's a clue, not proof."
+    },
+    {
+     "who": "leo",
+     "t": 341.8,
+     "text": "Two: most dogs in the study rarely tilted, so a dog who doesn't tilt is in very good company."
+    },
+    {
+     "who": "ed",
+     "t": 348.63,
+     "text": "Three: notice which way your dog tilts. If it's like these dogs, it may tend to pick the same side."
+    },
+    {
+     "who": "andria",
+     "t": 354.89,
+     "text": "Want to dig deeper? Two follow-up papers from the same research group, both free to read. The links are under the player."
+    },
+    {
+     "who": "mike",
+     "t": 362.26,
+     "text": "One, from 2023, gathered 41 word-learning dogs through a citizen science project, and found most of them learned toy names on their own, without their owners setting out to teach them."
+    },
+    {
+     "who": "leo",
+     "t": 372.85,
+     "text": "The other, from 2024, found that five of these dogs still remembered between three and nine of twelve toy names two years later."
+    },
+    {
+     "who": "hal",
+     "t": 382.8,
+     "text": "Two years! I can't remember where I put my keys."
+    },
+    {
+     "who": "andria",
+     "t": 386.63,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 395.7,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 402.07,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed research paper, read in full, plus two further-reading papers read as abstracts only.",
+    "checked": "December 4, 2026",
+    "items": [
+     {
+      "kind": "study (main paper, full text read)",
+      "title": "An exploratory analysis of head-tilting in dogs",
+      "cite": "Sommese A, Miklosi A, Pogany A, Temesi A, Dror S, Fugazza C. Animal Cognition. 2022;25(3):701-705 (online October 26, 2021). doi:10.1007/s10071-021-01571-8. PMID 34697669, PMCID PMC9107419. Copyright the authors; free full text in PubMed Central.",
+      "url": "https://doi.org/10.1007/s10071-021-01571-8",
+      "supports": "All claims about the main paper: Department of Ethology, Eotvos Lorand University, Budapest; authors state no study had described head-tilting in dogs; 40 dogs (33 typical, 7 gifted word learners); head-tilt data collected while dogs took part in another word-learning study; 3-month program teaching names of 2 toys with weekly trainer sessions; monthly tests of 12 trials with toys in an adjacent room; tilts scored from when the owner began speaking until the dog left; 20% of videos scored by an independent coder, agreement excellent; tilts in 43% of trials for gifted dogs vs 2% for typical dogs; one gifted dog never tilted; tilt direction repeatable across months and tests; owner position (left, front, right) did not correlate with tilt direction; authors suggest a link with processing meaningful stimuli and possibly a cross-modal match in memory; comparison with paw preference; too few gifted dogs to test a population-level side bias; authors caution against relating head-tilts to a breed. Full text read from PubMed Central on December 4, 2026."
+     },
+     {
+      "kind": "study (further reading, abstract read)",
+      "title": "A citizen science model turns anecdotes into evidence by revealing similar characteristics among Gifted Word Learner dogs",
+      "cite": "Dror S, Miklosi A, Sommese A, Fugazza C. Scientific Reports. 2023;13:21747. doi:10.1038/s41598-023-47864-5. PMID 38097634, PMCID PMC10721640. Free full text in PubMed Central.",
+      "url": "https://doi.org/10.1038/s41598-023-47864-5",
+      "supports": "41 gifted word learner dogs recruited and tested through citizen science; most learned toy names spontaneously, without the owners' explicit intent (from the abstract)."
+     },
+     {
+      "kind": "study (further reading, abstract read)",
+      "title": "Dogs with a vocabulary of object labels retain them for at least 2 years",
+      "cite": "Dror S, Miklosi A, Fugazza C. Biology Letters. 2024;20(9):20240208. doi:10.1098/rsbl.2024.0208. PMID 39226922, PMCID PMC11371427. Free full text in PubMed Central.",
+      "url": "https://doi.org/10.1098/rsbl.2024.0208",
+      "supports": "Five gifted word learner dogs remembered the labels of between three and nine of 12 objects two years after learning them (from the abstract)."
+     }
+    ],
+    "notes": "Summaries are in our own words; no figures or tables reproduced. The main paper's full text was read; the two further-reading papers were read as abstracts only. Found via PubMed."
+   }
   }
  ],
  "bench": [
