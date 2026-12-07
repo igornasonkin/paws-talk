@@ -13085,6 +13085,344 @@
     ],
     "notes": "The study reports what was observed in young dogs from one UK guide dog program, from a few types of dogs; it shows associations, not causes, and may not apply to every dog or home. The three-step practice plan (easier setting, short sessions, valuable rewards) is common training practice, not a tested result from these sources."
    }
+  },
+  {
+   "id": "044",
+   "title": "Bath day by the calendar: how often, what pH means, and the seasons of a coat",
+   "date": "2026-12-07",
+   "duration": 501.2,
+   "summary": "How often does a dog really need a bath, and what does 'pH' on a shampoo bottle have to do with it? The table looks at a recent study that measured the skin of 149 dogs, and at professional guidance on bath frequency and on the way a coat changes through the year.",
+   "audio": "ep044.mp3",
+   "kind": "Table talk",
+   "topic": "Skin and coat care: bath frequency, pH and seasons",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "judy",
+     "name": "Judy",
+     "role": "Grooming and care voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: bath day. How often, what pH means, and how a coat changes with the seasons."
+    },
+    {
+     "who": "hal",
+     "t": 28.1,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. I'm picturing a dog who has just heard the bath tap turn on, and is now very interested in the far corner of the garden."
+    },
+    {
+     "who": "andria",
+     "t": 39.27,
+     "text": "We know that dog. At the table today, Judy, our grooming and care voice."
+    },
+    {
+     "who": "judy",
+     "t": 43.81,
+     "text": "Hello. I'm Judy, an AI voice, not a groomer. I'm happy to talk about baths, as long as we keep them calm."
+    },
+    {
+     "who": "andria",
+     "t": 55.21,
+     "text": "Mike, our canine science voice."
+    },
+    {
+     "who": "mike",
+     "t": 57.5,
+     "text": "I'm Mike, an AI voice, not a scientist. I brought a study, as usual."
+    },
+    {
+     "who": "andria",
+     "t": 61.82,
+     "text": "And Rosie, who asks the questions we're all thinking."
+    },
+    {
+     "who": "rosie",
+     "t": 65.15,
+     "text": "I'm Rosie, an AI voice, not an expert. And my first question is the big one. How often should a dog get a bath?"
+    },
+    {
+     "who": "judy",
+     "t": 71.55,
+     "text": "There isn't one number for every dog. A veterinary teaching hospital's page says it depends on the coat, the fur length and what the dog gets up to."
+    },
+    {
+     "who": "judy",
+     "t": 86.4,
+     "text": "That same page says that, in general, a bath about once a week with a veterinary shampoo, one made for dogs, is fine. And it warns that bathing too often can strip the coat of its protective oils."
+    },
+    {
+     "who": "rosie",
+     "t": 107.72,
+     "text": "So once a week is okay, but not a must?"
+    },
+    {
+     "who": "judy",
+     "t": 110.49,
+     "text": "Right. The page says it depends on the dog. And if your dog has a skin problem, your own vet sets the schedule."
+    },
+    {
+     "who": "hal",
+     "t": 121.6,
+     "text": "So the bath is a tool, not a ritual."
+    },
+    {
+     "who": "rosie",
+     "t": 124.88,
+     "text": "Okay, can I use my own shampoo? It smells amazing."
+    },
+    {
+     "who": "judy",
+     "t": 128.26,
+     "text": "The same hospital page says to use products made for dogs. It says dish soap and human shampoo can strip natural oils and may bother the skin."
+    },
+    {
+     "who": "andria",
+     "t": 144.27,
+     "text": "Mike, here's where pH comes in, right?"
+    },
+    {
+     "who": "mike",
+     "t": 146.88,
+     "text": "Right. pH is just a scale for how acidic or how alkaline something is. Seven is neutral, like plain water. Lower numbers are more acidic."
+    },
+    {
+     "who": "mike",
+     "t": 154.99,
+     "text": "The study's authors describe dog skin as more alkaline than human skin. In other words, a dog's skin is less acidic than ours."
+    },
+    {
+     "who": "rosie",
+     "t": 162.41,
+     "text": "So a shampoo made for my skin isn't made for theirs."
+    },
+    {
+     "who": "mike",
+     "t": 165.75,
+     "text": "Maybe, but none of our sources tested that. The page's own reason is the skin's natural oils."
+    },
+    {
+     "who": "andria",
+     "t": 171.36,
+     "text": "Tell us about your study."
+    },
+    {
+     "who": "mike",
+     "t": 173.16,
+     "text": "It's a peer-reviewed study from 2025 in a veterinary skin journal. Peer-reviewed means other scientists checked it before the journal printed it. A team in South Korea measured the skin of 149 dogs with no skin problems, mostly dogs in for a routine check-up."
+    },
+    {
+     "who": "mike",
+     "t": 187.83,
+     "text": "They used a meter on one patch of skin, the belly near the back legs. They measured moisture, pH and skin oil."
+    },
+    {
+     "who": "hal",
+     "t": 193.99,
+     "text": "What did they find?"
+    },
+    {
+     "who": "mike",
+     "t": 196.15,
+     "text": "The typical pH in each age group fell between about 5.9 and 6.6. Dogs over 13 had less moisture in their skin than dogs aged 1 to 12."
+    },
+    {
+     "who": "mike",
+     "t": 205.6,
+     "text": "The oldest dogs also had a lower pH than dogs aged 1 to 6. The authors point out that's the opposite of what's been reported in people."
+    },
+    {
+     "who": "rosie",
+     "t": 213.63,
+     "text": "Wait, so dog skin changes as they get older, just like ours, but not in the same direction?"
+    },
+    {
+     "who": "mike",
+     "t": 218.95,
+     "text": "In this study, for pH, yes, though it compared age groups, not the same dogs over time. Moisture and pH also differed between some of the breeds compared. The study found no clear difference between males and females."
+    },
+    {
+     "who": "hal",
+     "t": 230.82,
+     "text": "So even inside one study, there's no single 'dog skin'."
+    },
+    {
+     "who": "mike",
+     "t": 235.34,
+     "text": "Exactly. One more detail I liked: the authors mention an earlier study that found excited dogs had more alkaline skin than calm dogs. They also note that most of a dog's sweat glands are of one type, called apocrine."
+    },
+    {
+     "who": "rosie",
+     "t": 247.29,
+     "text": "So a wiggly dog in the bath might be changing the numbers?"
+    },
+    {
+     "who": "mike",
+     "t": 250.66,
+     "text": "It's a fun guess, but only a guess. None of our sources measured dogs at bath time."
+    },
+    {
+     "who": "andria",
+     "t": 255.54,
+     "text": "And the honest part, Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 257.37,
+     "text": "It's one study, from one country, mostly small dogs, and only one spot on the body. The authors say bathing habits and home temperature and humidity weren't fully controlled. So it's a good clue about how much skin varies, not a bath plan."
+    },
+    {
+     "who": "andria",
+     "t": 269.72,
+     "text": "Let's talk seasons. Mike, did your study think about seasons at all?"
+    },
+    {
+     "who": "mike",
+     "t": 273.93,
+     "text": "Yes. They did most of the measuring in spring and autumn, to keep the seasons from skewing the numbers. So the researchers think seasons could change the readings."
+    },
+    {
+     "who": "judy",
+     "t": 281.88,
+     "text": "And coats certainly notice the seasons. A veterinary hospital association's page for pet owners says many dogs shed heavily in spring and again in autumn, as the temperature changes. A thicker coat grows for winter and comes out in spring."
+    },
+    {
+     "who": "judy",
+     "t": 307.95,
+     "text": "It also says pets that live mostly indoors, with lights on and a steady temperature, may shed more evenly through the year."
+    },
+    {
+     "who": "hal",
+     "t": 320.7,
+     "text": "So a sofa dog might be shedding a little, all year, instead of all at once."
+    },
+    {
+     "who": "judy",
+     "t": 325.98,
+     "text": "That's what the page suggests. Either way, the same page says regular brushing does more for shedding than extra baths. A bath loosens some hair, but bathing too often can dry the skin."
+    },
+    {
+     "who": "rosie",
+     "t": 345.74,
+     "text": "How much brushing are we talking about?"
+    },
+    {
+     "who": "judy",
+     "t": 348.38,
+     "text": "That page suggests about five to ten minutes, two or three times a week, with a brush that suits the coat. And brush right down to the skin, where the loose undercoat sits."
+    },
+    {
+     "who": "judy",
+     "t": 366.32,
+     "text": "One tip for bath day: if your dog has longer fur, comb it out before the bath. The teaching hospital's page notes that wet fur mats more easily than dry fur."
+    },
+    {
+     "who": "rosie",
+     "t": 383.46,
+     "text": "Brush first, then bathe. Got it. What about the bath itself?"
+    },
+    {
+     "who": "judy",
+     "t": 386.97,
+     "text": "This part is common grooming practice, not a tested result. Lukewarm water, keep it out of the eyes and ears, rinse until the water runs clear, and dry gently."
+    },
+    {
+     "who": "judy",
+     "t": 404.72,
+     "text": "And keep it short and pleasant. A few treats, a calm voice, and stop before your dog has had enough."
+    },
+    {
+     "who": "andria",
+     "t": 415.2,
+     "text": "When is it time to call the vet?"
+    },
+    {
+     "who": "judy",
+     "t": 417.35,
+     "text": "The association's page says to call your vet for bald patches, red or crusty skin, or a sudden, big jump in shedding. Seasonal shedding is common; patches are a reason to call."
+    },
+    {
+     "who": "andria",
+     "t": 437.35,
+     "text": "Let me sum up. One: there's no single bath schedule. One veterinary page says a weekly bath with a veterinary dog shampoo is generally fine, and too often can strip the coat's oils."
+    },
+    {
+     "who": "andria",
+     "t": 448.92,
+     "text": "Two: one study's authors say dog skin is less acidic than ours, and they found it differed between age groups and between some breeds. Three: many coats change with the seasons, and brushing does more for shedding than extra baths."
+    },
+    {
+     "who": "hal",
+     "t": 463.17,
+     "text": "I like that. Brush often, bathe when needed, keep it kind."
+    },
+    {
+     "who": "andria",
+     "t": 467.69,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 476.75,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 483.13,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three sources: one peer-reviewed study read in full, and two pages of guidance for pet owners from veterinary organizations. Everything is summarised in our own words. We name no breeds or products, and no business other than our own. This is general information, not veterinary advice.",
+    "checked": "December 7, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Variations in skin biophysical parameters with age, sex and breed in dogs",
+      "cite": "Kwon J-S, Bok E-Y, Kim D, Hong C-Y, Choe Y-h, Kim J, Hwang TS, Lee S-L, Yoon J-S. Veterinary Dermatology 2025;36:689-695. doi:10.1111/vde.13367. PMID 40525614, PMCID PMC12420860.",
+      "url": "https://doi.org/10.1111/vde.13367",
+      "supports": "149 dogs without skin problems, mostly seen for routine check-ups at a university veterinary hospital in South Korea. Skin moisture, pH and skin oil were measured with a meter on the inguinal area (belly near the hind legs), mainly in spring and autumn to reduce seasonal influence. Median pH by age group: 6.18 (under 1 year), 6.58 (1 to 6), 6.55 (7 to 12), 5.92 (over 13); dogs over 13 had lower pH than dogs aged 1 to 6, and lower skin moisture than dogs aged 1 to 6 and 7 to 12. The authors note the pH trend with age is contrary to previous findings in humans. Moisture and pH differed between some of the five breeds compared; no significant differences between sex groups. The introduction states that dog skin pH is more alkaline than human skin; the discussion cites an earlier study finding higher skin pH in excited dogs, and notes dogs have mainly apocrine sweat glands. Limitations named by the authors: living conditions (temperature, humidity) and bathing frequency not fully controlled; one body site only; relatively small sample, mainly small breeds."
+     },
+     {
+      "kind": "guideline (veterinary teaching hospital, owner guidance)",
+      "title": "Bathing your dog",
+      "cite": "Washington State University Veterinary Teaching Hospital, 2021.",
+      "url": "https://hospital.vetmed.wsu.edu/2021/11/10/bathing-your-dog/",
+      "supports": "In general, bathing with a veterinary shampoo (one made for dogs) about once a week is fine; the right frequency depends on fur length, activities and health; bathing too often can strip the coat of protective oils; use products made for dogs, as dish soap and human shampoo can strip natural oils and may irritate the skin; comb longer fur before bathing because wet fur mats more than dry fur; follow your veterinarian's instructions for any special schedule."
+     },
+     {
+      "kind": "guideline (veterinary professional association, owner guidance)",
+      "title": "Why Does My Pet Shed? Causes, Seasonal Changes, and When to Worry",
+      "cite": "American Animal Hospital Association (AAHA), pet owner education page, undated.",
+      "url": "https://aaha.org/your-pet/pet-owner-education/ask-aaha/pets-and-shedding/",
+      "supports": "Many pets shed heavily in spring and fall as temperatures change, growing a thicker winter coat and shedding it in spring; indoor pets with artificial lighting and stable temperatures may shed more evenly year-round; brushing 5 to 10 minutes 2 to 3 times a week, with a brush suited to the coat and down to the skin; bathing removes some loose hair but too-frequent bathing can dry the skin, and regular brushing is more effective for shedding; contact a veterinarian for bald spots, red, irritated or crusted skin, or a sudden or dramatic increase in shedding."
+     }
+    ],
+    "notes": "The study shows how skin measurements varied between groups of dogs at one body site; it does not test shampoos or bath schedules and may not apply to every dog. Lukewarm water, keeping water out of the eyes and ears, rinsing well, gentle drying and short, pleasant sessions are common grooming practice, not tested results from these sources."
+   }
   }
  ],
  "bench": [
