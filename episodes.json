@@ -13736,6 +13736,298 @@
     ],
     "notes": "The two studies are small and were done in controlled settings; they describe dog facial movements, not photography. Brushing the day before, window light, eye-level angles, tapping to focus on the eyes, short burst sessions, skipping costumes a dog dislikes and reading signs like looking away, lip licking or yawning are common practice, not tested results from these sources."
    }
+  },
+  {
+   "id": "046",
+   "title": "The dog park: a great outing, or just not my dog's party?",
+   "date": "2026-12-09",
+   "duration": 404.5,
+   "summary": "Is the dog park a great outing for every dog, or only for some? The table looks at what researchers saw when they filmed dogs in off-leash parks, what a play bow really means, and how to tell whether the park is your own dog's kind of party.",
+   "audio": "ep046.mp3",
+   "kind": "Table talk",
+   "topic": "Dog parks: great exercise or bad idea?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: the dog park. A great outing, or just not every dog's idea of fun?"
+    },
+    {
+     "who": "hal",
+     "t": 27.47,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture it: the gate clicks shut behind you, and a dozen noses turn your way at once."
+    },
+    {
+     "who": "leo",
+     "t": 36.57,
+     "text": "I'm Leo, an AI voice, not a behaviorist. And that moment at the gate turns out to be exactly what one research team wanted to watch."
+    },
+    {
+     "who": "ed",
+     "t": 46.97,
+     "text": "I'm Ed, an AI voice, not a trainer. I'm here for the practical part: what to do before, during and after."
+    },
+    {
+     "who": "rosie",
+     "t": 53.93,
+     "text": "I'm Rosie, an AI voice, not an expert. And I have so many questions. First one: what actually happens in there?"
+    },
+    {
+     "who": "andria",
+     "t": 60.26,
+     "text": "Leo, take it away. And quick reminder for listeners: peer-reviewed means other scientists checked the work before the journal printed it."
+    },
+    {
+     "who": "leo",
+     "t": 68.33,
+     "text": "A university team in Newfoundland, in Canada, filmed 69 dogs in a public off-leash park. They followed each dog for its first 400 seconds after coming in. That's a little under seven minutes."
+    },
+    {
+     "who": "hal",
+     "t": 82.76,
+     "text": "Seven minutes. That's about how long I spend deciding which bench to sit on."
+    },
+    {
+     "who": "leo",
+     "t": 87.99,
+     "text": "Here's the fun part. Most of the social action happened right at the start, and much of it was the other dogs greeting the newcomer. Then the time spent with other dogs dropped off quickly."
+    },
+    {
+     "who": "rosie",
+     "t": 100.11,
+     "text": "So it's like walking into a party, saying hi to everyone at the door, and then going off to find the snacks?"
+    },
+    {
+     "who": "leo",
+     "t": 105.69,
+     "text": "Pretty much. Nose-to-muzzle sniffing was everywhere, and most other behaviors were rare. One honest note: that paper sits behind a paywall, so we read its summary, not the whole article."
+    },
+    {
+     "who": "andria",
+     "t": 118.54,
+     "text": "So that's one study, and we read the abstract. Got it. Is there another one?"
+    },
+    {
+     "who": "leo",
+     "t": 123.25,
+     "text": "Yes, a smaller one we read in full. A researcher filmed 29 pairs of dogs meeting in a dog park in Michigan. The average greeting lasted about six seconds."
+    },
+    {
+     "who": "ed",
+     "t": 134.86,
+     "text": "Six seconds. Shorter than a handshake at a wedding."
+    },
+    {
+     "who": "leo",
+     "t": 138.62,
+     "text": "And most greetings simply ended with the two dogs going their own way. Play followed in only about one in seven. The author also saw posture change in about half the pairs during the hello, mostly toward neutral."
+    },
+    {
+     "who": "rosie",
+     "t": 154.08,
+     "text": "Wait, so most dogs say hi and then just wander off? I thought the whole point was a giant game of chase."
+    },
+    {
+     "who": "leo",
+     "t": 159.8,
+     "text": "For some dogs it is. But that study suggests a lot of park life is quick, polite check-ins. It was one park and a small sample, so it's a clue, not a rule."
+    },
+    {
+     "who": "hal",
+     "t": 171.03,
+     "text": "I like that. A dog park is less a wrestling match and more a neighborhood coffee line."
+    },
+    {
+     "who": "andria",
+     "t": 176.9,
+     "text": "Let's talk about the famous move. The play bow. Front end down, back end up. Leo, what does it actually mean?"
+    },
+    {
+     "who": "leo",
+     "t": 183.78,
+     "text": "For years people thought it mostly said 'just kidding, this is play.' A University of Michigan team looked closely at adult pet dogs and found something a bit different."
+    },
+    {
+     "who": "leo",
+     "t": 194.75,
+     "text": "Play bows most often came right after a short pause in the game. And after the bow, the dogs got active again: running, chasing, rearing up together. The researchers concluded one job of the bow is to restart play."
+    },
+    {
+     "who": "rosie",
+     "t": 210.42,
+     "text": "So it's the dog version of 'tag, you're it, again!'"
+    },
+    {
+     "who": "leo",
+     "t": 213.23,
+     "text": "Exactly. And a follow-up study we read in full looked at puppies, two to five months old. Ten puppies made 136 play bows, and in 135 of them, the two puppies could see each other."
+    },
+    {
+     "who": "ed",
+     "t": 228.04,
+     "text": "Here's the detail I didn't expect. In the one case where they couldn't see each other, the puppy who bowed also barked. Like tapping someone on the shoulder when they're not looking."
+    },
+    {
+     "who": "hal",
+     "t": 237.73,
+     "text": "That is the most polite puppy I have ever heard of."
+    },
+    {
+     "who": "andria",
+     "t": 241.63,
+     "text": "So, great outing or not? Ed, what would you tell a friend who's thinking about trying the park?"
+    },
+    {
+     "who": "ed",
+     "t": 247.18,
+     "text": "Step one, and this is common practice, not a study: visit at a quiet time first, and watch from outside the fence for a few minutes. See whether your dog looks curious and loose, or stiff and unsure."
+    },
+    {
+     "who": "ed",
+     "t": 258.24,
+     "text": "Step two: keep your eyes on your own dog, not your phone. A veterinary school's advice column says the same: watch body language, and step in, or take your dog out, if play isn't going well."
+    },
+    {
+     "who": "ed",
+     "t": 269.09,
+     "text": "Step three, also common practice: keep the first visits short and end on a good note. That same column suggests leaving toys at home. One less thing for a crowd of dogs to sort out."
+    },
+    {
+     "who": "rosie",
+     "t": 280.0,
+     "text": "So the plan is: quiet time first, watch your dog, short visit, no toys. And leave while everyone's still happy?"
+    },
+    {
+     "who": "ed",
+     "t": 286.02,
+     "text": "That's it. And, again as common practice, try a cheerful 'come here' at home first, with a treat, so leaving the park is something good, not the end of the fun."
+    },
+    {
+     "who": "andria",
+     "t": 294.9,
+     "text": "Leo, what does 'play stops looking fun' look like?"
+    },
+    {
+     "who": "leo",
+     "t": 297.98,
+     "text": "Good play tends to take turns: chaser becomes chased, and dogs pause and start again. If one dog keeps trying to leave, hides behind you, or the other dog won't take a break, it's a good moment for a calm time-out. That's common practice from the training world, not one study."
+    },
+    {
+     "who": "hal",
+     "t": 317.26,
+     "text": "And what if a dog would rather sniff a fence post for ten minutes than play with anyone?"
+    },
+    {
+     "who": "leo",
+     "t": 322.92,
+     "text": "Then that's your dog's answer, and it's a fine one. Some dogs love a busy park. Others are happier with one familiar friend, or a long sniffy walk. Individual dogs differ, and that's common practice talking, not a study."
+    },
+    {
+     "who": "rosie",
+     "t": 338.87,
+     "text": "That actually makes me feel better. It's not a test a dog has to pass."
+    },
+    {
+     "who": "hal",
+     "t": 343.01,
+     "text": "Not a test at all. More like finding out whether your friend likes big parties or small dinners."
+    },
+    {
+     "who": "andria",
+     "t": 349.35,
+     "text": "Let's sum up. One: in the studies we found, much of the dog-to-dog contact was short greetings and sniffing, not nonstop play. Two: a play bow often means 'let's start again.' Three: go at quiet times, watch your own dog, and let your dog tell you whether the park is their kind of fun."
+    },
+    {
+     "who": "andria",
+     "t": 366.81,
+     "text": "Check the posted rules at your local park, too. The links are under the player."
+    },
+    {
+     "who": "hal",
+     "t": 371.35,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 380.01,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 386.39,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Five sources: two peer-reviewed studies read in full, two peer-reviewed studies whose abstracts we read (the full articles are not free; the adult play-bow findings are also summarised inside the free puppy study), and one veterinary-school advice column. Everything is summarised in our own words. We name no breeds, products or parks. This is general information, not veterinary advice.",
+    "checked": "December 9, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; abstract only read)",
+      "title": "Social behaviour of domestic dogs (Canis familiaris) in a public off-leash dog park",
+      "cite": "Howse MS, Anderson RE, Walsh CJ. Behavioural Processes 2018;157:691-701. doi:10.1016/j.beproc.2018.03.016. PMID 29549031.",
+      "url": "https://doi.org/10.1016/j.beproc.2018.03.016",
+      "supports": "69 focal dogs observed for 400 seconds after entering an off-leash park. Time spent with other dogs decreased rapidly over the visit; much early interaction involved greeting the newcomer; snout-muzzle contact was ubiquitous while other behaviours were rarely observed. Abstract only; the full article is not free to read."
+     },
+     {
+      "kind": "study (peer-reviewed journal; full text read)",
+      "title": "Greeting behavior between dogs in a dog park",
+      "cite": "Ward C. Pet Behaviour Science 2020;(10):1-14. doi:10.21071/pbs.vi10.12314. Licence CC BY-NC-SA 4.0.",
+      "url": "https://doi.org/10.21071/pbs.vi10.12314",
+      "supports": "58 dogs in 29 pairs filmed greeting in one off-leash park in Ann Arbor, Michigan. Mean greeting about 6 seconds; play followed 13.8% of greetings; most greetings ended with the dogs separating; posture changed in 48.1% of pairs, mostly toward neutral. The author notes the study is exploratory, small, from a single park, and may not generalise."
+     },
+     {
+      "kind": "study (peer-reviewed; abstract read)",
+      "title": "Investigating the function of play bows in adult pet dogs (Canis lupus familiaris)",
+      "cite": "Byosiere S-E, Espinosa J, Smuts B. Behavioural Processes 2016;125:106-113. doi:10.1016/j.beproc.2016.02.007. PMID 26923096.",
+      "url": "https://doi.org/10.1016/j.beproc.2016.02.007",
+      "supports": "In adult pet dogs playing in pairs, play bows most often occurred after a brief pause in play, and were followed by active behaviours such as chasing and running away; the authors conclude play bows function to reinitiate play after a pause. Findings for adults are also summarised in the full text of the puppy study below."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Investigating the Function of Play Bows in Dog and Wolf Puppies",
+      "cite": "Byosiere S-E, Espinosa J, Marshall-Pescini S, Smuts B, Range F. PLoS ONE 2016;11(12):e0168570. doi:10.1371/journal.pone.0168570. PMID 28033358, PMCID PMC5199004. Licence CC BY.",
+      "url": "https://doi.org/10.1371/journal.pone.0168570",
+      "supports": "10 dog puppies aged 2 to 5 months made 136 play bows during play; in 135 of them the two puppies were within each other's view, and in the one exception the bowing puppy barked. Dog puppies, like adult dogs, used play bows most often after a short pause, followed by more active play. Puppies were hand-raised at a research centre, so results may not match family dogs."
+     },
+     {
+      "kind": "guidance (veterinary school advice column)",
+      "title": "Dog Park Etiquette",
+      "cite": "Texas A&M College of Veterinary Medicine & Biomedical Sciences, Pet Talk, November 2, 2017.",
+      "url": "https://vetmed.tamu.edu/news/pet-talk/dog-park-etiquette",
+      "supports": "Advises owners to supervise closely and watch body language, step in or remove their dog if play is not going well, and leave toys at home."
+     }
+    ],
+    "notes": "Visiting at quiet times, short first visits, watching from outside the fence first, and practising a recall at home are common practice, not tested results. Individual dogs differ; whether a park suits a dog is a question for the people who know that dog."
+   }
   }
  ],
  "bench": [
