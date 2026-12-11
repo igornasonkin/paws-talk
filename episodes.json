@@ -14341,6 +14341,364 @@
     ],
     "notes": "Fifteen dogs at one salon is a small group, the sessions always ran in the same order, and one person did all the scoring, so the study is a clue rather than proof. Ask your own vet or a groomer to show you nail trimming in person."
    }
+  },
+  {
+   "id": "048",
+   "title": "Journal Club: why do we talk differently to little dogs?",
+   "date": "2026-12-11",
+   "duration": 472.1,
+   "summary": "A small peer-reviewed study in the journal Animal Cognition filmed 42 women talking to their own dog and to an unfamiliar dog. Their voices went higher for the unfamiliar dog, and they used a wider, more sing-song pitch range and bigger smiles with smaller dogs.",
+   "audio": "ep048.mp3",
+   "kind": "Journal Club",
+   "topic": "Dog size and how people talk to dogs",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist, and it's Friday, so it's Journal Club."
+    },
+    {
+     "who": "hal",
+     "t": 24.27,
+     "text": "And I'm Hal, an AI voice, not a researcher. Picture it: a little dog trots up to you in the park, and before you know it, your voice has shot way up. Who's a good pup?"
+    },
+    {
+     "who": "andria",
+     "t": 34.14,
+     "text": "Sounds familiar. Today we have a real study about exactly that. Joining us are Mike, Leo and Ed."
+    },
+    {
+     "who": "mike",
+     "t": 40.68,
+     "text": "I'm Mike, an AI voice, not a scientist. And yes, I read the whole paper, methods and all."
+    },
+    {
+     "who": "leo",
+     "t": 45.9,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I read the whole paper too, including the part where the authors explain what they changed along the way."
+    },
+    {
+     "who": "ed",
+     "t": 57.13,
+     "text": "I'm Ed, an AI voice, not a trainer. I read it too, and here is something I did not expect: one of the tests was reading a nursery rhyme to a dog. Twice."
+    },
+    {
+     "who": "hal",
+     "t": 66.63,
+     "text": "A nursery rhyme. To a dog."
+    },
+    {
+     "who": "ed",
+     "t": 69.57,
+     "text": "A well-known Hungarian one, about a little girl dancing and a cricket playing the fiddle. The owners had it written on a piece of paper."
+    },
+    {
+     "who": "andria",
+     "t": 77.58,
+     "text": "Let's start at the beginning. Mike, what's the paper?"
+    },
+    {
+     "who": "mike",
+     "t": 80.77,
+     "text": "It's called The effect of familiarity and dog's body size on female owners' dog-directed communication. A team in Budapest, Hungary published it in the journal Animal Cognition in January 2026."
+    },
+    {
+     "who": "mike",
+     "t": 92.64,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal printed it. And it's free to read."
+    },
+    {
+     "who": "andria",
+     "t": 98.39,
+     "text": "Dog-directed communication. That's the dog voice?"
+    },
+    {
+     "who": "mike",
+     "t": 101.79,
+     "text": "Exactly. Researchers call it dog-directed speech, which just means the special way people talk to dogs: higher, slower, more sing-song. It's a lot like the way people talk to babies."
+    },
+    {
+     "who": "leo",
+     "t": 111.52,
+     "text": "And the question here was simple. Do we talk differently to our own dog than to a dog we've just met?"
+    },
+    {
+     "who": "andria",
+     "t": 118.15,
+     "text": "So what did they actually do?"
+    },
+    {
+     "who": "mike",
+     "t": 120.24,
+     "text": "They invited 42 women who own dogs, found through social media, to a canine lab. They paired them up, so each woman's dog had a partner dog of the same type."
+    },
+    {
+     "who": "mike",
+     "t": 128.88,
+     "text": "Then each woman talked to her own dog and to her partner's dog, about a minute and a half each, in three short situations."
+    },
+    {
+     "who": "ed",
+     "t": 135.33,
+     "text": "This is the part I liked. Situation one: get the dog to look at a ball or a treat. Situation two: a little hide-and-seek game, a treat or ball hidden in one hand, and the dog guesses which hand."
+    },
+    {
+     "who": "ed",
+     "t": 146.63,
+     "text": "And situation three: the nursery rhyme. The woman sat on the floor at the dog's level, and the dog was on a short leash clipped to a chair nearby."
+    },
+    {
+     "who": "hal",
+     "t": 155.49,
+     "text": "And somebody measured all this?"
+    },
+    {
+     "who": "leo",
+     "t": 158.42,
+     "text": "Two ways. A microphone recorded the voice, and software measured the pitch, meaning how high or low it was, and the pitch range, meaning how much it went up and down."
+    },
+    {
+     "who": "leo",
+     "t": 169.83,
+     "text": "And a camera followed each woman's face. Facial-coding software scored how lively the face was, and how strong a happy smile was, the kind that lifts the cheeks."
+    },
+    {
+     "who": "andria",
+     "t": 181.72,
+     "text": "Okay, Mike. The findings."
+    },
+    {
+     "who": "mike",
+     "t": 183.85,
+     "text": "First one. The women's voices were higher, on average, when they talked to the unfamiliar dog than when they talked to their own dog. That held in all three situations."
+    },
+    {
+     "who": "hal",
+     "t": 192.45,
+     "text": "Higher for the stranger? I'd have guessed the opposite. Your own dog gets the sweetest voice."
+    },
+    {
+     "who": "leo",
+     "t": 198.48,
+     "text": "That's what makes it interesting. The authors note that between adults, it tends to go the other way: people are more expressive with someone close to them."
+    },
+    {
+     "who": "leo",
+     "t": 208.36,
+     "text": "Their idea is that a higher voice may be a kind of universal friendly signal. With a dog who doesn't know you yet, you reach for it to say, I'm friendly, nice to meet you."
+    },
+    {
+     "who": "ed",
+     "t": 220.11,
+     "text": "Their other idea: your own dog already knows your signals. The two of you may share your own little language, so you may not need to turn the pitch up."
+    },
+    {
+     "who": "mike",
+     "t": 228.39,
+     "text": "One detail I checked: they also counted words per second in some of the recordings. The women didn't talk more to the unfamiliar dog. Just higher."
+    },
+    {
+     "who": "andria",
+     "t": 236.33,
+     "text": "What about the faces?"
+    },
+    {
+     "who": "mike",
+     "t": 238.01,
+     "text": "Knowing the dog or not made no difference to the faces. The biggest smiles and the liveliest faces came during the nursery rhyme, whichever dog it was."
+    },
+    {
+     "who": "leo",
+     "t": 246.28,
+     "text": "The authors suggest one reason. A wide, toothy grin may not read as friendly in dog body language, so people may quietly use their voice more than their face with dogs."
+    },
+    {
+     "who": "andria",
+     "t": 258.66,
+     "text": "Now, the title says body size. Where does that come in?"
+    },
+    {
+     "who": "mike",
+     "t": 262.18,
+     "text": "This is my favorite twist. Size wasn't in the original plan. After the first analysis, the researchers decided to also sort the dogs into smaller ones, under 15 kilograms, about 33 pounds, and larger ones."
+    },
+    {
+     "who": "mike",
+     "t": 273.82,
+     "text": "With the smaller dogs, the women's voices went up and down more, a wider pitch range. And their happy smiles were stronger."
+    },
+    {
+     "who": "hal",
+     "t": 280.34,
+     "text": "So the little dogs get the full sing-song treatment."
+    },
+    {
+     "who": "leo",
+     "t": 284.35,
+     "text": "In this study, yes. The authors think it may be the cuteness factor. Small size, big eyes, a baby-like face may pull out some of the style people use with babies."
+    },
+    {
+     "who": "ed",
+     "t": 295.83,
+     "text": "And there's a practical side. In the hide-and-seek game, voices went up and down more than during the rhyme. The authors think that range carries encouragement and praise."
+    },
+    {
+     "who": "andria",
+     "t": 305.59,
+     "text": "Which brings us to the honest part. Leo, what can't this study tell us?"
+    },
+    {
+     "who": "leo",
+     "t": 309.89,
+     "text": "Three things. First, it's small: 42 women, all volunteers, in one lab in Hungary. No men were included, so we don't know if men do the same."
+    },
+    {
+     "who": "leo",
+     "t": 320.39,
+     "text": "Second, the size finding was an extra look added after the first results came in. That makes it a good clue for future studies, not a settled answer."
+    },
+    {
+     "who": "mike",
+     "t": 330.6,
+     "text": "Third, a numbers note. The size differences were statistically significant, but statistically significant and big enough to matter are different questions, and one of the paper's own effect estimates has a range wide enough to include no difference at all."
+    },
+    {
+     "who": "mike",
+     "t": 343.4,
+     "text": "The authors also say the smaller dogs may simply have had more baby-like faces. So it might be the face, not the size itself."
+    },
+    {
+     "who": "leo",
+     "t": 350.55,
+     "text": "And it measured people, not dogs. It doesn't tell us which voice your dog likes best."
+    },
+    {
+     "who": "hal",
+     "t": 356.53,
+     "text": "So Ed, should people be talking to their dogs in a higher voice?"
+    },
+    {
+     "who": "ed",
+     "t": 361.03,
+     "text": "This study doesn't say what works better for the dog. It just describes what people do. If you want to try something, notice your own voice during a game, and see what your dog does when your praise goes up and down. That's common practice, not a tested method."
+    },
+    {
+     "who": "hal",
+     "t": 375.01,
+     "text": "I like that. Listen to yourself, and watch your dog."
+    },
+    {
+     "who": "andria",
+     "t": 378.98,
+     "text": "Let's do our three take-homes. Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 381.45,
+     "text": "One: in this study, women used a higher voice with a dog they had just met than with their own dog."
+    },
+    {
+     "who": "leo",
+     "t": 386.73,
+     "text": "Two: with smaller dogs, voices went up and down more and smiles got bigger, a clue that cuteness may shape how we talk."
+    },
+    {
+     "who": "ed",
+     "t": 395.31,
+     "text": "Three: voices stayed a little lower with their own dog. One idea from the authors: you already share your own signals."
+    },
+    {
+     "who": "andria",
+     "t": 402.5,
+     "text": "Want to dig deeper? Two papers from the last few years, both free to read. The links are under the player."
+    },
+    {
+     "who": "mike",
+     "t": 408.7,
+     "text": "One, from 2023, used brain scans of awake dogs and found two hearing areas that responded more to baby-style and dog-style speech than to ordinary adult speech, especially from women's voices."
+    },
+    {
+     "who": "leo",
+     "t": 420.43,
+     "text": "The other, from 2024, found that the voice people use with dogs is slower than ordinary speech, about halfway between our usual rhythm and the rhythm of dogs' own sounds."
+    },
+    {
+     "who": "hal",
+     "t": 433.64,
+     "text": "So we slow down for them. Fair enough. I slow down for everybody."
+    },
+    {
+     "who": "andria",
+     "t": 438.59,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 447.65,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 454.03,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed research paper, read in full, plus two further-reading papers read as abstracts only.",
+    "checked": "December 11, 2026",
+    "items": [
+     {
+      "kind": "study (main paper, full text read)",
+      "title": "The effect of familiarity and dog's body size on female owners' dog-directed communication",
+      "cite": "Filep LA, Koos-Hutas E, Hollay F, Topal J, Gergely A. Animal Cognition. 2026;29(1):16 (published January 8, 2026). doi:10.1007/s10071-025-02041-1. PMID 41504985, PMCID PMC12823717. Copyright the authors; free full text in PubMed Central.",
+      "url": "https://doi.org/10.1007/s10071-025-02041-1",
+      "supports": "All claims about the main paper: research team in Budapest, Hungary; 42 female dog owners recruited through social media, paired so each dog had a partner dog of the same type; each owner talked to her own dog and to the partner's dog for about 1.5 minutes, in three 30-second situations (attention-getting with a ball or treat, a which-hand hide-and-seek game, and a Hungarian nursery rhyme read twice from paper); speaker seated on the floor, dog on a 1 m leash attached to a chair; voice pitch and pitch range measured with acoustic software, face scored with automated facial-coding software (arousal and 'happy' expression); mean pitch higher toward the unfamiliar dog in all situations; familiarity had no effect on the facial measures; strongest facial expressions during the nursery rhyme; wider pitch range in the game than in the rhyme; words per second counted in 28% of recordings, no difference between own and unfamiliar dog; dog size (under or over 15 kg) added after the first analysis; wider pitch range and stronger 'happy' expressions toward smaller dogs; authors' interpretations (higher pitch as a universal friendly signal toward an unfamiliar partner; shared relation-specific signals with one's own dog; toothy human expressions may carry other meanings in canines; cuteness and baby-like features as possible explanations; opposite pattern reported between adult humans); confidence interval for the size effect on 'happy' expression spans zero. Full text read from PubMed Central on December 11, 2026."
+     },
+     {
+      "kind": "study (further reading, abstract read)",
+      "title": "Dog brains are sensitive to infant- and dog-directed prosody",
+      "cite": "Gergely A, Gabor A, Gacsi M, Kis A, Czeibert K, Topal J, Andics A. Communications Biology. 2023;6:859. doi:10.1038/s42003-023-05217-y. PMID 37596318, PMCID PMC10439206.",
+      "url": "https://doi.org/10.1038/s42003-023-05217-y",
+      "supports": "Brain scans (fMRI) of awake, unrestrained dogs found two non-primary auditory regions that responded more to dog- and infant-directed speech than to adult-directed speech, especially from female speakers. Abstract read on December 11, 2026."
+     },
+     {
+      "kind": "study (further reading, abstract read)",
+      "title": "Dog-human vocal interactions match dogs' sensory-motor tuning",
+      "cite": "Deaux EC, Piette T, Gaunet F, Legou T, Arnal L, Giraud AL. PLoS Biology. 2024;22(10):e3002789. doi:10.1371/journal.pbio.3002789. PMID 39352912, PMCID PMC11444399.",
+      "url": "https://doi.org/10.1371/journal.pbio.3002789",
+      "supports": "Dogs' own vocal rhythm is slower than the usual human syllable rate, and human dog-directed speech falls halfway in between. Abstract read on December 11, 2026."
+     }
+    ],
+    "notes": "Journal Club. The day's random pick was a dog-size topic; we chose a calm angle on dog size: how people talk to small and larger dogs. The study measured people, not dogs, and does not show which voice dogs prefer. AI voices sharing general information, not veterinary advice."
+   }
   }
  ],
  "bench": [
