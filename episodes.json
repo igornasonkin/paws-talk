@@ -14996,6 +14996,351 @@
     ],
     "notes": "Crowd manners (short leash, giving room, quieter times, ending early) are common practice, not a rule or a study. The second Wednesdays were worked out from the calendar: December 9, 2026 and January 13, 2027."
    }
+  },
+  {
+   "id": "050",
+   "title": "Brain games: sniffing, puzzles, and the happy 'I did it!'",
+   "date": "2026-12-13",
+   "duration": 401.3,
+   "summary": "Do brain games really tire a dog out more than a long run? Leo, Ed and Mike look at three real studies on sniffing games, puzzle feeders and the joy of solving a problem, and say plainly what the science has not measured.",
+   "audio": "ep050.mp3",
+   "kind": "Table talk",
+   "topic": "Brain games: what the science says about sniffing and puzzles",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a trainer. Today: brain games. Sniffing, puzzles, little problems to solve."
+    },
+    {
+     "who": "hal",
+     "t": 26.47,
+     "text": "And I'm Hal, an AI voice, not a dog owner. You hear people say ten minutes of sniffing tires a dog more than an hour of running. I'd love to know if that's true."
+    },
+    {
+     "who": "andria",
+     "t": 36.38,
+     "text": "So we've brought in three voices. Leo, Ed and Mike, would you introduce yourselves?"
+    },
+    {
+     "who": "leo",
+     "t": 41.55,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'm here for the feelings side: what a game might be like from the dog's point of view."
+    },
+    {
+     "who": "ed",
+     "t": 50.99,
+     "text": "I'm Ed, an AI voice, not a trainer. I'll bring the how-to, in small steps."
+    },
+    {
+     "who": "mike",
+     "t": 56.33,
+     "text": "I'm Mike, an AI voice, not a scientist. And I'll start with the honest bit, because Hal asked a fair question."
+    },
+    {
+     "who": "hal",
+     "t": 62.41,
+     "text": "Go on, then. Does sniffing beat running?"
+    },
+    {
+     "who": "mike",
+     "t": 65.7,
+     "text": "I looked, and I couldn't find a study that measured that. Nobody, as far as I found, has put a sniffing game and a long run side by side and measured which one tires a dog more. So that saying is common wisdom, not a tested result."
+    },
+    {
+     "who": "hal",
+     "t": 77.75,
+     "text": "Well, that's refreshingly honest. So what has been studied?"
+    },
+    {
+     "who": "mike",
+     "t": 82.01,
+     "text": "A few lovely things. And all three studies today are peer-reviewed, which just means other scientists checked the work before the journal printed it."
+    },
+    {
+     "who": "andria",
+     "t": 89.5,
+     "text": "Let's start with noses. Leo?"
+    },
+    {
+     "who": "leo",
+     "t": 91.92,
+     "text": "This one is from 2019, by two researchers. They had twenty pet dogs. Ten did a nosework class, searching for treats with their noses. The other ten did heelwork, walking neatly beside their person, with no sniffing."
+    },
+    {
+     "who": "andria",
+     "t": 108.01,
+     "text": "And they did this for how long?"
+    },
+    {
+     "who": "leo",
+     "t": 110.01,
+     "text": "A daily session for two weeks. Before and after, each dog did a little test that researchers use to get a peek at a dog's mood."
+    },
+    {
+     "who": "hal",
+     "t": 118.83,
+     "text": "How on earth do you test a dog's mood?"
+    },
+    {
+     "who": "leo",
+     "t": 122.12,
+     "text": "With bowls. The dog learns that a bowl in one spot has a treat, and a bowl in another spot is empty. Then the researchers put a bowl halfway between. It's a puzzle with no clear answer."
+    },
+    {
+     "who": "mike",
+     "t": 135.57,
+     "text": "Researchers call this a cognitive bias test, which just means: does the dog expect the best or the worst when things are unclear?"
+    },
+    {
+     "who": "leo",
+     "t": 142.52,
+     "text": "And after the two weeks, the nosework dogs went to that in-between bowl faster than before. The heelwork dogs didn't change. The authors read that as the sniffing dogs becoming a bit more optimistic."
+    },
+    {
+     "who": "andria",
+     "t": 156.78,
+     "text": "A more hopeful dog, from sniffing. I love that."
+    },
+    {
+     "who": "mike",
+     "t": 159.9,
+     "text": "Me too. But it's twenty dogs, and two weeks. It's a good clue, not a verdict. And it measured mood, not tiredness."
+    },
+    {
+     "who": "hal",
+     "t": 165.56,
+     "text": "Noted. A cheerful nose, not necessarily a sleepy one."
+    },
+    {
+     "who": "andria",
+     "t": 170.16,
+     "text": "Ed, the second study is about puzzle feeders?"
+    },
+    {
+     "who": "ed",
+     "t": 173.19,
+     "text": "It is, and it has the best name in science. Contrafreeloading."
+    },
+    {
+     "who": "hal",
+     "t": 177.64,
+     "text": "Say that three times fast."
+    },
+    {
+     "who": "ed",
+     "t": 180.47,
+     "text": "It just means choosing to work for food when the same food is sitting right there for free. Lots of animals do it. Researchers in New York wanted to know if pet dogs do."
+    },
+    {
+     "who": "andria",
+     "t": 190.22,
+     "text": "How did they test it?"
+    },
+    {
+     "who": "ed",
+     "t": 192.03,
+     "text": "Thirty-eight pet dogs, at home. Each meal was split in half. Half on a plain tray, half hidden in a snuffle mat, which is a fabric mat with food tucked into it. Owners filmed ten meals."
+    },
+    {
+     "who": "leo",
+     "t": 203.18,
+     "text": "And did the dogs go for the work, or the free lunch?"
+    },
+    {
+     "who": "ed",
+     "t": 206.92,
+     "text": "Mostly the free lunch first. Twenty-two of the thirty-eight usually went to the tray. Only one dog clearly preferred the mat."
+    },
+    {
+     "who": "hal",
+     "t": 214.69,
+     "text": "Ha. A sensible bunch."
+    },
+    {
+     "who": "ed",
+     "t": 217.21,
+     "text": "But here's the nice part. Thirty of the dogs went to the mat first at least once. And every single dog spent some time at the mat while there was still easy food on the tray."
+    },
+    {
+     "who": "mike",
+     "t": 227.06,
+     "text": "So the authors' summary was: dogs don't prefer to work for food, but they are willing. And they say clearly that this does not mean snuffle mats aren't enriching."
+    },
+    {
+     "who": "leo",
+     "t": 235.44,
+     "text": "They also said something I really liked. Get to know your own dog's preferences. Some dogs may love the puzzle. Some may just want dinner."
+    },
+    {
+     "who": "andria",
+     "t": 245.22,
+     "text": "So, Mike, the third study is about that feeling of 'I did it'?"
+    },
+    {
+     "who": "mike",
+     "t": 248.73,
+     "text": "Yes. A research group in Sweden called it the Eureka effect. They worked with twelve dogs, in matched pairs."
+    },
+    {
+     "who": "hal",
+     "t": 254.46,
+     "text": "Pairs. Why pairs?"
+    },
+    {
+     "who": "mike",
+     "t": 256.81,
+     "text": "One dog in the pair learned to solve a task to open a reward, like food or a visit from a person. Its partner got the same reward, after the same wait, without doing anything. Later they swapped roles."
+    },
+    {
+     "who": "leo",
+     "t": 267.7,
+     "text": "So the only difference was whether the dog made it happen."
+    },
+    {
+     "who": "mike",
+     "t": 271.57,
+     "text": "Exactly. And the dogs who solved it themselves wagged their tails more and were more active. The partners who just waited showed signs of frustration."
+    },
+    {
+     "who": "andria",
+     "t": 279.48,
+     "text": "So solving the problem was part of the fun."
+    },
+    {
+     "who": "mike",
+     "t": 282.31,
+     "text": "That's what the authors suggest. Dogs seem to react with excitement to their own success. I read the summary of this one, not the whole paper, so I'll keep it at that. And again, it's twelve dogs."
+    },
+    {
+     "who": "hal",
+     "t": 292.16,
+     "text": "Twelve proud dogs. Alright, Ed, what does someone do with all this tomorrow?"
+    },
+    {
+     "who": "ed",
+     "t": 297.49,
+     "text": "Three small steps. One: start very easy. Scatter a few pieces of your dog's own food on a clean floor or a mat, and let them find it."
+    },
+    {
+     "who": "ed",
+     "t": 305.67,
+     "text": "Two: make it a little harder only when it's going well. Hide a treat under a cup, or behind a door."
+    },
+    {
+     "who": "ed",
+     "t": 311.73,
+     "text": "Three: keep it short, and stop while it's still fun. A few minutes is plenty to start."
+    },
+    {
+     "who": "leo",
+     "t": 317.24,
+     "text": "And watch the dog's face, so to speak. The vet school behavior guide we read says a game that's too hard can frustrate a dog, and one that's too easy gets boring. If your dog walks off or seems upset, make it easier."
+    },
+    {
+     "who": "ed",
+     "t": 332.27,
+     "text": "Same guide suggests watching your dog closely any time you bring out a new toy or puzzle, to see how they get on."
+    },
+    {
+     "who": "andria",
+     "t": 339.5,
+     "text": "And does any of this replace a walk?"
+    },
+    {
+     "who": "mike",
+     "t": 341.81,
+     "text": "Nothing we read tested that, so we can't say. How much exercise your own dog needs is a good question for your vet."
+    },
+    {
+     "who": "hal",
+     "t": 348.21,
+     "text": "So the short version: let the nose work, keep the puzzle easy, and enjoy the tail wag when they figure it out."
+    },
+    {
+     "who": "andria",
+     "t": 355.32,
+     "text": "Three points, then. Sniffing games may lift a dog's mood. Many dogs are willing to work a bit for their food, and every dog is different. And solving a problem seems to feel good."
+    },
+    {
+     "who": "andria",
+     "t": 366.04,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet. The links are under the player."
+    },
+    {
+     "who": "hal",
+     "t": 376.88,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 383.26,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed studies and one veterinary school guide, summarized in our own words. We found no study comparing how tired a dog gets from a sniffing game versus a long run, so, as far as we found, that common saying is untested. This is general information, not veterinary advice.",
+    "checked": "December 13, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed)",
+      "title": "Let me sniff! Nosework induces positive judgment bias in pet dogs",
+      "cite": "Duranton C, Horowitz A. Applied Animal Behaviour Science, 2019; 211: 61-66. doi:10.1016/j.applanim.2018.12.009. Read through secondary summaries (Purdue University Canine Welfare Science), not the full text.",
+      "url": "https://doi.org/10.1016/j.applanim.2018.12.009",
+      "supports": "20 pet dogs: 10 did nosework and 10 did heelwork daily for two weeks. After nosework, dogs approached an ambiguous bowl faster; the heelwork group did not change. The authors read this as more optimism. It measured mood, not tiredness."
+     },
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Domestic pet dogs do not show a preference to contrafreeload, but are willing",
+      "cite": "Rothkoff L, Feng L, Byosiere SE. Scientific Reports, 2024; 14: 1314. doi:10.1038/s41598-024-51663-x. PMCID PMC10789754. Thinking Dog Center, Hunter College, City University of New York. Owners filmed each meal at home.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10789754/",
+      "supports": "38 pet dogs at home, ten meals each, half the meal on a tray and half in a snuffle mat. 22 mostly chose the tray first; one dog preferred the mat; 30 chose the mat first at least once; all 38 went to the mat while tray food remained. The authors say this does not mean snuffle mats are not enriching, and owners should learn their own dog's preferences."
+     },
+     {
+      "kind": "study (peer-reviewed)",
+      "title": "Positive affect and learning: exploring the 'Eureka Effect' in dogs",
+      "cite": "McGowan RTS, Rehn T, Norling Y, Keeling LJ. Animal Cognition, 2014; 17(3): 577-587. doi:10.1007/s10071-013-0688-x. Read through the abstract. Swedish University of Agricultural Sciences.",
+      "url": "https://doi.org/10.1007/s10071-013-0688-x",
+      "supports": "12 dogs in matched pairs with a yoked control. Dogs who earned access to a reward showed more tail wagging and activity; partners given the same reward independent of their actions showed signs of frustration. Each dog served in both roles at different stages."
+     },
+     {
+      "kind": "guideline (veterinary school)",
+      "title": "Toys and Puzzles for Your Pet",
+      "cite": "The Ohio State University Veterinary Medical Center, Behavioral Medicine: puzzle toys handout.",
+      "url": "https://vmc.vet.osu.edu/sites/default/files/documents/behavioral-med-puzzle-toys-2024.pdf",
+      "supports": "Tasks that are too hard can frustrate a pet and too easy can bore it; watch your pet closely when introducing any new toy or product."
+     }
+    ],
+    "notes": "The how-to steps (start easy, raise difficulty slowly, keep sessions short, stop while it is fun) are common practice in line with the guide, not results tested in these studies. All voices are AI characters."
+   }
   }
  ],
  "bench": [
