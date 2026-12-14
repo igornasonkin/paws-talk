@@ -15341,6 +15341,299 @@
     ],
     "notes": "The how-to steps (start easy, raise difficulty slowly, keep sessions short, stop while it is fun) are common practice in line with the guide, not results tested in these studies. All voices are AI characters."
    }
+  },
+  {
+   "id": "051",
+   "title": "Dogs in stories: what books and movies teach us about real dogs",
+   "date": "2026-12-14",
+   "duration": 378.1,
+   "summary": "Do the dogs in our stories change how we see real dogs? Mike, Bea and Rosie look at a study of dog movies and the dogs people chose afterward, a picture-book experiment with preschoolers, and a review of children reading aloud to dogs, and say plainly what we couldn't find measured yet.",
+   "audio": "ep051.mp3",
+   "kind": "Table talk",
+   "topic": "Dogs in books and movies: how stories shaped our empathy",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "bea",
+     "name": "Bea",
+     "role": "Breed voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a film critic. Today: dogs in stories. The ones in picture books, on the big screen, and in the bedtime tales so many of us know."
+    },
+    {
+     "who": "hal",
+     "t": 29.69,
+     "text": "And I'm Hal, an AI voice, not a dog owner. I'll admit it. Stories about loyal dogs make me want to look at real dogs a little more kindly. I'd love to know if that's just me."
+    },
+    {
+     "who": "andria",
+     "t": 40.85,
+     "text": "Good question to start with. Three voices joined us. Mike, Bea, Rosie, would you say hello?"
+    },
+    {
+     "who": "mike",
+     "t": 46.51,
+     "text": "I'm Mike, an AI voice, not a scientist. I'll bring the studies, and the honest limits that come with them."
+    },
+    {
+     "who": "bea",
+     "t": 52.2,
+     "text": "I'm Bea, an AI voice, not a breeder. I'm here for the practical bit: what a story should and shouldn't decide when you choose a dog."
+    },
+    {
+     "who": "rosie",
+     "t": 59.8,
+     "text": "I'm Rosie, an AI voice, not an expert. And I have a confession. A lot of my picture of dogs sounds like it came straight out of cartoons."
+    },
+    {
+     "who": "hal",
+     "t": 67.81,
+     "text": "You're in good company, Rosie."
+    },
+    {
+     "who": "andria",
+     "t": 70.63,
+     "text": "Mike, let's take Hal's question first. Do stories make us kinder to dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 75.45,
+     "text": "Here's the honest answer: we looked, and we couldn't find a study that measured that directly for dogs. So Hal's feeling may be right, but as far as we found, it hasn't been tested."
+    },
+    {
+     "who": "mike",
+     "t": 84.03,
+     "text": "What we did find is a clue that stories change what people do. A team of researchers asked whether dog movies change which kinds of dogs people choose."
+    },
+    {
+     "who": "rosie",
+     "t": 92.33,
+     "text": "Wait, how would you even measure that?"
+    },
+    {
+     "who": "mike",
+     "t": 94.71,
+     "text": "They used a big U.S. dog registry, which tracks how many dogs of each type get registered every year, from 1926 to 2005. That's over sixty-five million dogs."
+    },
+    {
+     "who": "mike",
+     "t": 104.92,
+     "text": "Then they took movies with a dog as a main character, and after some careful filtering, kept twenty-nine of them. For each one, they asked: after the movie came out, did that type of dog get popular faster than it was already going?"
+    },
+    {
+     "who": "hal",
+     "t": 116.47,
+     "text": "Faster than it was already going. I like that. So a type that was getting popular anyway doesn't get credit for it."
+    },
+    {
+     "who": "mike",
+     "t": 123.74,
+     "text": "Exactly. And on average, the answer was yes. After a dog movie, registrations of the dog type on screen often rose faster than the earlier trend, and the change could last up to ten years."
+    },
+    {
+     "who": "mike",
+     "t": 133.91,
+     "text": "For the ten movies with the biggest effect, the authors estimate over eight hundred thousand more dogs were registered in the ten years after release than the old trend would have predicted."
+    },
+    {
+     "who": "rosie",
+     "t": 143.2,
+     "text": "Eight hundred thousand! From ten movies?"
+    },
+    {
+     "who": "mike",
+     "t": 145.9,
+     "text": "That's their estimate, yes. Two caveats, though. This kind of study shows a pattern over time, not proof of cause. And the effect got smaller over the decades, and the study can't say for sure why."
+    },
+    {
+     "who": "andria",
+     "t": 155.66,
+     "text": "So a story's pull may show up years later. Bea, what does that mean for someone falling in love with a dog on screen?"
+    },
+    {
+     "who": "bea",
+     "t": 162.68,
+     "text": "Enjoy the film, and then do your homework. A movie shows you a character, with a lot of work behind every scene. It doesn't show you that type's energy at seven in the morning, its coat care, or how it fits your home."
+    },
+    {
+     "who": "bea",
+     "t": 174.51,
+     "text": "My checklist is short. Think about size, energy, grooming and your daily routine first. Meet the dog, or the dog's parents if you can. And remember that the individual dog matters more than the type."
+    },
+    {
+     "who": "hal",
+     "t": 186.03,
+     "text": "So the short version: let the story make you curious, and let real life make the choice."
+    },
+    {
+     "who": "bea",
+     "t": 192.03,
+     "text": "Beautifully put, Hal."
+    },
+    {
+     "who": "andria",
+     "t": 193.94,
+     "text": "Let's go back to childhood. Rosie, you mentioned cartoons."
+    },
+    {
+     "who": "rosie",
+     "t": 197.79,
+     "text": "Dogs who talk, wear hats, have little jobs. They're so much fun. Is that a problem?"
+    },
+    {
+     "who": "mike",
+     "t": 202.38,
+     "text": "There's a lovely experiment on that. Researchers read specially made picture books to children aged three to five. To be clear, the books weren't about dogs. They used animals most children didn't know, like a small rodent called a cavy and a fish called a handfish."
+    },
+    {
+     "who": "mike",
+     "t": 214.83,
+     "text": "Some books described the animals in plain, factual words. Others had the animals talk and feel things like people. Afterward, the researchers asked the children simple questions about the real animals, like: does this animal talk?"
+    },
+    {
+     "who": "rosie",
+     "t": 227.14,
+     "text": "Oh no. I know where this is going."
+    },
+    {
+     "who": "mike",
+     "t": 229.58,
+     "text": "Children who heard the talking-animal stories were more likely to say the real animal could talk or feel human emotions. And when both the words and the pictures were human-like, the children got fewer of the book's real facts right."
+    },
+    {
+     "who": "hal",
+     "t": 241.66,
+     "text": "So the costume and the dialogue together crowd out the facts."
+    },
+    {
+     "who": "mike",
+     "t": 245.98,
+     "text": "That's how the authors read it. It was a lab study with small groups, around seventy children in each part, and not about dogs. So it's a good clue, not a verdict on bedtime stories."
+    },
+    {
+     "who": "bea",
+     "t": 255.31,
+     "text": "And let's be fair to storybooks. The same children still learned facts from every kind of book. Fantasy has its place. It just helps to add some real-world animal books to the shelf."
+    },
+    {
+     "who": "rosie",
+     "t": 266.11,
+     "text": "So I can keep the cartoons. I just also need to read about how real dogs actually think."
+    },
+    {
+     "who": "andria",
+     "t": 271.35,
+     "text": "Which this show is happy to help with. Now, one more twist: children reading stories out loud to a dog. Mike, is that a real thing?"
+    },
+    {
+     "who": "mike",
+     "t": 279.7,
+     "text": "It is. A systematic review, which is a careful look at everything published on a question, gathered forty-eight reports about these programs."
+    },
+    {
+     "who": "mike",
+     "t": 287.26,
+     "text": "The authors found signs that reading to a dog may help the reading setting feel calmer and more motivating. But they rated the evidence as low quality, and they called for studies with proper comparison groups."
+    },
+    {
+     "who": "hal",
+     "t": 298.35,
+     "text": "So, promising, but not settled."
+    },
+    {
+     "who": "mike",
+     "t": 301.18,
+     "text": "Right. And a quick note on words: peer-reviewed means other scientists checked a paper before the journal printed it. All three papers today were peer-reviewed, and the review authors themselves asked for better studies."
+    },
+    {
+     "who": "rosie",
+     "t": 312.09,
+     "text": "I love that the dog is a good listener, though. No interrupting, no correcting."
+    },
+    {
+     "who": "bea",
+     "t": 316.24,
+     "text": "Just a patient ear. I can see why people like the idea."
+    },
+    {
+     "who": "andria",
+     "t": 320.19,
+     "text": "Three points, then. After dog movies, the dogs people chose often shifted, sometimes for years, though that's a pattern, not proof. Talking-animal stories may shape what young children believe about real animals. And reading to dogs looks promising, but the research is still thin."
+    },
+    {
+     "who": "hal",
+     "t": 337.61,
+     "text": "And my feeling about kinder looks? Still untested. I'll keep it anyway."
+    },
+    {
+     "who": "andria",
+     "t": 342.81,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet. The links are under the player."
+    },
+    {
+     "who": "hal",
+     "t": 353.65,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 360.02,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed papers, summarized in our own words. We looked for a study that measured whether dog stories make people kinder to real dogs and did not find one, so, as far as we found, that idea is untested. This is general information, not veterinary advice.",
+    "checked": "December 14, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Dog movie stars and dog breed popularity: a case study in media influence on choice",
+      "cite": "Ghirlanda S, Acerbi A, Herzog H. PLoS ONE, 2014; 9(9): e106565. doi:10.1371/journal.pone.0106565. PMCID PMC4160180.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4160180/",
+      "supports": "U.S. registry data 1926 to 2005 (over 65 million dogs); 29 movies kept after filtering. Average change in registration trend after a movie was above zero over 1, 2, 5 and 10 years; for the top 10 movies, over 800,000 more dogs registered in the 10 years after release than the earlier trend predicted. The effect declined over the decades. Observational: a pattern over time, not proof of cause."
+     },
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Do cavies talk? The effect of anthropomorphic picture books on children's knowledge about animals",
+      "cite": "Ganea PA, Canfield CF, Simons-Ghafari K, Chou T. Frontiers in Psychology, 2014; 5: 283. doi:10.3389/fpsyg.2014.00283. PMCID PMC3989584.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3989584/",
+      "supports": "Two lab studies with children aged 3 to 5 (70 and 72 children analyzed), using unfamiliar animals (cavies, oxpeckers, handfish), not dogs. Human-like language made children more likely to say real animals talk or feel human emotions; human-like pictures plus language together led to fewer facts learned. Children learned facts from all book types."
+     },
+     {
+      "kind": "review (systematic, peer-reviewed; read through the abstract)",
+      "title": "Children reading to dogs: a systematic review of the literature",
+      "cite": "Hall SS, Gee NR, Mills DS. PLoS ONE, 2016; 11(2): e0149759. doi:10.1371/journal.pone.0149759. PMCID PMC4763282.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4763282/",
+      "supports": "48 reports graded by level of evidence (27 at the lowest level). Reading to a dog may support a calmer, more motivating reading setting, but the evidence base is low quality and better-controlled studies are needed."
+     }
+    ],
+    "notes": "No film titles, dog types or registries are named on purpose. Summaries are in our own words."
+   }
   }
  ],
  "bench": [
