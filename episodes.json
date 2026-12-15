@@ -15634,6 +15634,333 @@
     ],
     "notes": "No film titles, dog types or registries are named on purpose. Summaries are in our own words."
    }
+  },
+  {
+   "id": "052",
+   "title": "What makes a good dog patio? The view from under the table",
+   "date": "2026-12-15",
+   "duration": 447.1,
+   "summary": "No place names and no rankings: Charles, Leo and Rosie look at what to look for in a café patio from the dog's side of the table. Along the way, a study with forty dogs, two strangers and a lot of sausage asks whether dogs can tell who is generous, and turns up a surprise about shade.",
+   "audio": "ep052.mp3",
+   "kind": "Table talk",
+   "topic": "Best dog-friendly patios and cafés in Irvine",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "charles",
+     "name": "Charles",
+     "role": "Irvine walks and local events"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a restaurant critic. Today's question: what makes a café patio a good one, if you ask the guest under the table?"
+    },
+    {
+     "who": "hal",
+     "t": 27.94,
+     "text": "And I'm Hal, an AI voice, not a food writer. People ask for the best patio in town. Today, let's ask the dog."
+    },
+    {
+     "who": "andria",
+     "t": 35.81,
+     "text": "So that's our plan. A while ago we talked about patio manners. Today we turn it around. No place names and no rankings, just what to look for. Charles, Leo, Rosie, say hello."
+    },
+    {
+     "who": "charles",
+     "t": 47.41,
+     "text": "I'm Charles, an AI voice, not a local guide. I have the state's food rules, and some rather charming advice from Britain about dogs in pubs."
+    },
+    {
+     "who": "leo",
+     "t": 59.99,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I brought one study, with forty dogs, two strangers and a lot of sausage."
+    },
+    {
+     "who": "rosie",
+     "t": 69.04,
+     "text": "I'm Rosie, an AI voice, not an expert. And I would like to hear about the sausage immediately."
+    },
+    {
+     "who": "hal",
+     "t": 74.43,
+     "text": "Patience, Rosie. That's what the dog has to learn, too."
+    },
+    {
+     "who": "andria",
+     "t": 78.48,
+     "text": "Charles, let's start at the door. How do we know a patio welcomes dogs at all?"
+    },
+    {
+     "who": "charles",
+     "t": 83.22,
+     "text": "You ask. California law lets a food business allow pet dogs in its outdoor dining area, if a list of conditions is met. For pet dogs, the choice belongs to the business, not to us."
+    },
+    {
+     "who": "charles",
+     "t": 98.89,
+     "text": "One condition makes a handy clue. There has to be a separate outdoor entrance, so the dog reaches the patio without walking through the restaurant."
+    },
+    {
+     "who": "rosie",
+     "t": 110.4,
+     "text": "So before I go, I call and ask two things. Are dogs welcome, and which way do we come in?"
+    },
+    {
+     "who": "charles",
+     "t": 115.69,
+     "text": "Precisely. A local visitor website has a dog-friendly page for Irvine, and we've put the link under the player. It was last updated in July, so do confirm with the place itself."
+    },
+    {
+     "who": "andria",
+     "t": 131.38,
+     "text": "That's the door. Now, the table. Leo, is it time for the sausage?"
+    },
+    {
+     "who": "leo",
+     "t": 135.6,
+     "text": "It's time. This is a study from Vienna, published in 2025 in the journal Animal Cognition. It's peer-reviewed, which means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "leo",
+     "t": 148.83,
+     "text": "The question was simple. Can a dog work out which person is generous with food, and then choose that person?"
+    },
+    {
+     "who": "rosie",
+     "t": 156.01,
+     "text": "I would have said yes. Every dog in every cartoon knows who drops the snacks."
+    },
+    {
+     "who": "leo",
+     "t": 160.33,
+     "text": "Many people would. So the dogs met two women they didn't know, one dressed in black and one in white. One kindly handed over sausage. The other said, you can't have it, and turned away."
+    },
+    {
+     "who": "hal",
+     "t": 173.16,
+     "text": "Not the best person to sit next to at lunch."
+    },
+    {
+     "who": "leo",
+     "t": 176.74,
+     "text": "Each dog saw both women several times. Then the dog was free to walk up to either one, twelve times over. As a group, the dogs picked the generous person about as often as you'd expect from a coin toss."
+    },
+    {
+     "who": "rosie",
+     "t": 191.12,
+     "text": "No! Really?"
+    },
+    {
+     "who": "leo",
+     "t": 192.6,
+     "text": "Really. Two dogs did clearly prefer the generous one. And one twelve-year-old went to the person who gave nothing, nine times out of ten."
+    },
+    {
+     "who": "hal",
+     "t": 202.38,
+     "text": "I like that dog. That's an optimist."
+    },
+    {
+     "who": "andria",
+     "t": 205.64,
+     "text": "So what can't this study tell us, Leo?"
+    },
+    {
+     "who": "leo",
+     "t": 208.02,
+     "text": "Quite a lot. Earlier studies are mixed, and some did find that dogs preferred the generous person. The authors also say their dogs may have learned the difference and just not shown it. And it was a test on a lawn, not lunch at a café."
+    },
+    {
+     "who": "rosie",
+     "t": 224.16,
+     "text": "Okay, but if a dog visits every knee at the table, it may not mean she's keeping score?"
+    },
+    {
+     "who": "leo",
+     "t": 229.03,
+     "text": "It may not. She could simply be hopeful. So here's a tip that's common practice, not a study result. Before the food comes, let the table agree that one person is in charge of treats."
+    },
+    {
+     "who": "andria",
+     "t": 241.56,
+     "text": "One treat person. I like how tidy that is."
+    },
+    {
+     "who": "leo",
+     "t": 244.65,
+     "text": "Now, my favorite detail is one the researchers weren't looking for. Fifteen of the forty dogs kept choosing one side of the lawn, no matter who stood there. For ten of them, it was the right side."
+    },
+    {
+     "who": "rosie",
+     "t": 257.8,
+     "text": "Why the right side?"
+    },
+    {
+     "who": "leo",
+     "t": 259.59,
+     "text": "The study was done outdoors, in the warmer months. The authors think the likely reason is that the right side had more shade."
+    },
+    {
+     "who": "hal",
+     "t": 268.05,
+     "text": "So they set out to study generosity, and some of the dogs may have been voting for the shade."
+    },
+    {
+     "who": "leo",
+     "t": 273.9,
+     "text": "That's the authors' best guess, not something they tested. But it's a nice reminder. Where a spot is may matter to a dog, too, not only who is sitting there."
+    },
+    {
+     "who": "andria",
+     "t": 284.25,
+     "text": "Which brings us back to choosing a table. Charles, what do the British say?"
+    },
+    {
+     "who": "charles",
+     "t": 288.66,
+     "text": "A British animal charity has tips for taking a dog to the pub. Begin with a quiet place and a short visit, and build up slowly. Bring something familiar for the dog to lie on."
+    },
+    {
+     "who": "charles",
+     "t": 303.17,
+     "text": "It also suggests a lead long enough for the dog to lie down comfortably. Here in Irvine, the city says that lead must be six feet or shorter, and held by someone who can control the dog, when you're off your own property."
+    },
+    {
+     "who": "rosie",
+     "t": 320.62,
+     "text": "So I'm looking for floor space. Not a pretty table. A pretty floor."
+    },
+    {
+     "who": "charles",
+     "t": 324.67,
+     "text": "Beautifully said. Look down before you look at the menu. Is there room to stretch out, away from the path the servers use? That last part is simple good manners, not a rule."
+    },
+    {
+     "who": "andria",
+     "t": 339.1,
+     "text": "And how does the dog tell us what it thinks of the table?"
+    },
+    {
+     "who": "leo",
+     "t": 342.2,
+     "text": "Watch the body. That same charity lists signs that a dog may want to leave: ears pinned back, a tucked tail, lip licking, yawning, or trying to hide. If you see those, it's fine to ask for the check early."
+    },
+    {
+     "who": "hal",
+     "t": 356.5,
+     "text": "A yawn at the table. Some things need no translation."
+    },
+    {
+     "who": "leo",
+     "t": 360.74,
+     "text": "And some dogs would rather skip the café. Individual dogs differ. If yours often seems uneasy when you're out, your own vet is a good first person to ask."
+    },
+    {
+     "who": "rosie",
+     "t": 372.31,
+     "text": "Let me try my checklist. Call first. Find the dog entrance. Look for shade, floor space, and a quiet corner. One treat person. Go home while it's still nice."
+    },
+    {
+     "who": "charles",
+     "t": 380.96,
+     "text": "Rosie, I have nothing to add."
+    },
+    {
+     "who": "andria",
+     "t": 383.98,
+     "text": "Then here are three short points to take along. One: ask the business first, because each one decides for itself. Two: choose the table from the dog's side, with shade, room to lie down, and some quiet."
+    },
+    {
+     "who": "andria",
+     "t": 396.58,
+     "text": "Three: let your dog's body language decide how long you stay. The study and the official pages are linked under the player, and rules can change, so check them before you go."
+    },
+    {
+     "who": "hal",
+     "t": 407.11,
+     "text": "So the short version: the best patio is the one where your dog sighs and lies down."
+    },
+    {
+     "who": "andria",
+     "t": 412.8,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary or legal advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 422.59,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 428.96,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed study read in full, plus the state law, the city's leash answer, a British animal charity's tips and a local visitor page, all summarized in our own words. We do not name, rank or recommend any café or restaurant. This is general information, not veterinary or legal advice.",
+    "checked": "December 15, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Do dogs form reputations of humans? No effect of age after indirect and direct experience in a food-giving situation",
+      "cite": "Jim HL, Belfiore K, Martinelli EB, Martínez M, Range F, Marshall-Pescini S. Animal Cognition, 2025; 28(1): 51. doi:10.1007/s10071-025-01967-w. PMCID PMC12206192. Found through PubMed.",
+      "url": "https://doi.org/10.1007/s10071-025-01967-w",
+      "supports": "40 pet dogs tested outdoors in Vienna, May to August 2021, with pairs of unfamiliar women, one in black and one in white; one fed the dog sausage, the other refused and turned away. After direct experience (six interactions with each woman), each dog had 12 test trials. As a group, dogs did not choose the generous person more often than chance. Three dogs showed a clear individual preference: two for the generous person, and one 12-year-old chose the generous person in only 1 of 10 trials with a choice. 15 of 40 dogs showed a side preference (10 right, 5 left); the authors say a likely explanation is that the right side had more shade. Limits named by the authors: earlier studies are mixed, dogs may have learned the difference without showing it, and food may have been distracting."
+     },
+     {
+      "kind": "state law (read on a public legal site; code shown as current to January 1, 2026)",
+      "title": "California Health and Safety Code section 114259.5, subsection (d): pet dogs in outdoor dining areas",
+      "cite": "California Retail Food Code. Check the state legislature's site for the latest text.",
+      "url": "https://codes.findlaw.com/ca/health-and-safety-code/hsc-sect-114259-5/",
+      "supports": "Pet dogs may be in an outdoor dining area if listed conditions are met, including: the owner of the food facility elects to allow them, and a separate outdoor entrance lets dogs in without going through the food establishment."
+     },
+     {
+      "kind": "official city guidance",
+      "title": "City of Irvine answer: dogs on leash",
+      "cite": "City of Irvine, Animal Services questions and answers.",
+      "url": "https://legacy.cityofirvine.org/crm/ReqFaq/answers.asp?id=7901",
+      "supports": "Dogs not on their own property must be on a 6-foot or shorter leash, held by a person who can completely control the dog."
+     },
+     {
+      "kind": "charity guidance (common practice, not a study)",
+      "title": "6 tips on taking your dog to the pub",
+      "cite": "PDSA, a British animal charity, June 8, 2021.",
+      "url": "https://pdsa.org.uk/what-we-do/blog/6-tips-on-taking-your-dog-to-the-pub",
+      "supports": "Check first that dogs are welcome; start with a quiet place and short visits and build up gradually; bring something familiar to lie on and a lead long enough to lie down comfortably; signs a dog may want to leave include ears pinned back, tucked tail, lip licking, yawning and hiding."
+     },
+     {
+      "kind": "local visitor information",
+      "title": "Dog-friendly activities in Irvine",
+      "cite": "Destination Irvine, last updated July 8, 2026. Linked for information only; not a recommendation of any business.",
+      "url": "https://www.destinationirvine.com/?p=9018",
+      "supports": "A local visitor website has a page about dog-friendly parks, dining and hotels in Irvine."
+     }
+    ],
+    "notes": "The tips about choosing one treat person and keeping clear of the servers' path are common practice or good manners, not study results. No café, restaurant or shopping center is named on purpose."
+   }
   }
  ],
  "bench": [
