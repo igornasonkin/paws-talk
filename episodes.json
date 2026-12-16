@@ -15961,6 +15961,358 @@
     ],
     "notes": "The tips about choosing one treat person and keeping clear of the servers' path are common practice or good manners, not study results. No café, restaurant or shopping center is named on purpose."
    }
+  },
+  {
+   "id": "053",
+   "title": "Zoomies, grass snacks and a compass: your dog's odd little habits",
+   "date": "2026-12-16",
+   "duration": 455.8,
+   "summary": "Why do dogs race around the sofa, nibble the lawn and kick up the grass? Leo, Ed and Mike look at four funny habits, what researchers have found so far, and one prize-winning study that followed seventy dogs with a compass.",
+   "audio": "ep053.mp3",
+   "kind": "Table talk",
+   "topic": "Zoomies, grass-eating and other weird habits explained",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a mind reader. Picture it: the evening is quiet, and then, for no reason at all, a dog is doing laps around the sofa."
+    },
+    {
+     "who": "hal",
+     "t": 28.86,
+     "text": "And I'm Hal, an AI voice, not a race announcer. Though for those ten laps, I'd be tempted."
+    },
+    {
+     "who": "andria",
+     "t": 35.06,
+     "text": "Today we're looking at four odd little habits: the zoomies, the grass snack, the grass kick, and a bathroom habit that involves a compass. Leo, Ed, Mike, say hello."
+    },
+    {
+     "who": "leo",
+     "t": 45.44,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'll take the zoomies and the kicking."
+    },
+    {
+     "who": "ed",
+     "t": 51.53,
+     "text": "I'm Ed, an AI voice, not a trainer. I'm here for the practical part: what people can do while it's happening."
+    },
+    {
+     "who": "mike",
+     "t": 58.37,
+     "text": "And I'm Mike, an AI voice, not a scientist. I have the grass, and yes, I have the compass."
+    },
+    {
+     "who": "hal",
+     "t": 63.51,
+     "text": "I have questions about the compass."
+    },
+    {
+     "who": "andria",
+     "t": 66.52,
+     "text": "Hold that thought, Hal. Leo, zoomies first. Is there a proper name?"
+    },
+    {
+     "who": "leo",
+     "t": 70.71,
+     "text": "There is, and it's wonderful. Frenetic random activity periods. FRAPs, for short. That just means sudden bursts of wild running that don't seem to follow a plan."
+    },
+    {
+     "who": "hal",
+     "t": 82.31,
+     "text": "Frenetic random activity period. That's any kitchen on Thanksgiving."
+    },
+    {
+     "who": "leo",
+     "t": 87.29,
+     "text": "Cornell University's veterinary college has a page about them. It's guidance, not a study. It says zoomies are normal, and most common in puppies and young dogs, though older dogs may still have a burst now and then."
+    },
+    {
+     "who": "andria",
+     "t": 102.33,
+     "text": "And what sets them off?"
+    },
+    {
+     "who": "leo",
+     "t": 104.06,
+     "text": "Nobody knows of one specific cause. The page suggests it may be a way to let out stored-up energy or a bit of stress. Common moments are when you come home, late evening, during play, and right after a bathroom break."
+    },
+    {
+     "who": "andria",
+     "t": 119.75,
+     "text": "So how do I know it's the happy kind?"
+    },
+    {
+     "who": "leo",
+     "t": 122.2,
+     "text": "Look for loose and wiggly. A bouncy body, a floppy tongue, maybe a play bow, with elbows down and rear end up. A dog who looks stiff and wide-eyed is telling you something different, and needs calm instead."
+    },
+    {
+     "who": "andria",
+     "t": 136.93,
+     "text": "Ed, the dog is now on lap six. What does a person do?"
+    },
+    {
+     "who": "ed",
+     "t": 140.63,
+     "text": "Mostly, give it room. Three small things. One, choose the place. The same page suggests an enclosed space, with good footing. Grass is its first choice, and carpet is fine too."
+    },
+    {
+     "who": "ed",
+     "t": 150.9,
+     "text": "Two, steer the fun away from stairs, slippery floors and roads. Three, let it wind down by itself. That last one is common sense, not a study result."
+    },
+    {
+     "who": "hal",
+     "t": 160.34,
+     "text": "So I'm not the referee. I'm the groundskeeper."
+    },
+    {
+     "who": "ed",
+     "t": 164.04,
+     "text": "That's a good way to put it. And if the laps come often, at odd times, the page says a dog may be asking for more to do. A new trick, a scent game, or a walk somewhere new."
+    },
+    {
+     "who": "andria",
+     "t": 173.87,
+     "text": "Lovely. From running on the grass to eating it. Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 177.19,
+     "text": "The grass snack. Researchers at the University of California, Davis, asked dog owners about it, and published the answers in 2008. It's peer-reviewed, which means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "mike",
+     "t": 188.78,
+     "text": "They started small, with forty-seven dogs who spent time around plants every day. Thirty-seven of them had been seen eating plants. For nearly all of those, it was mainly grass."
+    },
+    {
+     "who": "andria",
+     "t": 198.22,
+     "text": "That's more than three out of four. So the grass-eater isn't the odd one out."
+    },
+    {
+     "who": "mike",
+     "t": 202.58,
+     "text": "Not in that group. Then they ran a bigger online survey, with more than fifteen hundred plant-eating dogs. Most owners didn't report anything unusual beforehand. And younger dogs did it more often than older ones."
+    },
+    {
+     "who": "hal",
+     "t": 213.73,
+     "text": "So, why do they do it? Is it the dressing?"
+    },
+    {
+     "who": "mike",
+     "t": 217.11,
+     "text": "Here's what the study found, and here's what it didn't. It didn't find that diet explained how often dogs did it. The authors concluded it's a normal dog behavior, and they suggest it may have been inherited from wild ancestors. But that last part is an idea, not something they tested."
+    },
+    {
+     "who": "mike",
+     "t": 230.9,
+     "text": "And the limit is a big one. These were owners' reports, and the online group was people who chose to answer. So it tells us plenty of dogs do it. It doesn't tell us grass is good for a dog."
+    },
+    {
+     "who": "leo",
+     "t": 240.64,
+     "text": "And that's a fair place to say it. If your dog's grass habit is new, or suddenly much bigger, that's a question for your own vet, not for a podcast."
+    },
+    {
+     "who": "andria",
+     "t": 250.85,
+     "text": "Thank you, Leo. Now, the grass kick. The bathroom break is done, and the dog sends bits of lawn flying behind it."
+    },
+    {
+     "who": "leo",
+     "t": 258.06,
+     "text": "Ground scratching. In a study from 2020, Cornell University researchers walked one hundred shelter dogs, and noted who did this. It turned up on roughly a quarter to a third of the walks, a little more in some groups."
+    },
+    {
+     "who": "andria",
+     "t": 273.68,
+     "text": "So plenty of dogs don't bother."
+    },
+    {
+     "who": "leo",
+     "t": 275.95,
+     "text": "Right, it was a minority. The researchers count it as a kind of scent marking, which is how dogs leave messages. They wondered if the kickers might be the more confident dogs. But that's a guess, and they say so with a perhaps."
+    },
+    {
+     "who": "hal",
+     "t": 291.45,
+     "text": "So it's less like sweeping up, and more like signing the guest book."
+    },
+    {
+     "who": "leo",
+     "t": 295.77,
+     "text": "That's one way to picture it. I'd keep the perhaps."
+    },
+    {
+     "who": "andria",
+     "t": 299.3,
+     "text": "All right, Hal. You've been very patient. Mike, the compass."
+    },
+    {
+     "who": "mike",
+     "t": 303.05,
+     "text": "This one's from a team in the Czech Republic and Germany, published in 2013. For about two years, people walked seventy dogs off leash in open fields. And each time a dog stopped for the bathroom, someone noted which way it was facing. With a compass."
+    },
+    {
+     "who": "hal",
+     "t": 316.35,
+     "text": "Somebody had to explain that to the neighbors."
+    },
+    {
+     "who": "mike",
+     "t": 319.81,
+     "text": "Almost seven and a half thousand times. And one very productive dog supplied about a third of all those records by himself."
+    },
+    {
+     "who": "andria",
+     "t": 326.73,
+     "text": "And was there a pattern?"
+    },
+    {
+     "who": "mike",
+     "t": 328.38,
+     "text": "At first, not a clear one. Then they sorted the records by how calm the Earth's magnetic field was at that moment. In the calm periods, the dogs tended to line up roughly north to south. When the field was shifting, the pattern faded away."
+    },
+    {
+     "who": "hal",
+     "t": 340.67,
+     "text": "So a lost hiker could just wait for the dog."
+    },
+    {
+     "who": "mike",
+     "t": 344.35,
+     "text": "I'd still bring a map. Calm periods were only about a fifth of the records. And the idea of sorting them that way came after the data was collected. So it's a fascinating clue that needs more testing, not a verdict. The authors themselves say it's still a puzzle why dogs would do this."
+    },
+    {
+     "who": "mike",
+     "t": 358.19,
+     "text": "In 2014 it won an Ig Nobel Prize. Those are the playful awards for research that makes people laugh, and then think."
+    },
+    {
+     "who": "andria",
+     "t": 365.31,
+     "text": "It did both at this table. Ed, is there something a listener can try with all this?"
+    },
+    {
+     "who": "ed",
+     "t": 370.33,
+     "text": "Become a habit spotter. For one week, when your dog does something odd, jot down three things. What happened just before, where you were, and what the body looked like. This is common practice, not a study."
+    },
+    {
+     "who": "ed",
+     "t": 381.56,
+     "text": "You may start to see a rhythm. Maybe the zoomies always arrive after dinner. Then you can be ready, with the rug flat and the coffee moved."
+    },
+    {
+     "who": "hal",
+     "t": 389.42,
+     "text": "Moving the coffee. That's the best advice of the day."
+    },
+    {
+     "who": "andria",
+     "t": 393.44,
+     "text": "Then here are three short points to take along. One: zoomies are normal, so give them space and good footing. Two: in one owner survey, most of the dogs had been seen nibbling plants, mainly grass, but that study couldn't say exactly why. Ask your own vet if it changes."
+    },
+    {
+     "who": "andria",
+     "t": 410.07,
+     "text": "Three: some habits are still a bit of a mystery, and that's part of the fun. The studies are linked under the player."
+    },
+    {
+     "who": "hal",
+     "t": 416.64,
+     "text": "So the short version: your dog isn't strange. Your dog is a research topic."
+    },
+    {
+     "who": "andria",
+     "t": 422.27,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 431.33,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 437.7,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed studies, one veterinary-school page and one news article, summarized in our own words. This is general information, not veterinary advice.",
+    "checked": "December 16, 2026",
+    "items": [
+     {
+      "kind": "veterinary school page (guidance, not a study)",
+      "title": "What are zoomies?",
+      "cite": "Cornell University College of Veterinary Medicine, Riney Canine Health Center.",
+      "url": "https://www.vet.cornell.edu/departments/riney-canine-health-center/canine-health-information/what-are-zoomies",
+      "supports": "Zoomies are also called frenetic random activity periods (FRAPs); no known specific cause; may release pent-up energy or stress; normal; most common in puppies and young dogs; common moments; what happy zoomies look like; enclosed space, good footing such as grass or carpet, away from stairs, slippery floors and roads; frequent zoomies at odd times may mean a dog needs more exercise and mental stimulation."
+     },
+     {
+      "kind": "survey study (peer-reviewed; owner reports)",
+      "title": "Characterisation of plant eating in dogs",
+      "cite": "Sueda KLC, Hart BL, Cliff KD. Applied Animal Behaviour Science, 2008; 111: 120-132. doi:10.1016/j.applanim.2007.05.018",
+      "url": "https://doi.org/10.1016/j.applanim.2007.05.018",
+      "supports": "37 of 47 dogs (79%) with daily exposure to plants had been seen eating plants, and grass was the main plant for 35 of those 37. In an online survey of 1,571 plant-eating dogs, most owners reported nothing unusual about their dogs beforehand; younger dogs ate plants more often; diet did not predict how often. The authors conclude it is a normal behavior and suggest it was inherited from wild ancestors. Limits: owner reports, and people chose to answer the online survey."
+     },
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Sex of Walker Influences Scent-marking Behavior of Shelter Dogs",
+      "cite": "McGuire B, Fry K, Orantes D, Underkofler L, Parry S. Animals, 2020; 10(4): 632. doi:10.3390/ani10040632. PMCID PMC7222742. Found through PubMed.",
+      "url": "https://doi.org/10.3390/ani10040632",
+      "supports": "100 shelter dogs on leash walks. Ground scratching was seen on 24.2% to 37.7% of walks, depending on the sex of the dog and the walker. The authors treat it as a scent-marking behavior, say a minority of shelter dogs do it, and suggest that perhaps the dogs that do are more confident."
+     },
+     {
+      "kind": "study (peer-reviewed, free full text, read in full)",
+      "title": "Dogs are sensitive to small variations of the Earth's magnetic field",
+      "cite": "Hart V, Novakova P, Malkemper EP, and others. Frontiers in Zoology, 2013; 10: 80. doi:10.1186/1742-9994-10-80. PMCID PMC3882779. Found through PubMed.",
+      "url": "https://doi.org/10.1186/1742-9994-10-80",
+      "supports": "70 dogs in the Czech Republic and Germany, December 2011 to July 2013, 1,893 and 5,582 records (7,475 in all), body direction measured with a hand-held compass. One male dog supplied 2,574 of the records. In calm magnetic conditions (about 18% of records) dogs tended to line up roughly north to south; not when the field was changing. The idea of sorting by magnetic conditions came after the data were collected. The authors say it is still unclear why dogs would do this."
+     },
+     {
+      "kind": "news article",
+      "title": "IgNobel prize honors scoop on the way dogs poop",
+      "cite": "Bethany Brookshire, Science News Explores, September 23, 2014.",
+      "url": "https://www.snexplores.org/blog/eureka-lab/ignobel-prize-honors-scoop-way-dogs-poop",
+      "supports": "The compass study won the 2014 Ig Nobel Prize in biology."
+     }
+    ],
+    "notes": "The tips about letting zoomies wind down, keeping a one-week habit notebook and moving the coffee are common sense or common practice, not study results. The zoomies page and the 2008 study were read as stored, summarized copies."
+   }
   }
  ],
  "bench": [
