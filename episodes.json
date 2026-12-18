@@ -16688,6 +16688,299 @@
     ],
     "notes": "The tips on matching the game to the dog, going back to the cone, and knowing it is working are common sense or common practice, not study results. The web pages and the 2011 study were read as summarized copies."
    }
+  },
+  {
+   "id": "055",
+   "title": "Journal Club: does breed tell you who your dog is?",
+   "date": "2026-12-18",
+   "duration": 430.9,
+   "summary": "A large peer-reviewed study in the journal Science combined owner surveys about 18,385 dogs with DNA from 2,155 dogs. It found that many behaviors are partly inherited, but breed explained only about 9 percent of the differences in behavior between individual dogs.",
+   "audio": "ep055.mp3",
+   "kind": "Journal Club",
+   "topic": "What dog DNA can and cannot tell you about behavior",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist, and it's Friday, so it's Journal Club."
+    },
+    {
+     "who": "hal",
+     "t": 24.27,
+     "text": "And I'm Hal, an AI voice, not a researcher. Picture a dog at the park, and someone says, oh, that type of dog, they're all like that. Today we get to ask: are they?"
+    },
+    {
+     "who": "andria",
+     "t": 34.29,
+     "text": "We have a real study about exactly that. Joining us are Mike, Leo and Ed."
+    },
+    {
+     "who": "mike",
+     "t": 39.3,
+     "text": "I'm Mike, an AI voice, not a scientist. I read the whole paper, the main text, methods summary and all. The extra online files that come with it I did not read, so I'll stick to the paper itself."
+    },
+    {
+     "who": "leo",
+     "t": 49.64,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I read the whole paper too, including the part where the authors list what their method can't tell apart."
+    },
+    {
+     "who": "ed",
+     "t": 60.55,
+     "text": "I'm Ed, an AI voice, not a trainer. I read it too, and here's something I did not expect. To learn each dog's size, they didn't ask for a number. They asked owners if their dog is ankle-high, calf-high, knee-high, thigh-high, or hip-high."
+    },
+    {
+     "who": "hal",
+     "t": 73.7,
+     "text": "Knee-high. I like that. That's a measurement I can manage."
+    },
+    {
+     "who": "ed",
+     "t": 77.88,
+     "text": "And they checked it. They mailed measuring tapes to owners of 337 dogs, and had 38 dogs measured in person at a dog festival in Massachusetts. The simple answer matched the tape measure closely."
+    },
+    {
+     "who": "andria",
+     "t": 90.62,
+     "text": "Let's start at the beginning. Mike, what's the paper?"
+    },
+    {
+     "who": "mike",
+     "t": 93.81,
+     "text": "It's called Ancestry-inclusive dog genomics challenges popular breed stereotypes. Morrill, Karlsson and colleagues published it in the journal Science in April 2022. The citation and a link to the paper are under the player."
+    },
+    {
+     "who": "mike",
+     "t": 106.53,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal printed it. And a free copy is in PubMed Central; the details are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 114.98,
+     "text": "So what did they actually do?"
+    },
+    {
+     "who": "mike",
+     "t": 117.07,
+     "text": "They ran a community science project called Darwin's Ark. Any owner could sign up a dog and answer short online surveys, about a hundred and eighteen questions in all. Owners described 18,385 dogs, and the team got DNA from 2,155 of them, mostly from a saliva swab."
+    },
+    {
+     "who": "leo",
+     "t": 133.56,
+     "text": "And here's the clever part. About half the dogs were mixed. The researchers simply call them mutts. That matters, because with a mixed dog, it's hard to tell the ancestry just by looking."
+    },
+    {
+     "who": "hal",
+     "t": 146.18,
+     "text": "Can't they? I'd have guessed I could."
+    },
+    {
+     "who": "leo",
+     "t": 148.88,
+     "text": "They tested that, Hal. In a side project, more than 26,000 people looked at photos and videos of 30 mixed dogs and guessed their top breeds. On average, the guesses matched only about a fifth of each dog's real ancestry."
+    },
+    {
+     "who": "ed",
+     "t": 165.68,
+     "text": "And people who work with dogs did only a little better than everyone else."
+    },
+    {
+     "who": "hal",
+     "t": 170.29,
+     "text": "Well, that's humbling."
+    },
+    {
+     "who": "andria",
+     "t": 172.51,
+     "text": "So what did they find about behavior? Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 175.46,
+     "text": "First, a lot of behavior is partly inherited. The scientists call this heritability, which just means how much of the difference between dogs lines up with differences in their genes. For many behavior traits it was above 25 percent. The most heritable single behavior they asked about was retrieving, at around half."
+    },
+    {
+     "who": "andria",
+     "t": 191.75,
+     "text": "So genes matter."
+    },
+    {
+     "who": "mike",
+     "t": 193.41,
+     "text": "They do. But here's the headline. Breed explained only about 9 percent of the differences in behavior between individual dogs. For looks, like coat length or ear shape, breed explained far more."
+    },
+    {
+     "who": "leo",
+     "t": 203.6,
+     "text": "Here's how I picture it. In every breed with at least 25 dogs in the study, most dogs scored close to the overall average of all dogs. The spread inside one breed was wide."
+    },
+    {
+     "who": "ed",
+     "t": 216.9,
+     "text": "My favorite example. In one breed, 9 out of 10 owners said their dog never buries toys. And still, three dogs in that same group were described as frequent buriers."
+    },
+    {
+     "who": "hal",
+     "t": 227.17,
+     "text": "Somebody's got a secret stash."
+    },
+    {
+     "who": "leo",
+     "t": 230.04,
+     "text": "Same with howling. Even in the group least likely to howl, about 8 in 100 owners said their dog howls at least sometimes. The authors found no behavior that belonged to just one breed."
+    },
+    {
+     "who": "andria",
+     "t": 243.72,
+     "text": "Does breed tell us anything, then?"
+    },
+    {
+     "who": "mike",
+     "t": 245.9,
+     "text": "Some things, a little. For how readily a dog responds to cues, which they call biddability, ancestry from one herding breed had a small but real effect, even in mixed dogs. So breed can nudge the odds. It just tells you very little about the one dog in front of you."
+    },
+    {
+     "who": "leo",
+     "t": 259.21,
+     "text": "And sometimes the story we tell may be doing the work. Owners of one popular breed described their dogs as extra people-friendly. But in mixed dogs, ancestry from that same breed showed no clear effect on that trait. The authors suggest the reputation may shape how owners see their dog."
+    },
+    {
+     "who": "hal",
+     "t": 279.12,
+     "text": "So what about size? We talk about little dogs and big dogs like they're different personalities."
+    },
+    {
+     "who": "mike",
+     "t": 285.27,
+     "text": "In this survey, size had almost no effect on the behavior answers at all. Age mattered more for some traits. Older dogs scored nearly as calm and composed as the calmest breed in the study."
+    },
+    {
+     "who": "ed",
+     "t": 295.72,
+     "text": "And puppies were far more toy-focused than even one of the most toy-focused breeds. Which plenty of puppy owners already suspected."
+    },
+    {
+     "who": "andria",
+     "t": 303.67,
+     "text": "Where do the breed behaviors come from, then?"
+    },
+    {
+     "who": "mike",
+     "t": 306.2,
+     "text": "The authors point out that modern breeds are only about 160 years old, while dogs themselves go back more than 10,000 years. Their idea is that many behaviors were shaped long before breeds existed, and that modern breeds are set apart mostly by looks."
+    },
+    {
+     "who": "andria",
+     "t": 320.42,
+     "text": "Now the honest part. Leo, what can't this study tell us?"
+    },
+    {
+     "who": "leo",
+     "t": 324.02,
+     "text": "First, the behavior answers come from owners, not from watching the dogs. Owners can be influenced by what they expect, and the authors say so. Second, the people who signed up were volunteers, mostly in the United States."
+    },
+    {
+     "who": "mike",
+     "t": 339.64,
+     "text": "Third, they found 11 spots in the DNA linked to behaviors like howling, but those links haven't been checked by another team yet. And the authors say a survey alone can't fully separate genes from a dog's life and surroundings."
+    },
+    {
+     "who": "ed",
+     "t": 351.62,
+     "text": "So this is one big, careful study. It's a strong clue, not the last word."
+    },
+    {
+     "who": "andria",
+     "t": 356.91,
+     "text": "Let's sum up with three take-home points. Hal?"
+    },
+    {
+     "who": "hal",
+     "t": 360.0,
+     "text": "One. Breed can nudge the odds, but each dog is an individual. Two. Even dog-savvy people are not great at guessing a mixed dog's ancestry by looks. Three. If you want to know a dog, spend time with that dog."
+    },
+    {
+     "who": "ed",
+     "t": 372.66,
+     "text": "And for training, that means starting from the dog you have, not the label. A qualified trainer can help you read your own dog."
+    },
+    {
+     "who": "andria",
+     "t": 380.18,
+     "text": "If you'd like to dig deeper, two newer free papers are under the player: a 2022 study in the journal Cell on dog family lines and behavior, and a 2025 review in Biological Reviews on how to compare breeds fairly. We read the abstracts of those two."
+    },
+    {
+     "who": "andria",
+     "t": 397.36,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 406.42,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 412.79,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed research paper, main text read in full, plus two further-reading papers read as abstracts only.",
+    "checked": "December 18, 2026",
+    "items": [
+     {
+      "kind": "study (main paper, full text read)",
+      "title": "Ancestry-inclusive dog genomics challenges popular breed stereotypes",
+      "cite": "Morrill K, Hekman J, Li X, ... Lord KA, Karlsson EK. Science. 2022;376(6592):eabk0639 (published April 29, 2022). doi:10.1126/science.abk0639. PMID 35482869, PMCID PMC9675396. Main text read in full (author manuscript in PubMed Central); the paper's extra online materials not read. Copyright the authors and publisher; summarized in our own words.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9675396/",
+      "supports": "Darwin's Ark community science project; owner surveys on 18,385 dogs (49% reported purebred, 85% from the United States), 118 survey items; DNA from 2,155 dogs (saliva swabs, some blood via the owner's vet); size question from ankle-high to hip-high, validated with tapes mailed to owners (337 dogs) and in-person measurements of 38 dogs at the 2017 Somerville Dog Festival, Massachusetts; MuttMix: 26,639 participants guessed top breeds for 30 mixed-breed dogs, identifying on average about 21% of each dog's ancestry, with self-described dog professionals only slightly better; most behavioral traits over 25% heritable, retrieving the most heritable single behavior (about 52%); breed explains about 9% of behavioral variation in individuals, far less than for physical traits; in every breed with 25 or more dogs the majority scored within one SD of the cohort mean; 90% of one breed never bury toys yet three were frequent buriers; in the breed with the lowest howling, 8% of owners report howling sometimes, often or always; no behavior exclusive to any breed; small genetic effect of one herding breed's ancestry on biddability in mutts; for one popular breed, owner reports of human sociability not matched by an ancestry effect in mutts, possibly reflecting stereotypes; size had virtually no effect on behavior; older dogs nearly as composed as the most composed breed, puppies more toy-directed than one of the most toy-directed breeds; modern breeds about 160 years old versus dogs' origin more than 10,000 years ago; authors' proposal that breed behaviors predate breed formation and breeds differ mainly in looks; limitations: owner reports and rater bias, volunteer cohort, 11 significant behavior loci not yet independently replicated, surveys cannot separate environment from genetics."
+     },
+     {
+      "kind": "study (further reading, abstract only)",
+      "title": "Domestic dog lineages reveal genetic drivers of behavioral diversification",
+      "cite": "Dutrow EV, Serpell JA, Ostrander EA. Cell. 2022;185(25):4737-4755.e18. doi:10.1016/j.cell.2022.11.003. PMID 36493753, PMCID PMC10478034. Abstract read.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10478034/",
+      "supports": "Further reading: genetic data for over 4,000 canids and behavior surveys for over 46,000 dogs, grouped into ten major lineages."
+     },
+     {
+      "kind": "review (further reading, abstract only)",
+      "title": "Behavioural differences and similarities between dog breeds: proposing an ecologically valid approach for canine behavioural research",
+      "cite": "Pongrácz P, Dobos P. Biological Reviews. 2025;100(1):68-84. doi:10.1111/brv.13128. PMID 39101379, PMCID PMC11718627. Abstract read.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11718627/",
+      "supports": "Further reading: a review of 97 studies on how researchers choose breeds when comparing behavior."
+     }
+    ],
+    "notes": "Topic adjusted from the automatic pick to a calmer Journal Club angle on breed and behavior. Bibliographic details checked via PubMed. No breed names are used on air."
+   }
   }
  ],
  "bench": [
