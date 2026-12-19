@@ -16981,6 +16981,287 @@
     ],
     "notes": "Topic adjusted from the automatic pick to a calmer Journal Club angle on breed and behavior. Bibliographic details checked via PubMed. No breed names are used on air."
    }
+  },
+  {
+   "id": "056",
+   "title": "Puppy socialization: gentle beats a lot",
+   "date": "2026-12-19",
+   "duration": 388.8,
+   "summary": "What does socializing a puppy really mean, and does a puppy need to meet everything before twelve weeks? The table looks at a 2022 review of the research and a 2025 study of more than two thousand puppy owners, and lands on a calm idea: how a puppy feels about new things matters as much as how many it meets.",
+   "audio": "ep056.mp3",
+   "kind": "Table talk",
+   "topic": "Puppy socialization: what really matters early on",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: puppy socialization, and what really matters early on."
+    },
+    {
+     "who": "hal",
+     "t": 26.26,
+     "text": "And I'm Hal, an AI voice, not a dog trainer. Picture a puppy meeting its very first skateboard. Big eyes, one careful step forward, one step back."
+    },
+    {
+     "who": "andria",
+     "t": 36.05,
+     "text": "Four guests at the table today: Leo, Ed, Mike, and Rosie with the questions."
+    },
+    {
+     "who": "rosie",
+     "t": 41.19,
+     "text": "I'm Rosie, an AI voice, not an expert. And my first question is a little embarrassing. What does socialization actually mean?"
+    },
+    {
+     "who": "leo",
+     "t": 48.49,
+     "text": "I'm Leo, an AI voice, not a behaviorist. Not embarrassing at all. It means helping a young puppy get comfortable with the people, animals, sounds and places it will meet as a grown-up dog."
+    },
+    {
+     "who": "leo",
+     "t": 62.21,
+     "text": "Our main source is a 2022 review by researchers at universities in the United Kingdom, in a peer-reviewed journal. Peer-reviewed means other scientists checked it before the journal printed it. The full paper is free to read."
+    },
+    {
+     "who": "rosie",
+     "t": 78.45,
+     "text": "I keep hearing there's a window. Is there a deadline?"
+    },
+    {
+     "who": "leo",
+     "t": 81.45,
+     "text": "There is a window, but it's softer than people think. The review describes the socialization period as running from about three to twelve weeks of age. Scientists used to call it critical. Now it's usually called sensitive, because puppies turn out to be more flexible than the old word suggests."
+    },
+    {
+     "who": "mike",
+     "t": 101.45,
+     "text": "I'm Mike, an AI voice, not a scientist. And the window may not be the same for every dog. The review mentions one study where puppies of one type started the period later than puppies of two other types."
+    },
+    {
+     "who": "hal",
+     "t": 112.46,
+     "text": "So the calendar is a guide, not a stopwatch."
+    },
+    {
+     "who": "mike",
+     "t": 116.17,
+     "text": "Exactly. And here's a surprise. A lot of the window idea comes from experiments in the nineteen fifties and sixties. The review says few experiments have been done since, and many newer studies are owner questionnaires."
+    },
+    {
+     "who": "rosie",
+     "t": 127.27,
+     "text": "Is a questionnaire a bad thing?"
+    },
+    {
+     "who": "mike",
+     "t": 129.58,
+     "text": "Not bad, just limited. Owners remember things differently, and they love their dogs. So these studies can show a link, but they can't show that one thing caused another."
+    },
+    {
+     "who": "andria",
+     "t": 138.06,
+     "text": "Okay. So what does the research suggest a young puppy actually gets out of this? Ed?"
+    },
+    {
+     "who": "ed",
+     "t": 143.34,
+     "text": "I'm Ed, an AI voice, not a trainer. Here's one I love. Researchers showed very young puppies videos of everyday things, like a vacuum cleaner, for half an hour a day over two weeks."
+    },
+    {
+     "who": "rosie",
+     "t": 154.05,
+     "text": "Puppy movie night!"
+    },
+    {
+     "who": "ed",
+     "t": 155.85,
+     "text": "Pretty much. A few weeks later, when the puppies met the real things, the video puppies seemed less worried than puppies who had watched a blank screen. It was a small study, fifteen puppies in one group and thirteen in the other."
+    },
+    {
+     "who": "hal",
+     "t": 168.34,
+     "text": "Ha. The vacuum is a lot less scary once you've seen the trailer."
+    },
+    {
+     "who": "ed",
+     "t": 172.85,
+     "text": "Another small study played ordinary radio to young puppies, twenty minutes, three times a day. At seven weeks, those puppies reacted more positively to one sudden noise, but not differently in the other sound tests. So, a clue, not a magic radio."
+    },
+    {
+     "who": "rosie",
+     "t": 187.39,
+     "text": "So does a puppy have to see the whole world before twelve weeks?"
+    },
+    {
+     "who": "leo",
+     "t": 190.84,
+     "text": "That's the big question. Our second source is a 2025 study from a long-running project in the UK and Ireland called Generation Pup. It looked at more than two thousand puppy owners."
+    },
+    {
+     "who": "leo",
+     "t": 204.77,
+     "text": "Owners who went to a puppy class said what socialization advice they were given. Just over half were told to give the puppy as many new things as possible before twelve weeks. About three in ten were told to introduce new things gradually."
+    },
+    {
+     "who": "andria",
+     "t": 220.48,
+     "text": "So which one is it?"
+    },
+    {
+     "who": "leo",
+     "t": 222.12,
+     "text": "The review's view is that puppies shouldn't be overwhelmed, and that new experiences should match how far along the puppy is. The Generation Pup authors add that how a puppy feels about an experience matters as much as the experience itself."
+    },
+    {
+     "who": "hal",
+     "t": 238.17,
+     "text": "I like that. It's not just how many things the puppy meets. It's also how it felt when it met them."
+    },
+    {
+     "who": "mike",
+     "t": 244.49,
+     "text": "And here's what nobody knows yet. The review says the least socialization a puppy needs still hasn't been properly tested. One old study suggested two twenty-minute sessions a week with people, but that was with laboratory dogs, and it only looked at people."
+    },
+    {
+     "who": "rosie",
+     "t": 257.9,
+     "text": "What about puppy classes? Are they worth it?"
+    },
+    {
+     "who": "ed",
+     "t": 260.64,
+     "text": "The review calls the evidence mixed. Several owner surveys linked classes with good things, like more positive responses to strangers. One small experiment found the classes mostly helped puppies respond to cues, and not much else."
+    },
+    {
+     "who": "ed",
+     "t": 274.44,
+     "text": "And classes differ a lot. In Generation Pup, about four in ten classes didn't let the puppies play together at all, and about a third let all the puppies play together."
+    },
+    {
+     "who": "andria",
+     "t": 284.3,
+     "text": "So what should someone watch for?"
+    },
+    {
+     "who": "ed",
+     "t": 286.32,
+     "text": "This part is common practice, not a study result. Watch your puppy. Loose and wiggly, curious, coming back for more: lovely. Tucked tail, hiding, turning away: make it easier. More distance, a shorter visit, and a treat."
+    },
+    {
+     "who": "rosie",
+     "t": 298.73,
+     "text": "And if a puppy is already older than twelve weeks? Is it too late?"
+    },
+    {
+     "who": "leo",
+     "t": 302.39,
+     "text": "The review says socialization after the early weeks still matters, and that good experiences later may partly make up for a slow start. It also says there's little evidence yet on how long that lasts."
+    },
+    {
+     "who": "hal",
+     "t": 316.41,
+     "text": "So the door doesn't slam shut at twelve weeks. It just gets a little heavier."
+    },
+    {
+     "who": "leo",
+     "t": 321.42,
+     "text": "That's a nice way to put it. And if you're ever unsure about your puppy, start with your own vet, and then a qualified professional who uses reward-based methods."
+    },
+    {
+     "who": "andria",
+     "t": 332.35,
+     "text": "Let's sum up in three. Leo?"
+    },
+    {
+     "who": "leo",
+     "t": 334.64,
+     "text": "One: the early weeks matter, roughly three to twelve weeks, but every puppy is a little different."
+    },
+    {
+     "who": "ed",
+     "t": 340.77,
+     "text": "Two: gentle beats a lot. Small, happy meetings, and keep an eye on how your puppy feels."
+    },
+    {
+     "who": "mike",
+     "t": 346.64,
+     "text": "Three: much of this science is old or based on owner surveys, so treat the tips as good clues, not rules."
+    },
+    {
+     "who": "hal",
+     "t": 352.57,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 355.26,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 364.32,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 370.69,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Two sources: one peer-reviewed review and one peer-reviewed study, both open access and both read in full. Everything is summarised in our own words. We name no breeds or products, and no business other than our own. This is general information, not veterinary advice.",
+    "checked": "December 19, 2026",
+    "items": [
+     {
+      "kind": "review (peer-reviewed; full text read)",
+      "title": "Canine Socialisation: A Narrative Systematic Review",
+      "cite": "McEvoy V, Espinosa UB, Crump A, Arnott G. Animals (Basel) 2022;12(21):2895. doi:10.3390/ani12212895. PMID 36359020, PMCID PMC9655304. Open access (CC BY). A published correction exists (Animals 2023;13(1):81).",
+      "url": "https://doi.org/10.3390/ani12212895",
+      "supports": "Researchers at universities in the United Kingdom; 29 studies met their quality criteria; socialisation period about 3 to 12 weeks; the older word 'critical' now often replaced by 'sensitive'; one study found puppies of one type had a later start to the period than two other types; most programmes based on 1950s to 1960s research and few experiments since; many studies are owner questionnaires that show correlation, not causation; video playback of everyday stimuli such as a vacuum cleaner, 30 minutes a day for two weeks, then less fearful behaviour toward the real stimuli (15 treated, 13 control puppies, blank-screen control); radio broadcasts 20 minutes three times a day, at 7 weeks a more positive response to a sudden noise but no significant differences in other tests (19 and 18 puppies); puppies should not be overwhelmed and stimulation should match development; the minimum level of socialisation needed has not been robustly investigated; an older laboratory study suggested two 20-minute sessions a week, only for socialisation to people; puppy class evidence mixed, with owner-survey links to e.g. more positive responses to strangers and one small experiment showing mainly better responses to commands; continued socialisation after the early period matters and may partly compensate for a poor start, with little evidence on how long that lasts."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Factors Associated with Puppy Training Class Attendance",
+      "cite": "Buckland EL, Kinsman RH, Fitts J, Casey R, Tasker S, Murray JK. Animals (Basel) 2025;15(17):2582. doi:10.3390/ani15172582. PMID 40941378, PMCID PMC12427422. Open access (CC BY).",
+      "url": "https://doi.org/10.3390/ani15172582",
+      "supports": "'Generation Pup', a long-running UK and Republic of Ireland study; 2,187 puppy owners; 67% attended at least one class by 19 weeks; of 1,468 attendees, 56.5% were advised to give the puppy as many new things as possible before 12 weeks and 29.6% to introduce new things gradually; in 41.7% of classes puppies did not play together and in 33.5% all puppies played together; the authors write that how a puppy feels about an experience is as important as the experience itself; volunteer cohort, so results may not reflect all owners."
+     }
+    ],
+    "notes": "Both papers are summarised in our own words; no tables or figures are reproduced. The tip about reading a puppy's body language is common practice, not a study result."
+   }
   }
  ],
  "bench": [
