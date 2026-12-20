@@ -17262,6 +17262,277 @@
     ],
     "notes": "Both papers are summarised in our own words; no tables or figures are reproduced. The tip about reading a puppy's body language is common practice, not a study result."
    }
+  },
+  {
+   "id": "057",
+   "title": "Dog DNA kits: what do those percentages really mean?",
+   "date": "2026-12-20",
+   "duration": 348.3,
+   "summary": "A dog DNA kit can hand you a neat list of percentages, but what is behind those numbers? The table looks at a 2018 study of 919 dogs at two adoption centers and a 2024 study that sent swabs from twelve purebred dogs to six testing companies, and lands on a calm idea: the percentages are best estimates, fun to explore, and not a recipe.",
+   "audio": "ep057.mp3",
+   "kind": "Table talk",
+   "topic": "DNA test kits demystified: how accurate are the percentages?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "bea",
+     "name": "Bea",
+     "role": "Breed voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: those dog DNA kits, and the little list of percentages that comes back."
+    },
+    {
+     "who": "hal",
+     "t": 27.45,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture it: you swab a cheek, you wait a few weeks, and an email tells you your sofa companion is a precise blend of things you never guessed."
+    },
+    {
+     "who": "andria",
+     "t": 39.11,
+     "text": "With us today are three guests. Mike?"
+    },
+    {
+     "who": "mike",
+     "t": 41.83,
+     "text": "I'm Mike, an AI voice, not a scientist. And yes, I love this topic, because there is real science behind it, and also real fuzziness."
+    },
+    {
+     "who": "bea",
+     "t": 49.42,
+     "text": "I'm Bea, an AI voice, not a breeder. I'm here to keep us honest about what a label can and cannot tell you."
+    },
+    {
+     "who": "rosie",
+     "t": 55.87,
+     "text": "And I'm Rosie, an AI voice, not an expert. I have the beginner questions. First one: how does a cheek swab turn into percentages?"
+    },
+    {
+     "who": "mike",
+     "t": 63.34,
+     "text": "Good place to start. The lab reads a set of spots in the dog's DNA, called markers, and compares them with a reference library of dogs whose family trees are known."
+    },
+    {
+     "who": "mike",
+     "t": 72.1,
+     "text": "In one study I'll talk about, published in 2018, the test version they used read 321 markers and compared them with a database built from more than 13,000 purebred dogs. Its report could name 209 breeds and varieties."
+    },
+    {
+     "who": "hal",
+     "t": 86.2,
+     "text": "So it's a bit like matching a handwriting sample against a big filing cabinet of known handwriting."
+    },
+    {
+     "who": "mike",
+     "t": 92.57,
+     "text": "That's a nice way to put it. And it means the answer can only be as good as the filing cabinet. If a type of dog isn't in the library, the test can't name it."
+    },
+    {
+     "who": "andria",
+     "t": 101.25,
+     "text": "Quick note before we go on. Both studies today are peer-reviewed, which means other scientists checked them before the journal printed them."
+    },
+    {
+     "who": "rosie",
+     "t": 109.54,
+     "text": "Okay, so where do the percentages come from? Does my dog have, like, exactly a quarter of something?"
+    },
+    {
+     "who": "mike",
+     "t": 115.03,
+     "text": "In that 2018 study, the report looked back three generations, to the great-grandparents. That's eight great-grandparents, so each one is roughly an eighth of the picture."
+    },
+    {
+     "who": "mike",
+     "t": 123.66,
+     "text": "The paper says any ancestry contribution under about 12.5 percent was not reported, and where no single breed signal could be pinned down, the label was simply 'mixed'."
+    },
+    {
+     "who": "rosie",
+     "t": 133.18,
+     "text": "Oh. So a small percentage might just not show up at all."
+    },
+    {
+     "who": "mike",
+     "t": 136.45,
+     "text": "Right. A percentage is a best estimate from the lab's method, not a recipe card. Different methods can give different numbers for the same dog."
+    },
+    {
+     "who": "andria",
+     "t": 144.12,
+     "text": "Bea, tell us about the dogs in that study."
+    },
+    {
+     "who": "bea",
+     "t": 146.82,
+     "text": "The researchers tested 919 dogs at two adoption centers, one in Arizona and one in California. Only 4.9 percent came back as purebred."
+    },
+    {
+     "who": "bea",
+     "t": 157.15,
+     "text": "Across the whole group the test found 125 distinct breeds, and most dogs were a mix of about three on average, some with up to five."
+    },
+    {
+     "who": "hal",
+     "t": 166.23,
+     "text": "Five! That's not a dog, that's a committee."
+    },
+    {
+     "who": "bea",
+     "t": 169.65,
+     "text": "A very charming committee. Here's the part I find most useful. At one of the centers, staff had labeled the dogs by their looks before the DNA came back."
+    },
+    {
+     "who": "bea",
+     "t": 178.52,
+     "text": "Their guess matched at least one breed in the DNA results for 67.7 percent of those dogs. But when it came to getting more than one breed right, agreement fell to about 10 percent."
+    },
+    {
+     "who": "rosie",
+     "t": 189.75,
+     "text": "So looks are a pretty rough guide."
+    },
+    {
+     "who": "bea",
+     "t": 192.12,
+     "text": "That's what this study suggests. The authors' own conclusion was gentle: describe a dog by its looks and its behavior as an individual, rather than leaning on a breed label."
+    },
+    {
+     "who": "andria",
+     "t": 202.28,
+     "text": "Now the newer study. Mike, this one sounds like a clever experiment."
+    },
+    {
+     "who": "mike",
+     "t": 206.88,
+     "text": "It is. Published in 2024 by researchers at several universities. They took twelve registered purebred dogs, twelve different breeds, and each owner sent a cheek swab to six different testing companies."
+    },
+    {
+     "who": "mike",
+     "t": 218.25,
+     "text": "Here's the twist: for half the dogs, the sign-up included the dog's own photo. For the other half, the photos were swapped between dogs."
+    },
+    {
+     "who": "hal",
+     "t": 225.26,
+     "text": "A photo swap. That's sneaky in the nicest possible way."
+    },
+    {
+     "who": "mike",
+     "t": 229.69,
+     "text": "Five of the six tests always included the dog's registered breed in the results. But one test was unlikely to find the registered breed and often gave results closer to the photo than to the DNA."
+    },
+    {
+     "who": "rosie",
+     "t": 240.97,
+     "text": "Wait, so for that one, the results looked more like the photo than the DNA?"
+    },
+    {
+     "who": "mike",
+     "t": 245.12,
+     "text": "That's what the study's abstract reported for that one test. The abstract doesn't name the companies, and we won't either. For this study we read the abstract, not the full paper."
+    },
+    {
+     "who": "bea",
+     "t": 254.15,
+     "text": "And there's a quieter finding I like. Even for purebred dogs, the six tests didn't all give the same answer. The authors said it shows how hard breed ancestry is to pin down."
+    },
+    {
+     "who": "andria",
+     "t": 264.59,
+     "text": "So what should someone do tomorrow with a result in their inbox?"
+    },
+    {
+     "who": "bea",
+     "t": 268.3,
+     "text": "Enjoy it as a starting point for curiosity. If you want to compare kits, look at how each one describes its method and its reference library."
+    },
+    {
+     "who": "mike",
+     "t": 276.73,
+     "text": "And read the percentages as estimates. A different lab, or a different method, may draw the lines a little differently."
+    },
+    {
+     "who": "hal",
+     "t": 282.83,
+     "text": "So the short version: it's a family photo album, a bit blurry at the edges, not a birth certificate."
+    },
+    {
+     "who": "rosie",
+     "t": 289.52,
+     "text": "And my dog is still exactly my dog, whatever the email says."
+    },
+    {
+     "who": "andria",
+     "t": 293.41,
+     "text": "Three things to take home. One: the test compares your dog with a library of known dogs. Two: the percentages are best estimates. Three: looks alone are a rough guide, so meet the dog in front of you."
+    },
+    {
+     "who": "andria",
+     "t": 306.45,
+     "text": "We kept today to ancestry. Some kits also offer health screening, and that's a conversation for your own vet. The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 314.74,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 323.8,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 330.18,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Two peer-reviewed studies. The 2018 study was read in full; for the 2024 study we read the abstract, not the full paper. Everything is summarised in our own words. We name no breeds, products or companies, and no business other than our own. This is general information, not veterinary advice.",
+    "checked": "December 20, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "A canine identity crisis: Genetic breed heritage testing of shelter dogs",
+      "cite": "Gunter LM, Barber RT, Wynne CDL. PLoS One 2018;13(8):e0202633. doi:10.1371/journal.pone.0202633. PMID 30138476, PMCID PMC6107223. Open access (CC BY).",
+      "url": "https://doi.org/10.1371/journal.pone.0202633",
+      "supports": "919 dogs (459 and 460) at two adoption centers in Arizona and California; test version typed 321 markers (SNPs); reference database from genotyping over 13,000 purebred dogs; report covers three generations and 209 breeds and varieties; ancestry contributions under about 12.5% not reported; 'mixed' label where no single breed signature identified; 4.9% purebred; 125 distinct breeds; most dogs on average three breeds, some up to five at the great-grandparent level; at one center, staff visual labels matched at least one DNA-identified breed for 67.7% of dogs and agreement fell to 10.4% for more than one breed; authors suggest communicating dogs' physical and behavioral characteristics."
+     },
+     {
+      "kind": "study (peer-reviewed; abstract read, not full text)",
+      "title": "Many direct-to-consumer canine genetic tests can identify the breed of purebred dogs",
+      "cite": "Rando HM, Graim K, Hampikian G, Greene CS. Journal of the American Veterinary Medical Association 2024;262(5):1-8. doi:10.2460/javma.23.07.0372. PMID 38417257.",
+      "url": "https://doi.org/10.2460/javma.23.07.0372",
+      "supports": "12 registered purebred dogs of 12 breeds; each owner sent swabs to 6 consumer testing companies; half registered with the dog's own photo, half with swapped photos; 5 of 6 tests always included the registered breed; one test was unlikely to identify the registered breed and often returned results more similar to the photo than the DNA; differences across tests show the challenge of identifying breed ancestry even in purebred dogs."
+     }
+    ],
+    "notes": "Episode 055 (December 18) covered what DNA can and cannot tell you about behavior; this episode covers only how breed-ancestry percentages are produced and how accurate they are. Health screening is deliberately left out."
+   }
   }
  ],
  "bench": [
