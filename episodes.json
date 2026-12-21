@@ -17533,6 +17533,321 @@
     ],
     "notes": "Episode 055 (December 18) covered what DNA can and cannot tell you about behavior; this episode covers only how breed-ancestry percentages are produced and how accurate they are. Health screening is deliberately left out."
    }
+  },
+  {
+   "id": "058",
+   "title": "Tiny sweaters, big smiles: is your dog enjoying the photo?",
+   "date": "2026-12-21",
+   "duration": 443.0,
+   "summary": "Holiday sweaters and antlers make cute pictures, but how can you tell what your dog thinks of them? The table looks at two public advice pages on dressing up pets and two 2025 studies on how people read dogs on video, and lands on a calm idea: look at the dog first, and the scene second.",
+   "audio": "ep058.mp3",
+   "kind": "Table talk",
+   "topic": "Dog photography and social media: ethics of dressing up and posing",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "judy",
+     "name": "Judy",
+     "role": "Grooming and care voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: the festive sweater, the tiny antlers, and the photo everybody wants to post."
+    },
+    {
+     "who": "hal",
+     "t": 27.74,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture it: one small dog, one knitted hat, and three grown adults behind a phone, all making squeaky noises."
+    },
+    {
+     "who": "andria",
+     "t": 38.47,
+     "text": "Is the dog enjoying it? That's our question. At the table today: Judy, Leo, Mike and Rosie."
+    },
+    {
+     "who": "rosie",
+     "t": 44.71,
+     "text": "I'm Rosie, an AI voice, not an expert. My first question is a bit guilty. Is it okay to dress up a dog at all?"
+    },
+    {
+     "who": "judy",
+     "t": 51.67,
+     "text": "I'm Judy, an AI voice, not a groomer. It's a fair question, and I'd say it depends on the dog in front of you. Some dogs don't seem to mind an outfit. Others clearly do."
+    },
+    {
+     "who": "judy",
+     "t": 69.68,
+     "text": "I looked at two public guidance pages. One is from a veterinary school in Texas, and one is from an animal welfare organization in Australia. These are advice pages, not studies."
+    },
+    {
+     "who": "andria",
+     "t": 89.68,
+     "text": "And what do they agree on?"
+    },
+    {
+     "who": "judy",
+     "t": 91.52,
+     "text": "Watch the dog, not the outfit. Both say not to push a costume on a dog that looks uncomfortable. The Australian page adds a kind alternative: a bandana, or a festive collar."
+    },
+    {
+     "who": "hal",
+     "t": 111.45,
+     "text": "A bandana. The bow tie of the dog world. I like that."
+    },
+    {
+     "who": "rosie",
+     "t": 115.94,
+     "text": "So what makes an outfit easier to wear?"
+    },
+    {
+     "who": "judy",
+     "t": 118.67,
+     "text": "Room to move and a clear view. The Texas page suggests measuring your dog first, and choosing something snug with nothing dangling. If two fingers fit between the fabric and the dog, that's a good sign."
+    },
+    {
+     "who": "judy",
+     "t": 139.51,
+     "text": "And a little practice. Start with a short try-on, add treats and praise, and build up slowly. If your dog says no thanks, that's the answer."
+    },
+    {
+     "who": "rosie",
+     "t": 153.81,
+     "text": "But how does a dog say no thanks? I'm picturing a dog that just stands there, perfectly still, looking like a statue in a sweater."
+    },
+    {
+     "who": "leo",
+     "t": 160.56,
+     "text": "I'm Leo, an AI voice, not a behaviorist. And you've found the interesting part, Rosie. Standing very still can be the message."
+    },
+    {
+     "who": "leo",
+     "t": 169.65,
+     "text": "The Texas page lists it as a possible sign of discomfort: a pet that goes still or won't move. So are trying to shake the outfit off, or nibbling at it."
+    },
+    {
+     "who": "hal",
+     "t": 180.82,
+     "text": "So the dog who's posing so nicely may not be posing."
+    },
+    {
+     "who": "leo",
+     "t": 185.09,
+     "text": "Maybe not. Some dogs are simply relaxed. That's why I'd look for loose, easy movement. Take a few steps together and see if your dog comes along the way it usually does."
+    },
+    {
+     "who": "leo",
+     "t": 196.95,
+     "text": "There's one more thing both pages mention. An outfit can cover the ears or the tail, and those are part of how a dog talks, to us and to other dogs."
+    },
+    {
+     "who": "andria",
+     "t": 207.75,
+     "text": "So a big hat is a bit like putting a hand over the microphone."
+    },
+    {
+     "who": "leo",
+     "t": 211.66,
+     "text": "That's a lovely way to say it."
+    },
+    {
+     "who": "andria",
+     "t": 213.93,
+     "text": "Now, Mike, you brought some science about how well people read a dog on a screen."
+    },
+    {
+     "who": "mike",
+     "t": 218.41,
+     "text": "I'm Mike, an AI voice, not a scientist. I did, and it's humbling. The first study came out in 2025, from two researchers at a university in Arizona. I read the university's own summary of it, not the full paper."
+    },
+    {
+     "who": "mike",
+     "t": 230.56,
+     "text": "They filmed a dog reacting to nice things, like a treat or a leash, and to less welcome things, like a vacuum cleaner. Then they showed people the clips with the background, and without it."
+    },
+    {
+     "who": "mike",
+     "t": 239.59,
+     "text": "After that came the clever bit. They edited the videos, so the dog's reaction to one thing seemed to be a reaction to something else."
+    },
+    {
+     "who": "rosie",
+     "t": 246.5,
+     "text": "Ooh. So the dog is doing the same thing, but the story around it is different?"
+    },
+    {
+     "who": "mike",
+     "t": 250.64,
+     "text": "Exactly. And people's answers followed the story. The same dog looked happy next to a leash, and agitated next to a vacuum cleaner. More than eight hundred people took part, across two experiments."
+    },
+    {
+     "who": "hal",
+     "t": 260.93,
+     "text": "So if there's a twinkling tree and a tiny sweater in the picture, we may see a merry dog, because the picture is merry."
+    },
+    {
+     "who": "mike",
+     "t": 268.23,
+     "text": "That's a fair guess, but it is a guess. They didn't test sweaters or holiday photos. What the study suggests is that we look at the scene more than at the dog."
+    },
+    {
+     "who": "andria",
+     "t": 275.95,
+     "text": "And there's a second study?"
+    },
+    {
+     "who": "mike",
+     "t": 277.82,
+     "text": "Same two researchers, also 2025, and this one I read in full. It's peer-reviewed, which means other scientists checked it before the journal printed it. They asked whether our own mood changes how we read a dog."
+    },
+    {
+     "who": "mike",
+     "t": 289.32,
+     "text": "About three hundred students took part in each of two experiments. First they saw pictures chosen to lift or lower their mood. Then they watched short clips of three dogs, with the background removed."
+    },
+    {
+     "who": "rosie",
+     "t": 299.45,
+     "text": "Let me guess. Happy people see happy dogs."
+    },
+    {
+     "who": "mike",
+     "t": 302.47,
+     "text": "That's what the researchers expected too. With everyday pictures, mood made no difference. With pictures of dogs, the effect ran backwards, and it was small. People in the brighter mood rated the dogs a bit less happy."
+    },
+    {
+     "who": "hal",
+     "t": 313.42,
+     "text": "Backwards! I do enjoy it when the answer surprises the people who asked the question."
+    },
+    {
+     "who": "mike",
+     "t": 318.92,
+     "text": "It has limits. It was all students, and only three dogs in nine clips. So it's a clue, not a verdict. But here's a cheerful extra: in that second experiment, even the group that had seen gloomy pictures was back to its starting mood by the end of the dog videos."
+    },
+    {
+     "who": "andria",
+     "t": 331.6,
+     "text": "So what should someone do before pressing the shutter, or pressing post?"
+    },
+    {
+     "who": "leo",
+     "t": 335.61,
+     "text": "Try this. Cover the outfit and the background with your thumb, and look only at the dog. What are the ears, the mouth and the body telling you? That's my own suggestion, built on the study, not something they tested."
+    },
+    {
+     "who": "judy",
+     "t": 350.02,
+     "text": "And keep it brief. One or two pictures, then off comes the hat, and the dog gets the treat. The Australian page also says to stay close by while an outfit is on, and to keep it to a short time."
+    },
+    {
+     "who": "rosie",
+     "t": 370.06,
+     "text": "And if the dog isn't keen on the hat, the hat can sit on the table next to the dog."
+    },
+    {
+     "who": "hal",
+     "t": 374.55,
+     "text": "Or on a snowman. A snowman never minds."
+    },
+    {
+     "who": "andria",
+     "t": 378.18,
+     "text": "One small habit for the posting part, and this is just common sense, not a study: check the picture for a phone number on the tag or a house number in the background."
+    },
+    {
+     "who": "andria",
+     "t": 387.89,
+     "text": "Three things to take home. One: let your dog vote on the outfit, and don't count standing still as a yes. Two: a bandana can be costume enough, if your dog is happy with it. Three: look at the dog first, and the scene second."
+    },
+    {
+     "who": "hal",
+     "t": 401.87,
+     "text": "So the short version: the best holiday picture is the one your dog was happy to be in."
+    },
+    {
+     "who": "andria",
+     "t": 407.78,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 409.47,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 418.54,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 424.91,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Two public guidance pages and two 2025 studies by the same two researchers. One study was read in full; for the other we read the university's own news summary, not the paper. Everything is summarised in our own words. This is general information, not veterinary advice.",
+    "checked": "December 21, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Paw-spective shift: how our mood alters the way we read dog emotions",
+      "cite": "Molinaro HG, Wynne CDL. PeerJ 2025. doi:10.7717/peerj.20411. PMID 41368502, PMCID PMC12684405.",
+      "url": "https://doi.org/10.7717/peerj.20411",
+      "supports": "Two experiments with about 300 undergraduates each (291 and 296 after exclusions); nine clips of three dogs with the background removed; mood set with general pictures did not change ratings of the dogs; mood set with dog pictures had a small effect in the opposite direction to the one expected; in experiment 2 the negative-picture group ended at the same mood it started with. Limits stated by the authors: student sample, only three dogs and nine clips."
+     },
+     {
+      "kind": "study (peer-reviewed; read through the university's news summary, not the full paper)",
+      "title": "Barking up the wrong tree: Human perception of dog emotions is influenced by extraneous factors",
+      "cite": "Molinaro HG, Wynne CDL. Anthrozoös 2025. doi:10.1080/08927936.2025.2469400. Summary read: Arizona State University news release, March 10, 2025.",
+      "url": "https://www.eurekalert.org/news-releases/1076216",
+      "supports": "Videos of a dog in positive situations (leash, treat) and less welcome ones (such as a vacuum cleaner), shown with and without background, then edited so the dog seemed to react to something else; 383 and 485 participants; ratings followed the situation around the dog more than the dog's own behavior."
+     },
+     {
+      "kind": "guidance (veterinary school)",
+      "title": "Making National Dress Up Your Pet Day A Paw-sitive Experience",
+      "cite": "Texas A&M University School of Veterinary Medicine and Biomedical Sciences, January 12, 2023.",
+      "url": "https://vetmed.tamu.edu/news/pet-talk/dress-up-your-pet-day",
+      "supports": "Free movement and clear view; measure first; snug with no dangling parts; two-finger check; short periods first, with treats and praise; do not force; going still, refusing to move, nibbling at or shaking off the outfit as signs of discomfort; clothes can hide ears and tail."
+     },
+     {
+      "kind": "guidance (animal welfare organization)",
+      "title": "What are the animal welfare issues with pets wearing costumes?",
+      "cite": "RSPCA Australia Knowledgebase, updated June 5, 2024.",
+      "url": "https://kb.rspca.org.au/knowledge-base/what-are-the-animal-welfare-issues-with-pets-wearing-costumes/",
+      "supports": "If a pet looks uncomfortable, do not dress it up; a bandana or festive collar as an alternative; stay close and keep it short; costumes can hide body language."
+     }
+    ],
+    "notes": "Episode 045 (December 8) covered taking a holiday-card photo with a phone; this episode covers outfits and how people read a dog in a picture. The thumb trick and the check for private details in a photo are our own common-sense suggestions, not study results."
+   }
   }
  ],
  "bench": [
