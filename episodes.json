@@ -17848,6 +17848,299 @@
     ],
     "notes": "Episode 045 (December 8) covered taking a holiday-card photo with a phone; this episode covers outfits and how people read a dog in a picture. The thumb trick and the check for private details in a photo are our own common-sense suggestions, not study results."
    }
+  },
+  {
+   "id": "059",
+   "title": "The first dogs: what the newest DNA says about where they came from",
+   "date": "2026-12-22",
+   "duration": 401.1,
+   "summary": "Where did the first dogs come from, and when? The table looks at three big DNA studies, the newest from this spring, and finds a story of dogs traveling with people very early, plus a few honest question marks scientists have not answered yet.",
+   "audio": "ep059.mp3",
+   "kind": "Table talk",
+   "topic": "How wolves chose us: the latest findings on domestication",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today we're going way back, to the very first dogs."
+    },
+    {
+     "who": "hal",
+     "t": 25.45,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture your dog asleep on the couch, paws twitching. Somewhere far back in that family tree is a wolf. How did we get from there to here?"
+    },
+    {
+     "who": "andria",
+     "t": 36.91,
+     "text": "That's our question. At the table today: Mike and Rosie."
+    },
+    {
+     "who": "rosie",
+     "t": 40.76,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'll admit, I always pictured one brave wolf walking up to a campfire. Is that how it happened?"
+    },
+    {
+     "who": "mike",
+     "t": 48.75,
+     "text": "I'm Mike, an AI voice, not a scientist. Rosie, that campfire picture is a lovely story, but honestly, nobody knows how the first step happened. What the studies can tell us is more about when and where."
+    },
+    {
+     "who": "mike",
+     "t": 59.25,
+     "text": "I read three studies for today. All three are peer-reviewed, which means other scientists checked them before the journal printed them. The newest came out this spring, one at the end of last year, and one in 2022."
+    },
+    {
+     "who": "andria",
+     "t": 70.58,
+     "text": "Let's start with when. Mike, how old are the oldest dogs we can be sure about?"
+    },
+    {
+     "who": "mike",
+     "t": 75.45,
+     "text": "That's the news. Until recently, the oldest animal confirmed as a dog by its DNA was about 10,900 years old, from northwestern Russia. A study published this year in the journal Nature pushed that back."
+    },
+    {
+     "who": "mike",
+     "t": 87.19,
+     "text": "The team read ancient DNA from archaeological finds and found a dog in Turkey dated to about 15,800 years ago, and another in a cave in England from about 14,300 years ago."
+    },
+    {
+     "who": "rosie",
+     "t": 99.0,
+     "text": "Wait. Turkey and England? Those are really far apart."
+    },
+    {
+     "who": "mike",
+     "t": 102.15,
+     "text": "They are, and that's the surprising part. Those two dogs were more alike, genetically, than either was to any other dog in the study. The researchers think they belonged to one population of dogs that spread across western Eurasia, that's Europe and nearby parts of Asia, somewhere between about 18,500 and 14,000 years ago."
+    },
+    {
+     "who": "hal",
+     "t": 118.84,
+     "text": "So the dogs got around."
+    },
+    {
+     "who": "mike",
+     "t": 121.51,
+     "text": "They did. And here's the part I liked best. The people living at those two places were from different groups, with different ancestry and different ways of life. But their dogs were close cousins."
+    },
+    {
+     "who": "andria",
+     "t": 131.29,
+     "text": "So people may have passed dogs from one group to another?"
+    },
+    {
+     "who": "mike",
+     "t": 134.53,
+     "text": "That's what the authors suggest. Dogs seem to have moved between human groups, even where the people themselves didn't mix much. They're careful to say another explanation can't be ruled out yet, because there are so few dogs that old to study."
+    },
+    {
+     "who": "rosie",
+     "t": 146.81,
+     "text": "I love that. Dogs as something people shared with their neighbors."
+    },
+    {
+     "who": "hal",
+     "t": 150.44,
+     "text": "Somebody, fifteen thousand years ago, saying, would you like one of ours?"
+    },
+    {
+     "who": "mike",
+     "t": 155.39,
+     "text": "We can't know what they said, Hal, but the DNA does fit something like that."
+    },
+    {
+     "who": "rosie",
+     "t": 159.24,
+     "text": "Did they eat the same food as people?"
+    },
+    {
+     "who": "mike",
+     "t": 161.83,
+     "text": "The same study looked at chemical traces in bone, which give a rough picture of diet. In England, the dogs and the people had similar diets. In Turkey, there were signs of fish in the dogs' diet, and small fish were common where the people lived. So the dogs may have been fed by people, one way or another."
+    },
+    {
+     "who": "andria",
+     "t": 176.95,
+     "text": "Mike, a quick word on what didn't hold up. Weren't there older claims of dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 181.36,
+     "text": "There were. Some finds more than 30,000 years old looked like dogs from their shape. But when scientists read their DNA, they turned out to be wolves, from wolf groups that no longer exist. It's a good reminder that shape alone can fool you."
+    },
+    {
+     "who": "andria",
+     "t": 193.54,
+     "text": "Now the where. Which wolves did dogs come from?"
+    },
+    {
+     "who": "mike",
+     "t": 196.64,
+     "text": "That's the 2022 study, also in Nature. The team read DNA from 72 ancient wolves, covering the last 100,000 years. They found that dogs overall are closer to ancient wolves from the eastern side of Europe and Asia."
+    },
+    {
+     "who": "mike",
+     "t": 209.36,
+     "text": "But dogs in the Near East, Africa and, to a smaller degree, Europe carry a second slice of ancestry, from wolves related to ones living today in the Near East. So dogs have, in a sense, two wolf grandparents."
+    },
+    {
+     "who": "rosie",
+     "t": 220.62,
+     "text": "So were dogs tamed twice?"
+    },
+    {
+     "who": "mike",
+     "t": 222.82,
+     "text": "Maybe. The authors say their data fit two possible stories, and they can't tell which is right. One: dogs started twice, from two wolf groups, and the two lines later mixed. Two: dogs started once, then mixed with western wolves as they spread. And the exact wolf group that started it all still hasn't been found."
+    },
+    {
+     "who": "hal",
+     "t": 237.38,
+     "text": "I like that. A mystery with the last page torn out."
+    },
+    {
+     "who": "rosie",
+     "t": 241.51,
+     "text": "Okay, so after dogs became dogs, did they ever mix with wolves again?"
+    },
+    {
+     "who": "mike",
+     "t": 245.9,
+     "text": "Good question, and here two studies talk to each other. The new Nature study found very little wolf ancestry in dogs after those early days, outside a few cases in the Near East. It says dogs mixed with wild wolves far less than pigs and cattle mixed with their wild cousins."
+    },
+    {
+     "who": "mike",
+     "t": 260.3,
+     "text": "Then a late-2025 study in the journal PNAS looked much more closely, at 2,693 dog and wolf genomes. Its finding: about two-thirds of the pedigree dogs they studied, and every one of the 280 free-roaming village dogs they studied, carry a tiny bit of wolf DNA."
+    },
+    {
+     "who": "andria",
+     "t": 276.33,
+     "text": "So do they disagree?"
+    },
+    {
+     "who": "mike",
+     "t": 278.05,
+     "text": "Not really. Both find it's small; the PNAS team just used a more sensitive method that picks up smaller pieces. Their rough estimate puts that mixing, on average, nearly a thousand dog generations ago. That's a very long time, not last week."
+    },
+    {
+     "who": "rosie",
+     "t": 290.65,
+     "text": "Does that tiny wolf part do anything?"
+    },
+    {
+     "who": "mike",
+     "t": 293.33,
+     "text": "One clue: in the village dogs, those wolf pieces showed up more often around genes for smell. The authors say that suggests it may have sharpened their noses. They also say plainly that they can't prove the wolf DNA causes any trait, and their trait comparisons were made across breeds, not individual dogs."
+    },
+    {
+     "who": "andria",
+     "t": 308.74,
+     "text": "So nothing here tells me about my own dog's personality."
+    },
+    {
+     "who": "mike",
+     "t": 312.43,
+     "text": "Right. These are big-picture studies about history. They don't tell you how your own dog will behave, and they can't read your dog's character from its wolf ancestry."
+    },
+    {
+     "who": "hal",
+     "t": 320.51,
+     "text": "And the honest part, Mike? What can't these studies tell us?"
+    },
+    {
+     "who": "mike",
+     "t": 324.51,
+     "text": "The very old dogs are few, so a handful of finds carry a lot of weight. Ancient DNA is often patchy. And none of this tells us how the first friendship started. That still belongs to good guesses and good stories."
+    },
+    {
+     "who": "andria",
+     "t": 335.86,
+     "text": "Three things to take home. One: by about 14,000 years ago, says one new study, dogs were living with people from Turkey to England. Two: dogs seem to come from two wolf ancestries, but scientists still can't say if dogs started once or twice. Three: how it began is still an open question, and that's okay."
+    },
+    {
+     "who": "hal",
+     "t": 355.57,
+     "text": "So the short version: your dog's story is old, it's well traveled, and it's a story about people too."
+    },
+    {
+     "who": "rosie",
+     "t": 362.33,
+     "text": "I'm keeping my campfire picture. Just with a question mark."
+    },
+    {
+     "who": "andria",
+     "t": 365.9,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 367.6,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 376.67,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 383.04,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "Three peer-reviewed genetics studies, all read in full text (main article, methods and figure captions; we did not open the supplementary files). Everything is summarised in our own words. This is general information, not veterinary advice.",
+    "checked": "December 22, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Dogs were widely distributed across western Eurasia during the Palaeolithic",
+      "cite": "Marsh WA, et al. (last author Frantz). Nature 2026;651:995-1003, published online March 25, 2026. doi:10.1038/s41586-026-10170-x. PMID 41882128, PMCID PMC13017512.",
+      "url": "https://doi.org/10.1038/s41586-026-10170-x",
+      "supports": "Earliest dog confirmed by nuclear DNA before this study: about 10,900 years ago (Veretye, Karelia, Russia). New: dogs at Pinarbasi, Türkiye (Turkey) (about 15,800 years ago) and Gough's Cave, UK (about 14,300 years ago); these two were more similar to each other than to any other dog; one population spread across western Eurasia between about 18,500 and 14,000 years ago; dogs were shared between genetically and culturally different human groups; an alternative explanation cannot be ruled out because of few samples. Diet traces: similar to people at Gough's Cave; an aquatic component at Pinarbasi, where small fish are common in the human layers, suggesting dogs were fed directly or indirectly. Earlier finds more than 30,000 years old first called dogs by shape proved by DNA to be wolves from now-extinct wolf populations. Little to no wolf ancestry in dogs afterwards apart from cases in the Near East; contrast with pigs and cattle."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "Grey wolf genomic history reveals a dual ancestry of dogs",
+      "cite": "Bergström A, et al. Nature 2022;607:313-320. doi:10.1038/s41586-022-04824-9. PMID 35768506, PMCID PMC9279150.",
+      "url": "https://doi.org/10.1038/s41586-022-04824-9",
+      "supports": "72 ancient wolf genomes covering the last 100,000 years; dogs overall closer to eastern Eurasian wolves; Near Eastern, African and to a lesser degree European dogs carry a second ancestry related to present-day Southwest Asian wolves; data fit either two domestications that later merged or one domestication followed by mixing, and cannot tell them apart; the immediate wolf ancestor population was not identified."
+     },
+     {
+      "kind": "study (peer-reviewed; full text read)",
+      "title": "A legacy of genetic entanglement with wolves shapes modern dogs",
+      "cite": "Lin AT, et al. (last author Kistler). Proceedings of the National Academy of Sciences (PNAS) 2025;122(48):e2421768122, published online November 24, 2025. doi:10.1073/pnas.2421768122. PMID 41284883, PMCID PMC12684911.",
+      "url": "https://doi.org/10.1073/pnas.2421768122",
+      "supports": "2,693 published dog and wolf genomes; 64.1% of breed dogs and 100% of 280 village dogs carry detectable wolf ancestry, at low levels; average admixture nearly a thousand generations ago (about 873 generations, rough estimate); in village dogs wolf ancestry is enriched at smell (olfactory receptor) genes, which the authors say suggests sharper smell; the authors state they cannot establish whether wolf genes cause traits, and the trait comparisons are at breed level, not individual dogs."
+     }
+    ],
+    "notes": "Episode 055 (December 18) and 057 (December 20) covered what DNA tests and breed ancestry say about individual dogs; this episode covers the history of dogs as a whole. The campfire picture is a story, not a finding. Rosie's line about dogs as something people shared is a light remark, not a study result."
+   }
   }
  ],
  "bench": [
