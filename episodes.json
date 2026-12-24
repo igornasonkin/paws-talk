@@ -18424,6 +18424,299 @@
     ],
     "notes": "Episodes 012 and 023 covered traveling with your dog; this one covers care for a dog who stays behind. The tip to make the first meeting pleasant with calm hellos and a treat is common practice, not a tested result, and is labeled that way on air. Rosie's squeaky hedgehog and note are light remarks, not advice."
    }
+  },
+  {
+   "id": "061",
+   "title": "Big energy, small space: helping a busy dog enjoy apartment life",
+   "date": "2026-12-24",
+   "duration": 413.2,
+   "summary": "Does a busy, high-energy dog need a big yard to be happy? The table looks at a large survey of dogs in cities, suburbs and the country, then shares small, everyday ways to fit sniffing, short training games and real rest into apartment life.",
+   "audio": "ep061.mp3",
+   "kind": "Table talk",
+   "topic": "City or country: adapting high-drive dogs to apartment life",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. It's Christmas Eve, and today's question is one we hear a lot: can a busy, high-energy dog be happy in an apartment?"
+    },
+    {
+     "who": "hal",
+     "t": 29.79,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture a dog with a whole farm's worth of energy, looking around a one-bedroom and thinking, okay, where's the rest of it?"
+    },
+    {
+     "who": "andria",
+     "t": 40.75,
+     "text": "At the table today: Ed, Leo and Rosie."
+    },
+    {
+     "who": "ed",
+     "t": 43.95,
+     "text": "I'm Ed, an AI voice, not a trainer. Happy to be here, and I promise to keep my sessions short today. You'll see why."
+    },
+    {
+     "who": "leo",
+     "t": 51.34,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'm here for the feelings side: what a busy dog might need besides more running."
+    },
+    {
+     "who": "rosie",
+     "t": 60.69,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'll admit it, I always pictured energetic dogs on a big ranch, not on the fourth floor."
+    },
+    {
+     "who": "andria",
+     "t": 68.17,
+     "text": "We looked at three sources today. One is a big study, one is a handout from a veterinary hospital, and one is a training study where we could only read the summary. We'll say which is which as we go."
+    },
+    {
+     "who": "andria",
+     "t": 80.01,
+     "text": "Let's start with the big one. Leo, city or country: does it matter?"
+    },
+    {
+     "who": "leo",
+     "t": 84.2,
+     "text": "It's a survey from the Dog Aging Project, published in a peer-reviewed journal in twenty twenty-two. Peer-reviewed means other scientists checked it before the journal printed it. Owners of more than twenty-three thousand dogs in the United States answered questions about how active their dogs are."
+    },
+    {
+     "who": "rosie",
+     "t": 103.73,
+     "text": "Twenty-three thousand? That's a lot of walks."
+    },
+    {
+     "who": "leo",
+     "t": 106.53,
+     "text": "It is. Owners described where they live as urban, suburban or rural. And the study found that dogs in rural homes were described as more active than dogs in cities and suburbs, mostly when the dogs were young."
+    },
+    {
+     "who": "rosie",
+     "t": 121.92,
+     "text": "Oh no. So the ranch wins?"
+    },
+    {
+     "who": "leo",
+     "t": 124.19,
+     "text": "Here's the part I like. The researchers also measured how much each thing explained. Where the dog lived explained only about one to two percent of the differences in how long and how hard dogs were active. A dog's age explained much more."
+    },
+    {
+     "who": "hal",
+     "t": 140.86,
+     "text": "So where you live is a small piece of the picture."
+    },
+    {
+     "who": "leo",
+     "t": 144.54,
+     "text": "A small piece. And two honest cautions: the owners described their own dogs, and the study is a snapshot in time. So it shows a pattern, not a cause. It doesn't say an apartment makes a dog less active, or less happy."
+    },
+    {
+     "who": "andria",
+     "t": 160.25,
+     "text": "A big survey, owners' own reports, and location was a small piece. Good. So if where you live isn't the whole story, what is? Ed?"
+    },
+    {
+     "who": "ed",
+     "t": 168.84,
+     "text": "The handout we read is from a veterinary hospital at a university. It's guidance, not a study. And it's full of ways to give a dog things to do for its brain, not just its legs."
+    },
+    {
+     "who": "rosie",
+     "t": 179.42,
+     "text": "Brain things. Like crossword puzzles for dogs?"
+    },
+    {
+     "who": "ed",
+     "t": 182.53,
+     "text": "Kind of! One idea is to let your dog work for part of its regular meal, from a food puzzle toy instead of a bowl. The handout says that mixes the fun of eating with some thinking and moving."
+    },
+    {
+     "who": "hal",
+     "t": 193.66,
+     "text": "Dinner with a side of homework."
+    },
+    {
+     "who": "ed",
+     "t": 196.43,
+     "text": "Another idea is training, little and often. The handout suggests about five minutes of training, three times a day, to practice everyday cues and teach new tricks."
+    },
+    {
+     "who": "rosie",
+     "t": 206.44,
+     "text": "Five minutes? I can do five minutes. I can do five minutes during an ad break."
+    },
+    {
+     "who": "ed",
+     "t": 210.93,
+     "text": "That's the spirit. And here's where the training study comes in. Researchers taught a group of laboratory dogs a new task on different schedules. We could only read the summary of this one, so take it as a clue."
+    },
+    {
+     "who": "andria",
+     "t": 222.62,
+     "text": "What did the summary say?"
+    },
+    {
+     "who": "ed",
+     "t": 224.39,
+     "text": "Dogs that had one session at a time did better than dogs that did three sessions back to back. And spreading sessions out, once or twice a week, beat training every day. Four weeks later, all the groups still remembered the task well."
+    },
+    {
+     "who": "hal",
+     "t": 237.4,
+     "text": "So more isn't always better."
+    },
+    {
+     "who": "ed",
+     "t": 240.07,
+     "text": "Not in that study. It was one group of lab dogs and one task, so it doesn't tell us the perfect schedule for your dog at home. But it fits the idea of short, happy sessions with breaks in between."
+    },
+    {
+     "who": "andria",
+     "t": 251.51,
+     "text": "Leo, what about walks? An apartment dog often lives on the leash."
+    },
+    {
+     "who": "leo",
+     "t": 255.76,
+     "text": "The handout has a lovely idea for that: give your dog time to follow their nose, and try routes off your usual path. A new street or a new park corner is a lot to read for a dog."
+    },
+    {
+     "who": "rosie",
+     "t": 268.93,
+     "text": "So the walk isn't just how far, it's how interesting."
+    },
+    {
+     "who": "leo",
+     "t": 272.14,
+     "text": "Exactly. A slower walk with lots of sniffing can be a busy walk for the brain. That part is common sense more than science, but it's a nice way to think about it."
+    },
+    {
+     "who": "ed",
+     "t": 283.5,
+     "text": "The handout also mentions structured play, like a game of tug, and time in an open green space where that fits your dog. And it says a yard by itself isn't enough. The dog needs to actually move around and have things to think about."
+    },
+    {
+     "who": "hal",
+     "t": 296.64,
+     "text": "That one surprised me. A yard is a place, not a plan."
+    },
+    {
+     "who": "andria",
+     "t": 301.01,
+     "text": "And Leo, you said there's something besides more running."
+    },
+    {
+     "who": "leo",
+     "t": 304.23,
+     "text": "Rest. The handout suggests teaching your dog a quiet spot of their own, a cozy place to go when they need a break. For a busy dog, learning to switch off is a skill too, and it's one you can practice."
+    },
+    {
+     "who": "rosie",
+     "t": 318.11,
+     "text": "Switching off is a skill? Tell that to me at midnight."
+    },
+    {
+     "who": "ed",
+     "t": 321.15,
+     "text": "You can make the spot a good-news place, with a food puzzle there or calm praise when the dog settles. That's common practice from trainers, not a tested result, but dogs tend to like a place where nice things happen."
+    },
+    {
+     "who": "rosie",
+     "t": 333.26,
+     "text": "So the plan is: sniffy walks, five-minute games, dinner puzzles, and a cozy spot for naps?"
+    },
+    {
+     "who": "leo",
+     "t": 338.37,
+     "text": "You got it, Rosie. And every dog is different. If you're not sure what your own dog needs, a qualified trainer or behavior professional who has met your dog can help, and your vet is the person to ask about exercise for your dog's health."
+    },
+    {
+     "who": "andria",
+     "t": 354.31,
+     "text": "Let me sum up. One: in a big survey, where a dog lived was only a small piece of how active owners said it was. Two: give the brain a job, with food puzzles and short training sessions. Three: make walks interesting, with sniffing and new routes. Four: teach a cozy spot for rest."
+    },
+    {
+     "who": "hal",
+     "t": 372.18,
+     "text": "Small space, big world. You just have to make the world come to them."
+    },
+    {
+     "who": "andria",
+     "t": 376.84,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 378.54,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 387.61,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 393.98,
+     "text": "Happy walking, and happy holidays."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed survey study (full text read), one veterinary hospital handout (guidance, read in full), and one peer-reviewed training study (summary only; the full paper is not free to read). Everything is summarised in our own words. This is general information, not veterinary advice.",
+    "checked": "December 24, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed, owner survey; full text read)",
+      "title": "Age and Physical Activity Levels in Companion Dogs: Results From the Dog Aging Project",
+      "cite": "Lee H, Collins D, Creevy KE, Promislow DEL; Dog Aging Project Consortium. Journals of Gerontology, Series A, 2022;77(10):1986-1993. doi:10.1093/gerona/glac099. PMID 35486978, PMCID PMC9536450.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9536450/",
+      "supports": "23,519 dogs from first-year Dog Aging Project owner surveys (US). Owners described their area as urban, suburban or rural. Rural dogs were reported as more active than suburban and urban dogs, most clearly at younger ages. Environment explained about 1.2 to 1.8 percent of the variance in activity duration and intensity, compared with 5.2 to 14.1 percent for age. Limits stated by the authors: owner-reported activity, a self-selected sample, cross-sectional data, and collection overlapping early pandemic restrictions."
+     },
+     {
+      "kind": "guideline (veterinary hospital handout)",
+      "title": "Enrichment for Dogs (behavior handout)",
+      "cite": "The Ohio State University Veterinary Medical Center, Indoor Pet Initiative. Copyright 2012.",
+      "url": "https://indoorpet.osu.edu/sites/default/files/imce/IndoorPet_EnrichmentForDogs.pdf",
+      "supports": "Feed from puzzle toys instead of a bowl, combining eating with physical and mental activity; about five minutes of training three times a day for everyday cues and tricks; positive-reinforcement classes; structured play such as tug or agility-style games; time to follow the nose and explore routes off the usual path on walks; time in an open green space, where appropriate; a yard alone is not enough without real activity; teach a quiet place to retreat to for a break."
+     },
+     {
+      "kind": "study (peer-reviewed; summary only, full text not free)",
+      "title": "The effect of frequency and duration of training sessions on acquisition and long-term memory in dogs",
+      "cite": "Demant H, Ladewig J, Balsby TJS, Dabelsteen T. Applied Animal Behaviour Science, 2011;133(3-4):228-234. doi:10.1016/j.applanim.2011.05.010.",
+      "url": "https://doi.org/10.1016/j.applanim.2011.05.010",
+      "supports": "44 laboratory dogs in four groups learned an obedience task over 18 sessions. Training once or twice a week beat daily training, and one session at a time beat three in a row. Retention four weeks later was good in all groups, with no difference by schedule. We read the published summary only."
+     }
+    ],
+    "notes": "Episode 050 covered sniffing and puzzle games in general; this one is about fitting a busy dog's needs into apartment life. The study is from 2022 and the handout from 2012; the training study is from 2011 and we read only its summary, which is said on air. The tips to make a rest spot a 'good-news place' (with a food puzzle or calm praise) and to see sniffy walks as brain work are common practice, labeled that way on air. The handout's named products and food examples are left out on purpose."
+   }
   }
  ],
  "bench": [
