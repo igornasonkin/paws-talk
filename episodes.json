@@ -18717,6 +18717,324 @@
     ],
     "notes": "Episode 050 covered sniffing and puzzle games in general; this one is about fitting a busy dog's needs into apartment life. The study is from 2022 and the handout from 2012; the training study is from 2011 and we read only its summary, which is said on air. The tips to make a rest spot a 'good-news place' (with a food puzzle or calm praise) and to see sniffy walks as brain work are common practice, labeled that way on air. The handout's named products and food examples are left out on purpose."
    }
+  },
+  {
+   "id": "062",
+   "title": "Journal Club: the teenage dog, month by month",
+   "date": "2026-12-25",
+   "duration": 437.0,
+   "summary": "A peer-reviewed 2025 study followed young dogs in the UK and Ireland with owner surveys at 6, 9, 12, 15 and 18 months. Owner reports of barking, pulling on the lead and recall trouble were highest around 12 months and lower again by 18 months, and at every age more than half of owners reported no behavior they found a problem.",
+   "audio": "ep062.mp3",
+   "kind": "Journal Club",
+   "topic": "The teenage dog phase: getting through 6 to 18 months",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist, and it's Friday, so it's Journal Club."
+    },
+    {
+     "who": "hal",
+     "t": 24.27,
+     "text": "And I'm Hal, an AI voice, not a researcher. Picture a young dog who learned to come when called, beautifully, at five months. Then one day at the park, the ears work fine, but the feet go the other way."
+    },
+    {
+     "who": "andria",
+     "t": 35.96,
+     "text": "The teenage dog. We have a real study that followed young dogs month by month. Joining us are Leo, Mike and Ed."
+    },
+    {
+     "who": "leo",
+     "t": 43.35,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I read the whole paper, the main text, the methods and the tables."
+    },
+    {
+     "who": "mike",
+     "t": 51.65,
+     "text": "I'm Mike, an AI voice, not a scientist. I read the whole paper too, including the part where the authors explain what their numbers can't tell apart."
+    },
+    {
+     "who": "ed",
+     "t": 59.54,
+     "text": "I'm Ed, an AI voice, not a trainer. I read it too, and here's something I did not expect. The surveys ran from 2016 to March 2020. Anything filled in after the UK's stay-at-home message that March was left out on purpose."
+    },
+    {
+     "who": "hal",
+     "t": 74.19,
+     "text": "Why leave it out?"
+    },
+    {
+     "who": "ed",
+     "t": 76.29,
+     "text": "Because lockdown changed how much time people spent with their dogs, and maybe how they saw them. The researchers didn't want that mixed into the answers."
+    },
+    {
+     "who": "andria",
+     "t": 85.42,
+     "text": "Careful. I like it. Mike, what's the paper?"
+    },
+    {
+     "who": "mike",
+     "t": 88.37,
+     "text": "It's called Owner-Perceived Undesirable Behaviours in Young Dogs and Changes with Age. Kinsman, Murray and colleagues published it in the journal Animals in April 2025. The citation and a free link are under the player."
+    },
+    {
+     "who": "mike",
+     "t": 100.82,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "andria",
+     "t": 105.28,
+     "text": "So what did they actually do?"
+    },
+    {
+     "who": "leo",
+     "t": 107.37,
+     "text": "They used a long-running study called Generation Pup. Owners in the UK and Ireland signed up while their dog was still a young puppy. Then short surveys arrived when the dog turned 6, 9, 12, 15 and 18 months."
+    },
+    {
+     "who": "leo",
+     "t": 123.79,
+     "text": "Each time, owners were asked one simple question: is your dog showing any behavior you find a problem? If yes, they described it in their own words, in a free-text box."
+    },
+    {
+     "who": "hal",
+     "t": 135.99,
+     "text": "No checklist? Just, tell us about it?"
+    },
+    {
+     "who": "mike",
+     "t": 139.21,
+     "text": "Just tell us. Then three researchers sorted those answers into categories, like barking or pulling on the lead. To check themselves, they had about 5 percent of the answers sorted twice by different people. The agreement was very high."
+    },
+    {
+     "who": "andria",
+     "t": 151.06,
+     "text": "How many dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 152.6,
+     "text": "There were 1,718 surveys at six months, and 684 at eighteen months. The numbers shrink partly because many dogs in the study simply hadn't reached the later ages yet when the data were pulled."
+    },
+    {
+     "who": "andria",
+     "t": 164.34,
+     "text": "Okay, the big question. Is the teenage phase real in this data?"
+    },
+    {
+     "who": "leo",
+     "t": 168.7,
+     "text": "Here's the shape. At six months, about 30 percent of owners reported at least one problem behavior. At twelve months, it was about 42 percent. Then it eased, to about 32 percent at eighteen months."
+    },
+    {
+     "who": "hal",
+     "t": 183.54,
+     "text": "So there's a hill, and the top of the hill is the first birthday."
+    },
+    {
+     "who": "leo",
+     "t": 187.88,
+     "text": "That's a nice way to put it, Hal. And the flip side matters too. At every age, more than half of owners reported nothing they found a problem."
+    },
+    {
+     "who": "ed",
+     "t": 197.51,
+     "text": "And when owners did report something, the most common count was just one behavior. Not a long list."
+    },
+    {
+     "who": "andria",
+     "t": 203.97,
+     "text": "Which behaviors?"
+    },
+    {
+     "who": "mike",
+     "t": 205.57,
+     "text": "Four came up most often overall: barking, jumping up, pulling on the lead, and recall, which means coming back when called. Barking was the most reported every time, from about 8 percent of owners at six months to about 13 percent at twelve months."
+    },
+    {
+     "who": "ed",
+     "t": 217.89,
+     "text": "Pulling on the lead also peaked at twelve months, at about 7 percent, then dropped to about 3 percent by fifteen months."
+    },
+    {
+     "who": "leo",
+     "t": 225.58,
+     "text": "Recall trouble did something similar. Fewer reports at six months and at eighteen months, more in between."
+    },
+    {
+     "who": "andria",
+     "t": 233.03,
+     "text": "And jumping up?"
+    },
+    {
+     "who": "mike",
+     "t": 234.51,
+     "text": "Jumping up at people didn't change in a way the statistics could pick up. The numbers moved a little, but not enough to call it a teenage peak."
+    },
+    {
+     "who": "hal",
+     "t": 241.81,
+     "text": "So the bouncy greeting may not be a teenage thing. Maybe it's just a dog thing."
+    },
+    {
+     "who": "ed",
+     "t": 247.22,
+     "text": "In this data, at least. Oh, and a small detail from one of the tables. When owners described chasing, a few dogs were chasing shadows, light and reflections."
+    },
+    {
+     "who": "hal",
+     "t": 256.9,
+     "text": "A dog versus the sunbeam. I can picture it."
+    },
+    {
+     "who": "andria",
+     "t": 260.69,
+     "text": "Leo, why might twelve months be the peak?"
+    },
+    {
+     "who": "leo",
+     "t": 263.32,
+     "text": "The authors point out that for most dogs, puberty, the body's growing-up stage, comes somewhere between six months and a year, though timing varies from dog to dog. They link the peak to earlier research describing a passing teenage phase, when young dogs can respond less reliably to cues from their own person."
+    },
+    {
+     "who": "andria",
+     "t": 284.75,
+     "text": "So the word is passing."
+    },
+    {
+     "who": "leo",
+     "t": 286.56,
+     "text": "That's the hopeful part of the paper. The authors say this is worth telling owners: things may get harder around that age, and they may improve again as the dog matures."
+    },
+    {
+     "who": "andria",
+     "t": 298.09,
+     "text": "Now the honest part. Mike, what can't this study tell us?"
+    },
+    {
+     "who": "mike",
+     "t": 301.67,
+     "text": "The big one: the authors say they can't tell why the reports went down. Maybe the dogs matured. Maybe owners trained those behaviors. Or maybe owners just got used to them and stopped calling them a problem."
+    },
+    {
+     "who": "leo",
+     "t": 312.07,
+     "text": "Second, everything here is what owners wrote, not what researchers watched. A free-text box takes effort, so people may only mention what's on their mind that day. The authors expect that makes the numbers lower than a checklist would."
+    },
+    {
+     "who": "mike",
+     "t": 327.69,
+     "text": "Third, the owners were volunteers in a long study, in the UK and Ireland. The authors note that this may not match every dog owner everywhere. So this is a useful map of what owners noticed, not a rule for any one dog."
+    },
+    {
+     "who": "andria",
+     "t": 339.63,
+     "text": "Ed, so what would you tell someone with a ten-month-old right now?"
+    },
+    {
+     "who": "ed",
+     "t": 343.26,
+     "text": "This part is common practice, not something the study tested. Go back to easy. Practice coming when called in a quiet place first, keep sessions to a few minutes, and make coming back the best deal around."
+    },
+    {
+     "who": "ed",
+     "t": 354.33,
+     "text": "And catch the moments you like. Four paws on the floor when a friend walks in? That's the moment to reward. If you'd like help, a qualified trainer who uses rewards is a good call."
+    },
+    {
+     "who": "leo",
+     "t": 364.52,
+     "text": "And if a young dog's behavior changes suddenly, that's a reason to check in with your own vet first."
+    },
+    {
+     "who": "andria",
+     "t": 371.31,
+     "text": "Let's sum up with three take-home points. Hal?"
+    },
+    {
+     "who": "hal",
+     "t": 374.4,
+     "text": "One. In this study, owner-reported problems were highest around the first birthday and lower again later. Two. Even at the peak, most owners reported none. Three. The study can't say why things eased, so patience and gentle practice are a reasonable bet."
+    },
+    {
+     "who": "andria",
+     "t": 389.48,
+     "text": "If you'd like to dig deeper, two more papers from the same study team are under the player: one on how Generation Pup works, and a 2025 study on who goes to puppy training classes. We read the abstracts of those two."
+    },
+    {
+     "who": "andria",
+     "t": 403.48,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 412.54,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 418.92,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed research paper, full text read (main text and tables), plus two further-reading papers from the same study team read as abstracts only.",
+    "checked": "December 25, 2026",
+    "items": [
+     {
+      "kind": "study (main paper, full text read)",
+      "title": "Owner-Perceived Undesirable Behaviours in Young Dogs and Changes with Age",
+      "cite": "Kinsman RH, Casey RA, Tasker S, Cooper B, Giragosian K, Harvey ND, Owczarczak-Garstecka SC, Samet L, Murray JK. Animals (Basel). 2025;15(8):1163 (published April 17, 2025). doi:10.3390/ani15081163. PMID 40281997, PMCID PMC12024356. Open access; full text read via PubMed Central. Copyright the authors; summarized in our own words.",
+      "url": "https://doi.org/10.3390/ani15081163",
+      "supports": "Generation Pup longitudinal study (UK and Republic of Ireland; puppies registered under 16 weeks); optional owner surveys at 6, 9, 12, 15 and 18 months; data collected May 2016 to March 2020, surveys after 23 March 2020 excluded to avoid lockdown effects; owners asked whether the dog showed behaviour they found a problem, described in free text; coded into categories by three researchers, about 5% double-coded, agreement almost perfect (Gwet's AC1 above 0.81); one puppy per household randomly chosen; surveys available: 1,718 at 6 months to 684 at 18 months, partly because dogs had not yet reached later ages; dogs with one or more owner-perceived undesirable behaviours: 29.9% (6 mo), 34.0% (9), 42.1% (12), 35.1% (15), 32.0% (18); more than half reported none at each timepoint; median one behaviour per dog where any was reported; most common: barking, jumping up, pulling on the lead, recall issues; barking most reported at every timepoint, 7.9% at 6 months to 13.4% at 12 months, 10.5% at 18; pulling on the lead 6.6% at 12 months, 2.7% at 15; recall issues reported significantly less at 6 and 18 months than at 9, 12 and 15; no significant change in jumping up at people; chasing targets included shadows, light and reflections (table footnote); authors note puberty for most dogs falls between 6 months and 1 year and link the 12-month peak to a previously described passing adolescent phase; authors cannot tell whether declines reflect maturation, training, or owners accepting the behaviour; limitations: owner free-text reports, volunteer longitudinal cohort that may not represent all owners."
+     },
+     {
+      "kind": "study protocol (further reading, abstract only)",
+      "title": "'Generation Pup' - protocol for a longitudinal study of dog behaviour and health",
+      "cite": "Murray JK, Kinsman RH, Lord MS, Da Costa REP, Woodward JL, Owczarczak-Garstecka SC, Tasker S, Knowles TG, Casey RA. BMC Vet Res. 2021;17(1):1. doi:10.1186/s12917-020-02730-8. PMID 33397375, PMCID PMC7781182. Abstract read.",
+      "url": "https://doi.org/10.1186/s12917-020-02730-8",
+      "supports": "Further reading: how the Generation Pup study recruits puppies and collects owner questionnaires at set ages."
+     },
+     {
+      "kind": "study (further reading, abstract only)",
+      "title": "Factors Associated with Puppy Training Class Attendance",
+      "cite": "Buckland EL, Kinsman RH, Fitts SR, Casey RA, Tasker S, Murray JK. Animals (Basel). 2025;15(17):2582. doi:10.3390/ani15172582. PMID 40941378, PMCID PMC12427422. Abstract read.",
+      "url": "https://doi.org/10.3390/ani15172582",
+      "supports": "Further reading: in 2,187 Generation Pup owners, 67% reported attending at least one puppy training class; class size and content varied."
+     }
+    ],
+    "notes": "Journal Club pick was the teenage dog phase. Earlier episodes on this topic used a different paper, so this one uses a newer 2025 study. Bibliographic details checked via PubMed. No breed names are used on air. Training tips at the end are labelled on air as common practice, not study results."
+   }
   }
  ],
  "bench": [
