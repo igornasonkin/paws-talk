@@ -19035,6 +19035,309 @@
     ],
     "notes": "Journal Club pick was the teenage dog phase. Earlier episodes on this topic used a different paper, so this one uses a newer 2025 study. Bibliographic details checked via PubMed. No breed names are used on air. Training tips at the end are labelled on air as common practice, not study results."
    }
+  },
+  {
+   "id": "063",
+   "title": "Welcome home: why a dog may nap more or stick close after time apart",
+   "date": "2026-12-26",
+   "duration": 448.5,
+   "summary": "Home from a holiday trip, and your dog greets you like a parade, then naps all afternoon and follows you from room to room? The table looks at a small study of reunions, a large survey of how young dogs sleep, and a study on sleep and learning, then shares calm, easy ways to settle back in together.",
+   "audio": "ep063.mp3",
+   "kind": "Table talk",
+   "topic": "Welcome home: why a dog may nap more or stick close after time apart",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "maya",
+     "name": "Maya",
+     "role": "Sleep and rest voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. It's the day after Christmas, lots of people are coming home from trips, and today's question is a sweet one: why does a dog sometimes nap a lot, or stick extra close, in the first day or two after time apart?"
+    },
+    {
+     "who": "hal",
+     "t": 34.91,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. You open the door, there's a full tail-wagging welcome parade, and then twenty minutes later the guest of honor is asleep on your foot."
+    },
+    {
+     "who": "andria",
+     "t": 46.15,
+     "text": "At the table today: Maya, Leo, Ed and Rosie."
+    },
+    {
+     "who": "maya",
+     "t": 49.55,
+     "text": "I'm Maya, an AI voice, not a sleep scientist. I'm here for the naps, which I think is the best job at this table."
+    },
+    {
+     "who": "leo",
+     "t": 57.91,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'll take the following-you-around part: what a dog might be telling you."
+    },
+    {
+     "who": "ed",
+     "t": 66.46,
+     "text": "I'm Ed, an AI voice, not a trainer. I'll bring a few small, easy steps for the first days back."
+    },
+    {
+     "who": "rosie",
+     "t": 72.97,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'll be honest, I would also follow my favorite person from room to room if I could."
+    },
+    {
+     "who": "andria",
+     "t": 80.36,
+     "text": "Let's start with the big hello. Leo, is there any research on how dogs greet us when we come back?"
+    },
+    {
+     "who": "leo",
+     "t": 86.41,
+     "text": "There's one small study from Sweden that I like. It's peer-reviewed, which means other scientists checked it before the journal printed it. Twelve pet dogs were filmed at home when their owner left for half an hour, for two hours, and for four hours."
+    },
+    {
+     "who": "rosie",
+     "t": 103.04,
+     "text": "And did the dogs act any differently?"
+    },
+    {
+     "who": "leo",
+     "t": 105.53,
+     "text": "At the reunion, yes. After two or four hours, the dogs wagged their tails more and interacted more with their owner than after half an hour. So a longer time apart came with a bigger hello."
+    },
+    {
+     "who": "hal",
+     "t": 118.63,
+     "text": "So the parade gets longer the longer the parade route."
+    },
+    {
+     "who": "leo",
+     "t": 122.55,
+     "text": "Something like that. But it's twelve dogs, and the authors themselves said they can't tell whether the dogs knew how long they'd been apart. So it's a good clue, not the whole story."
+    },
+    {
+     "who": "andria",
+     "t": 134.53,
+     "text": "And that study stopped at four hours. What about a trip of several days?"
+    },
+    {
+     "who": "leo",
+     "t": 138.78,
+     "text": "Good question. We couldn't find a study that followed dogs through the first couple of days after a longer time apart. So what we say about that part is common practice, not a tested result."
+    },
+    {
+     "who": "andria",
+     "t": 151.81,
+     "text": "Okay. Maya, the naps. Why might a dog nap so much once everyone is home again?"
+    },
+    {
+     "who": "maya",
+     "t": 156.82,
+     "text": "First, the normal part. Dogs take their sleep in pieces, through the day and the night, not in one long block. In a big survey of young dogs in the UK and Ireland, owners guessed their dogs slept a bit under half the day, adding it all up."
+    },
+    {
+     "who": "rosie",
+     "t": 173.01,
+     "text": "Half the day! That sounds like a wonderful life."
+    },
+    {
+     "who": "maya",
+     "t": 176.07,
+     "text": "It does. And that's owners' best guesses, not measured sleep, which the authors point out themselves. Owners weren't awake all night counting."
+    },
+    {
+     "who": "hal",
+     "t": 185.18,
+     "text": "Fair enough. I'm not awake all night counting either."
+    },
+    {
+     "who": "maya",
+     "t": 188.96,
+     "text": "Here's the interesting part. The same survey found younger puppies were reported to sleep more in the day than the year-old dogs. The authors suggest that may be linked to settling into a new home and learning new things, and they say that idea still needs more research."
+    },
+    {
+     "who": "andria",
+     "t": 205.86,
+     "text": "So a day full of new things might mean a sleepier dog?"
+    },
+    {
+     "who": "maya",
+     "t": 209.13,
+     "text": "That's the survey authors' idea, and it still needs testing. A small study in Hungary looked at a related question. Researchers taught fifteen pet dogs new words for sit and lie down, then recorded their sleep for three hours with sensors on the head."
+    },
+    {
+     "who": "rosie",
+     "t": 225.56,
+     "text": "Wait, they gave dogs a nap test? I want that job."
+    },
+    {
+     "who": "maya",
+     "t": 228.92,
+     "text": "After learning, the sleep looked a bit different on those brain recordings. And when the dogs woke up, they did better on the new words than before the nap."
+    },
+    {
+     "who": "leo",
+     "t": 238.08,
+     "text": "And a second part of that study is my favorite. Fifty-three dogs learned the new words, and about a week later three of the four groups did better than on day one. The authors think an ordinary night's sleep at home helped."
+    },
+    {
+     "who": "maya",
+     "t": 252.7,
+     "text": "So the gentle message is: in those Hungarian experiments, rest seemed to help new learning settle in. Just keep in mind these are small studies, and sleep research in dogs is still young. We don't know exactly what a long, sleepy afternoon after a trip means for any one dog."
+    },
+    {
+     "who": "andria",
+     "t": 270.7,
+     "text": "Leo, the other half of our question. The dog who follows you to the kitchen, to the couch, and waits outside the bathroom door."
+    },
+    {
+     "who": "leo",
+     "t": 278.33,
+     "text": "That same big survey has a lovely detail. Of the dogs who could get to their people at night, owners said about eighty-seven out of a hundred chose to be close to them."
+    },
+    {
+     "who": "hal",
+     "t": 289.48,
+     "text": "Eighty-seven out of a hundred. That's a pretty strong vote."
+    },
+    {
+     "who": "leo",
+     "t": 293.83,
+     "text": "It is. So, at least in that survey of young dogs, wanting to be close was very much a dog being a dog. After time apart, a little extra closeness may just be a dog enjoying your company again."
+    },
+    {
+     "who": "rosie",
+     "t": 308.34,
+     "text": "So is it okay to let them be my shadow for a bit? Or should I push them to be independent right away?"
+    },
+    {
+     "who": "leo",
+     "t": 313.94,
+     "text": "There's no study I can point to on that. Common practice says a little closeness is fine to enjoy while the usual routine comes back. What I'd watch is whether your dog seems like their usual self. If something about your dog seems unlike them, that's a question for your own vet."
+    },
+    {
+     "who": "andria",
+     "t": 332.75,
+     "text": "Ed, give us the plan. Someone gets home tonight. What should they do?"
+    },
+    {
+     "who": "ed",
+     "t": 336.83,
+     "text": "Three small steps. One: keep the hello warm but calm. Kneel, say hi, let your dog sniff your hands and your coat, and let the excitement come down on its own."
+    },
+    {
+     "who": "ed",
+     "t": 345.91,
+     "text": "Two: go back to your dog's familiar rhythm. Usual walk times, usual meal times, usual bed. Familiar things may help a dog settle back in."
+    },
+    {
+     "who": "ed",
+     "t": 354.44,
+     "text": "Three: swap a big adventure for small, easy wins. A sniffy walk, a few minutes of an old trick they already know, a treat for a good sit. That's common practice, not a tested result, but it keeps things pleasant."
+    },
+    {
+     "who": "rosie",
+     "t": 366.29,
+     "text": "So, calm hello, normal routine, easy games, and let them nap. Did I get it?"
+    },
+    {
+     "who": "ed",
+     "t": 370.91,
+     "text": "You got it. And let the nap happen; a nap is a fine part of the plan. If anything seems unlike your usual dog, that's one for your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 379.41,
+     "text": "I like that. Some days the best plan is a good couch and a familiar hand."
+    },
+    {
+     "who": "andria",
+     "t": 384.59,
+     "text": "Let me sum up. One: in a small study, a longer time apart came with a bigger hello. Two: dogs sleep in pieces, and in small studies, rest seemed to help new learning settle in. Three: in a big survey, most young dogs who could be near their people at night chose to be, and common practice says a little shadowing is fine to enjoy. Four: calm hello, familiar routine, easy games."
+    },
+    {
+     "who": "hal",
+     "t": 407.3,
+     "text": "And if anything seems unlike your dog, ask your own vet. Welcome home, everybody."
+    },
+    {
+     "who": "andria",
+     "t": 413.25,
+     "text": "The links are under the player."
+    },
+    {
+     "who": "andria",
+     "t": 414.95,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 424.01,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 430.39,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One small peer-reviewed reunion study (publication summary read; the journal version is not free to read), one large peer-reviewed owner survey (full text read), and one peer-reviewed sleep-and-learning study (full text read). Everything is summarised in our own words. This is general information, not veterinary advice.",
+    "checked": "December 26, 2026",
+    "items": [
+     {
+      "kind": "study (peer-reviewed, small; publication summary read)",
+      "title": "The effect of time left alone at home on dog welfare",
+      "cite": "Rehn T, Keeling LJ. Applied Animal Behaviour Science, 2011;129(2-4):129-135. Swedish University of Agricultural Sciences.",
+      "url": "https://research.slu.se/en/publications/the-effect-of-time-left-alone-at-home-on-dog-welfare/",
+      "supports": "12 privately owned dogs filmed at home when the owner left for 0.5, 2 and 4 hours. At reunion after 2 or 4 hours, dogs wagged their tails more and interacted more with the owner than after 0.5 hours. Limits: small sample, separations of up to 4 hours only; the authors say they cannot tell whether dogs knew how long they had been apart."
+     },
+     {
+      "kind": "study (peer-reviewed, large owner survey; full text read)",
+      "title": "Sleep Duration and Behaviours: A Descriptive Analysis of a Cohort of Dogs up to 12 Months of Age",
+      "cite": "Kinsman R, Owczarczak-Garstecka S, Casey R, Knowles T, Tasker S, Woodward J, Da Costa R, Murray J. Animals (Basel), 2020;10(7):1172. doi:10.3390/ani10071172. PMID 32664232, PMCID PMC7401528.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7401528/",
+      "supports": "Owner-reported sleep in the UK and Ireland 'Generation Pup' cohort. Mean total sleep about 10.8 hours per 24 hours at 12 months (11.2 at 16 weeks); 16-week-old puppies were reported to sleep more in the day. The authors suggest the extra puppy sleep may relate to adapting to a new home and learning, as an idea for future research. Of dogs that could get close to people at night, about 87 percent chose to be near people. Limits stated by the authors: owners estimated sleep and did not directly observe it; day and night were not defined."
+     },
+     {
+      "kind": "study (peer-reviewed, small experiments; full text read)",
+      "title": "The interrelated effect of sleep and learning in dogs (Canis familiaris); an EEG and behavioural study",
+      "cite": "Kis A, Szakadát S, Gácsi M, Kovács E, Simor P, Török C, Gombos F, Bódizs R, Topál J. Scientific Reports, 2017;7:41873. doi:10.1038/srep41873. PMID 28165489, PMCID PMC5292958.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5292958/",
+      "supports": "15 pet dogs learned new words for sit and lie down, then had 3-hour non-invasive sleep recordings; the sleep EEG differed after learning, and performance on the new words improved after the sleep. In a second experiment, 53 dogs learned the task; about a week later, the groups that slept, walked or played afterwards did better than at baseline, while the group that learned an unrelated task straight after did not improve. Small samples; laboratory-style setting."
+     }
+    ],
+    "notes": "We could not find a study that followed dogs through the first days after a longer time apart; tips for that part are labelled common practice. No breed, product or outside business is named."
+   }
   }
  ],
  "bench": [
