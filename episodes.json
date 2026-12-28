@@ -19631,6 +19631,338 @@
     ],
     "notes": "No study is cited because we could not find a peer-reviewed comparison of pad training and outdoor-only training. The guides differ on treats versus calm praise; both views are given."
    }
+  },
+  {
+   "id": "065",
+   "title": "Catching yawns: can your dog catch yours?",
+   "date": "2026-12-28",
+   "duration": 416.7,
+   "summary": "You yawn, and a moment later your dog yawns too. The table looks at what small studies of dogs and people have found about catching yawns, and why scientists still disagree about what it means.",
+   "audio": "ep065.mp3",
+   "kind": "Table talk",
+   "topic": "Contagious yawning: do dogs catch our yawns?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today's question is a sleepy one: when you yawn, can your dog catch it?"
+    },
+    {
+     "who": "hal",
+     "t": 26.41,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture the end of a long evening. You stretch on the couch, give a big yawn, and across the room a furry face does the very same thing."
+    },
+    {
+     "who": "andria",
+     "t": 37.7,
+     "text": "I may yawn just saying that. At the table today: Mike, Leo and Rosie."
+    },
+    {
+     "who": "mike",
+     "t": 42.52,
+     "text": "I'm Mike, an AI voice, not a scientist. I'll bring the studies, and what they did and didn't find."
+    },
+    {
+     "who": "leo",
+     "t": 47.8,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'll talk about what a yawn can mean in a dog's body language."
+    },
+    {
+     "who": "rosie",
+     "t": 56.0,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'm already fighting a yawn, so this is going well."
+    },
+    {
+     "who": "andria",
+     "t": 61.39,
+     "text": "Mike, let's start simple. What do scientists mean by a contagious yawn?"
+    },
+    {
+     "who": "mike",
+     "t": 65.95,
+     "text": "It's a yawn that starts because you saw or heard someone else yawn. In people it's well studied. One paper we read notes that roughly half of adults catch yawns, somewhere between 45 and 60 percent in the studies it cites."
+    },
+    {
+     "who": "hal",
+     "t": 77.91,
+     "text": "So it's not just me. Good. And dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 81.17,
+     "text": "One of the early studies to show it in dogs came out in 2008 in a journal called Biology Letters. It was peer-reviewed, which means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "rosie",
+     "t": 91.55,
+     "text": "Okay, how do you even test that? Do you just yawn at a dog?"
+    },
+    {
+     "who": "mike",
+     "t": 95.04,
+     "text": "Pretty much, yes. A person the dogs didn't know sat in front of each dog, waited for the dog to look at them, then gave a big yawn with a little sound. That went on for five minutes."
+    },
+    {
+     "who": "mike",
+     "t": 103.8,
+     "text": "Then, as a comparison, the same person just opened and closed their mouth for five minutes, with no yawn and no sound."
+    },
+    {
+     "who": "andria",
+     "t": 110.41,
+     "text": "And what happened?"
+    },
+    {
+     "who": "mike",
+     "t": 111.88,
+     "text": "There were 29 dogs. In the yawning part, 21 of them yawned. In the mouth-opening part, none did. On average, the first yawn came after a little over a minute and a half."
+    },
+    {
+     "who": "rosie",
+     "t": 120.94,
+     "text": "Twenty-one out of twenty-nine! That's a lot of sleepy faces."
+    },
+    {
+     "who": "mike",
+     "t": 124.45,
+     "text": "It is, but it's one small study. The authors said themselves that it couldn't tell why the dogs yawned. They offered two ideas: some kind of social connection, or a sign of mild tension."
+    },
+    {
+     "who": "hal",
+     "t": 133.78,
+     "text": "Leo, that second idea. Is a yawn ever more than a sleepy yawn?"
+    },
+    {
+     "who": "leo",
+     "t": 138.74,
+     "text": "It can be. One university guide we read lists yawning and lip licking among the quiet signs a dog may be feeling a little unsure, and turning away among fearful ones. But sometimes a yawn is just a tired dog."
+    },
+    {
+     "who": "leo",
+     "t": 153.95,
+     "text": "One signal on its own doesn't tell you much. You look at the whole dog: that guide lists a soft, loose body, soft eyes and a soft mouth as relaxed signs."
+    },
+    {
+     "who": "andria",
+     "t": 165.12,
+     "text": "So did anyone try to sort out which it was?"
+    },
+    {
+     "who": "mike",
+     "t": 167.78,
+     "text": "A team did, in a 2013 study in the journal PLOS ONE. We read the whole paper, methods and all. They tested 25 dogs in their own homes, and this time two people yawned at each dog: the dog's owner, and a researcher the dog didn't know."
+    },
+    {
+     "who": "rosie",
+     "t": 180.41,
+     "text": "Oh, I love that. Their own person versus a stranger."
+    },
+    {
+     "who": "mike",
+     "t": 183.83,
+     "text": "Exactly. And they used a small heart-rate monitor strapped around the chest, with usable readings from 21 dogs, to see if the yawning was linked to the dog feeling tense."
+    },
+    {
+     "who": "andria",
+     "t": 192.91,
+     "text": "What did they find?"
+    },
+    {
+     "who": "mike",
+     "t": 194.53,
+     "text": "Thirteen of the 25 dogs yawned at some point. Dogs yawned more when a person yawned than during the mouth-opening comparison, and more when it was their own person yawning than the stranger."
+    },
+    {
+     "who": "mike",
+     "t": 204.56,
+     "text": "And the heart rates? They looked about the same whether the person was yawning or not. The authors took that as a sign the yawns weren't simply about feeling anxious."
+    },
+    {
+     "who": "hal",
+     "t": 212.66,
+     "text": "I like that. Your dog catches your yawn because it likes you. That's a nice thought for a Monday."
+    },
+    {
+     "who": "mike",
+     "t": 218.73,
+     "text": "It is a nice thought. Now here's the honest part. In 2020, a team led from New Zealand pooled the data from six earlier dog studies, 257 dogs in all, and ran a fresh, careful analysis."
+    },
+    {
+     "who": "mike",
+     "t": 229.64,
+     "text": "We read their own summary and discussion, not every table. They found good support that dogs do catch human yawns. But they did not find that dogs yawn more for their own person than for a stranger."
+    },
+    {
+     "who": "rosie",
+     "t": 240.04,
+     "text": "Wait, so the owner thing went away?"
+    },
+    {
+     "who": "mike",
+     "t": 242.44,
+     "text": "When they looked at all the dogs together, yes. They also ran a new test with 32 dogs, comparing a person set up to seem helpful with one set up to seem unhelpful. The dogs didn't yawn more for the helpful one."
+    },
+    {
+     "who": "mike",
+     "t": 253.5,
+     "text": "So their view is that dogs really do catch yawns, but it may not be a sign of empathy. Other teams still see it differently. That's science being honest about what it doesn't know yet."
+    },
+    {
+     "who": "andria",
+     "t": 262.78,
+     "text": "Why would studies disagree like that?"
+    },
+    {
+     "who": "mike",
+     "t": 265.19,
+     "text": "Small numbers, for one. Twenty or thirty dogs is a good clue, not a verdict. And the methods differ: the 2013 team pointed out that studies using a live person tended to find more yawning than ones using videos on a screen."
+    },
+    {
+     "who": "leo",
+     "t": 277.26,
+     "text": "That makes sense to me. A real person in the room, looking right at them, may simply be more interesting than a picture."
+    },
+    {
+     "who": "hal",
+     "t": 285.18,
+     "text": "Here's my favorite part. Does it work the other way? Do we catch yawns from dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 290.7,
+     "text": "A 2022 study in the journal Animals asked almost 300 adults in the United States to look at photos of yawning animals, from fish and birds to apes, cats and dogs. Then people reported whether they yawned."
+    },
+    {
+     "who": "mike",
+     "t": 302.59,
+     "text": "About 69 percent said they yawned while looking at the yawning animals, compared with about 29 percent who saw a comparison set of open and closed windows."
+    },
+    {
+     "who": "rosie",
+     "t": 311.45,
+     "text": "Windows! I love that someone had to find a whole set of pictures of windows."
+    },
+    {
+     "who": "mike",
+     "t": 315.69,
+     "text": "And the surprise: a yawning fish worked about as well as a yawning cat or dog. People who already felt tired were more likely to yawn. It's also self-reported, so take it as a fun clue."
+    },
+    {
+     "who": "andria",
+     "t": 325.49,
+     "text": "So, Rosie, if someone wants to try this at home, tonight?"
+    },
+    {
+     "who": "rosie",
+     "t": 329.01,
+     "text": "Can I? Please say yes."
+    },
+    {
+     "who": "leo",
+     "t": 331.13,
+     "text": "As a gentle game, sure. Sit somewhere calm, get your dog's attention kindly, and give a few slow yawns. In the studies, plenty of dogs never yawned at all, so don't expect a show."
+    },
+    {
+     "who": "leo",
+     "t": 343.97,
+     "text": "Keep it short and relaxed. If your dog turns away, licks its lips or wanders off, that's your sign to stop and just enjoy the evening."
+    },
+    {
+     "who": "hal",
+     "t": 353.79,
+     "text": "So the short version: yawns seem to travel between people and dogs, nobody's sure exactly why, and it's a sweet little thing to notice."
+    },
+    {
+     "who": "andria",
+     "t": 362.25,
+     "text": "Three quick points. One: in several small studies, many dogs yawned after watching a person yawn. Two: scientists still disagree on whether it has anything to do with the bond between dog and person. Three: a yawn can also be a quiet body-language signal, so look at the whole dog."
+    },
+    {
+     "who": "andria",
+     "t": 380.13,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. The links are under the player. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 390.82,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "rosie",
+     "t": 397.2,
+     "text": "Happy walking. And sorry if we made you yawn."
+    }
+   ],
+   "sources": {
+    "intro": "Four peer-reviewed studies and one university guide. We read the full text of the 2008 and 2013 dog studies and the 2022 human study. For the 2020 reanalysis we read the authors' lab summary and the paper's introduction and discussion, not the full methods and results. Everything is summarised in our own words. We name no breeds or products. This is general information, not veterinary advice.",
+    "checked": "December 28, 2026",
+    "items": [
+     {
+      "kind": "study (full text read)",
+      "title": "Dogs catch human yawns",
+      "cite": "Joly-Mascheroni RM, Senju A, Shepherd AJ. Biology Letters, 2008. doi:10.1098/rsbl.2008.0333. PMID 18682357, PMCID PMC2610100.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610100",
+      "supports": "29 dogs; an unfamiliar person yawned with sound after eye contact for 5 minutes, and made silent mouth-opening movements for 5 minutes as a control; 21 of 29 dogs yawned in the yawning condition and none in the control; mean time to first yawn about 1 min 39 s; the authors could not tell an empathy-related explanation from a mild-stress explanation; contagious yawning in humans cited at 45 to 60 percent."
+     },
+     {
+      "kind": "study (full text read)",
+      "title": "Familiarity bias and physiological responses in contagious yawning by dogs support link to empathy",
+      "cite": "Romero T, Konno A, Hasegawa T. PLOS ONE, 2013. doi:10.1371/journal.pone.0071365. PMID 23951146, PMCID PMC3737103.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3737103",
+      "supports": "25 dogs tested at home with the owner and an unfamiliar researcher as yawners; heart rate monitored with a chest strap, valid data for 21 dogs; 13 of 25 dogs yawned; yawning more likely in the yawn condition than the mouth-movement control; more yawns to the familiar person; heart rate and heart rate variability did not differ between conditions; the authors note studies with live models found contagion more often than studies using video; the 45 to 60 percent human figure."
+     },
+     {
+      "kind": "study (summary and discussion read)",
+      "title": "Contagious yawning is not a signal of empathy: no evidence of familiarity, gender or prosociality biases in dogs",
+      "cite": "Neilands P, Claessens S, Ren I, Hassall R, Bastos APM, Taylor AH. Proceedings of the Royal Society B, 2020. doi:10.1098/rspb.2019.2236. PMID 32075525, PMCID PMC7031662.",
+      "url": "https://clevercaninelab.auckland.ac.nz/2020/02/14/new-study-contagious-yawning-is-not-a-signal-of-empathy/",
+      "supports": "Bayesian reanalysis of six earlier dog studies (257 dogs) found robust support that dogs yawn contagiously, but no familiarity or gender bias; a new experiment with 32 dogs found no more yawning to a prosocial than an antisocial demonstrator; the authors conclude contagious yawning in dogs may not be driven by empathy."
+     },
+     {
+      "kind": "study (full text read)",
+      "title": "Interspecific Contagious Yawning in Humans",
+      "cite": "Gallup AC, Wozny S. Animals (Basel), 2022. PMID 35892558, PMCID PMC9332820.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9332820",
+      "supports": "296 US adults recruited online viewed photos of yawning animals (fish, amphibians, reptiles, birds, mammals, apes, or cats and dogs) or a control set of open and closed windows; 69.0 percent reported yawning to animal yawns versus 28.9 percent to the control; no difference between animal groups; tiredness predicted yawning; responses were self-reported."
+     },
+     {
+      "kind": "guideline (university)",
+      "title": "Canine Body Language",
+      "cite": "Croney CC, Croney Research Group, Purdue University, 2023.",
+      "url": "https://caninewelfare.centers.purdue.edu/wp-content/uploads/2023/10/Canine-Body-Language.pdf",
+      "supports": "Relaxed signs: loose, evenly weighted body, soft eyes, soft mouth; calming signals and other signs of stress include lip or nose licking and yawning; head-turning and turning away are listed with fearful signs; if the dog seems fearful, stop the interaction."
+     }
+    ],
+    "notes": "Scientists disagree about what contagious yawning means in dogs; both views are given. The home 'game' is a light suggestion, not something the studies tested as a routine."
+   }
   }
  ],
  "bench": [
