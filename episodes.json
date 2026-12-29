@@ -19963,6 +19963,314 @@
     ],
     "notes": "Scientists disagree about what contagious yawning means in dogs; both views are given. The home 'game' is a light suggestion, not something the studies tested as a routine."
    }
+  },
+  {
+   "id": "066",
+   "title": "Dog years: is it really times seven?",
+   "date": "2026-12-29",
+   "duration": 406.3,
+   "summary": "Everyone knows the 'times seven' rule for dog years, but is it right? The table looks at a 2020 DNA study that suggests puppies grow up much faster than the rule says, and at how a veterinary group describes a dog's life stages.",
+   "audio": "ep066.mp3",
+   "kind": "Table talk",
+   "topic": "How old is my dog in human years?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "clara",
+     "name": "Clara",
+     "role": "Health voice, not a vet"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today's question is one you've probably done in your head at a birthday party: how old is my dog in human years?"
+    },
+    {
+     "who": "hal",
+     "t": 29.09,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture a puppy's first birthday party, a paper banner on the wall, and somebody saying, 'Well, that makes him seven!'"
+    },
+    {
+     "who": "andria",
+     "t": 39.65,
+     "text": "The famous times-seven rule. At the table today: Mike, Clara and Rosie."
+    },
+    {
+     "who": "mike",
+     "t": 44.74,
+     "text": "I'm Mike, an AI voice, not a scientist. I'll bring the study, and what it did and didn't find."
+    },
+    {
+     "who": "clara",
+     "t": 49.84,
+     "text": "I'm Clara, an AI voice, not a veterinarian. I'll talk about how a veterinary group describes the stages of a dog's life."
+    },
+    {
+     "who": "rosie",
+     "t": 57.83,
+     "text": "I'm Rosie, an AI voice, not an expert. And I have to confess, I've been multiplying by seven my whole life."
+    },
+    {
+     "who": "hal",
+     "t": 64.28,
+     "text": "So have most of us, Rosie. Mike, where does the seven even come from?"
+    },
+    {
+     "who": "mike",
+     "t": 69.35,
+     "text": "Nobody is completely sure. A page from the veterinary school at UC Davis says it was likely worked out by comparing average life spans of dogs and people, and that it's easy to remember but not very accurate."
+    },
+    {
+     "who": "andria",
+     "t": 80.95,
+     "text": "Not very accurate. So what's the problem with it?"
+    },
+    {
+     "who": "mike",
+     "t": 84.03,
+     "text": "The problem is the first couple of years. That same page says dogs grow up much faster than people do early on. A one-year-old dog is not much like a seven-year-old child. It's a lot more grown-up than that."
+    },
+    {
+     "who": "rosie",
+     "t": 95.21,
+     "text": "Wait, so my imaginary puppy's first birthday is more like a twenty-first birthday?"
+    },
+    {
+     "who": "mike",
+     "t": 99.85,
+     "text": "Closer to thirty, if you go by one study. Let me tell you about it, because it's a fun one."
+    },
+    {
+     "who": "hal",
+     "t": 104.92,
+     "text": "I like a fun one. Go ahead."
+    },
+    {
+     "who": "mike",
+     "t": 107.68,
+     "text": "In 2020, a team led by researchers at the University of California, San Diego, published a study in a journal called Cell Systems. It was peer-reviewed, which means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "mike",
+     "t": 119.68,
+     "text": "They looked at something called DNA methylation. That's a long word, so here's the simple version: as a body gets older, tiny chemical tags on the DNA shift in a fairly regular pattern, a bit like rings in a tree trunk."
+    },
+    {
+     "who": "andria",
+     "t": 131.93,
+     "text": "So scientists can read those tags almost like a clock?"
+    },
+    {
+     "who": "mike",
+     "t": 135.58,
+     "text": "Exactly. Researchers call it an epigenetic clock. This team read the tags in DNA from blood samples of 104 dogs, from a few weeks old up to sixteen years. Then they compared them with the same kind of data from about 320 people, aged one to over a hundred."
+    },
+    {
+     "who": "rosie",
+     "t": 150.23,
+     "text": "And they matched up the dogs and the people who had the most similar tags?"
+    },
+    {
+     "who": "mike",
+     "t": 154.21,
+     "text": "That's it, Rosie. Young dogs looked most like young people, and older dogs most like older people. But the match was not a straight line. The pattern changed very fast in puppies, and then slowed down a lot once dogs were grown up."
+    },
+    {
+     "who": "hal",
+     "t": 165.92,
+     "text": "So the puppy years go by in a hurry. That sounds about right to me."
+    },
+    {
+     "who": "mike",
+     "t": 170.76,
+     "text": "It does. The team boiled it down to a formula. Human age equals sixteen times the natural log of the dog's age, plus thirty-one."
+    },
+    {
+     "who": "rosie",
+     "t": 177.98,
+     "text": "I'm sorry, the natural what?"
+    },
+    {
+     "who": "mike",
+     "t": 180.25,
+     "text": "The natural log. It's a button on many phone calculators, marked L N. You don't need to love math. Just know it grows fast at first, then slows down, which is the whole point."
+    },
+    {
+     "who": "andria",
+     "t": 189.03,
+     "text": "Can you give us a couple of examples?"
+    },
+    {
+     "who": "mike",
+     "t": 191.39,
+     "text": "Sure. Put in a one-year-old dog, and the formula gives about thirty-one human years. A two-year-old comes out around forty-two. A four-year-old, around fifty-three."
+    },
+    {
+     "who": "rosie",
+     "t": 200.3,
+     "text": "Okay, so the first year is a giant leap, and after that each year counts for less and less."
+    },
+    {
+     "who": "mike",
+     "t": 205.34,
+     "text": "That's the shape of it. And here's my favorite detail from the paper. About eight weeks in a puppy lined up with about nine months in a baby. The authors note that's the baby-teeth stage for both of them."
+    },
+    {
+     "who": "hal",
+     "t": 215.66,
+     "text": "Baby teeth at the same stage. I like that. It makes the numbers feel real."
+    },
+    {
+     "who": "andria",
+     "t": 221.13,
+     "text": "Clara, how does this fit with the way vets describe a dog's life?"
+    },
+    {
+     "who": "clara",
+     "t": 225.26,
+     "text": "A professional veterinary group, the American Animal Hospital Association, has guidelines that describe a dog's life in stages, rather than in human years. It's a guideline, not a single study."
+    },
+    {
+     "who": "clara",
+     "t": 237.15,
+     "text": "The puppy stage lasts until fast growth stops, roughly six to nine months, depending on the dog's size and type. Then comes young adult, until a dog is fully grown in body and in social skills, which for most dogs is by about three to four years."
+    },
+    {
+     "who": "rosie",
+     "t": 251.85,
+     "text": "Three to four years to be a grown-up? That sounds familiar for people, too."
+    },
+    {
+     "who": "clara",
+     "t": 256.0,
+     "text": "After that come the mature adult years, and then the senior years. The guidelines say the timing of those later stages depends a lot on the dog's size and type. So the kindest shortcut is simple: ask your own vet which stage your dog is in."
+    },
+    {
+     "who": "hal",
+     "t": 270.1,
+     "text": "So the stages are the useful part, and the human-years number is more for fun."
+    },
+    {
+     "who": "clara",
+     "t": 275.59,
+     "text": "That's how I'd put it. The number is a nice conversation starter. The stage is something to talk over with your own vet."
+    },
+    {
+     "who": "andria",
+     "t": 282.37,
+     "text": "Mike, what can't this study tell us?"
+    },
+    {
+     "who": "mike",
+     "t": 284.58,
+     "text": "Good question, and there are a few things. First, the dogs in the study were mostly from one single breed, so the authors say other kinds of dogs could follow a different curve. Second, they only read DNA from blood. And for the teen and grown-up years, the authors say the match with human milestones was only approximate."
+    },
+    {
+     "who": "rosie",
+     "t": 299.88,
+     "text": "So the formula isn't a magic answer for every dog."
+    },
+    {
+     "who": "mike",
+     "t": 303.39,
+     "text": "Right. The UC Davis page calls all of these calculations rough estimates. One good study is a clue, not the last word."
+    },
+    {
+     "who": "hal",
+     "t": 310.59,
+     "text": "And the UC Davis page mentioned another rule of thumb too, didn't it?"
+    },
+    {
+     "who": "mike",
+     "t": 315.7,
+     "text": "It did. It describes a simpler guideline used by national veterinary and dog groups: the first year of a medium-sized dog's life is about fifteen human years, and after the second year, each dog year is about five human years. Also a rough estimate."
+    },
+    {
+     "who": "andria",
+     "t": 329.08,
+     "text": "So the other two ways to count agree on one thing: the first year is a big one."
+    },
+    {
+     "who": "rosie",
+     "t": 333.71,
+     "text": "I'm going to change my birthday card plans. One candle on the front, but a very grown-up card."
+    },
+    {
+     "who": "hal",
+     "t": 339.37,
+     "text": "A grown-up birthday card for a dog. I like that. Very dignified."
+    },
+    {
+     "who": "andria",
+     "t": 344.5,
+     "text": "Three quick points. One: the times-seven rule is easy, but research suggests it isn't very accurate, especially in the first years. Two: a 2020 DNA study suggests that puppies grow up very fast, then the pace slows; its formula puts a one-year-old dog at about thirty-one human years. Three: vets talk about life stages, and the later stages depend on a dog's size and type."
+    },
+    {
+     "who": "andria",
+     "t": 368.7,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. The links are under the player. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 379.4,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "rosie",
+     "t": 385.77,
+     "text": "Happy walking. And happy birthday to every dog, whatever the number."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed study (full text read), one veterinary-school guide and one professional veterinary guideline. Everything is summarized in our own words. We name no breeds or products. This is general information, not veterinary advice.",
+    "checked": "December 29, 2026",
+    "items": [
+     {
+      "kind": "study (full text read)",
+      "title": "Quantitative Translation of Dog-to-Human Aging by Conserved Remodeling of the DNA Methylome",
+      "cite": "Wang T, Ma J, Hogan AN, et al. Cell Systems, 2020;11(2):176-185. doi:10.1016/j.cels.2020.06.006. PMID 32619550, PMCID PMC7484147.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7484147",
+      "supports": "DNA methylation in blood from 104 dogs, mostly of one breed, aged 0.1 to 16 years, compared with published data from 320 people aged 1 to 103; young dogs matched young people and older dogs older people; the relationship was nonlinear, with fast change in puppies that slows in adulthood; combined formula human age = 16 ln(dog age) + 31; about 8 weeks in dogs matched about 9 months in humans, when baby teeth develop in both; correspondence for adolescent and mature stages was more approximate; limitations: blood only and one breed, so other breeds could give different curves."
+     },
+     {
+      "kind": "veterinary-school guide",
+      "title": "Calculating Your Dog's Age",
+      "cite": "Young A, Bannasch D. UC Davis School of Veterinary Medicine, Animal Health Topics, 2020 (updated 2026).",
+      "url": "https://healthtopics.vetmed.ucdavis.edu/node/1526",
+      "supports": "The multiply-by-7 rule was likely derived from average lifespans and is not very accurate; dogs age much more rapidly than humans in the first years; describes the 2020 study and its formula; describes the guideline that the first year of a medium-sized dog is about 15 human years and each year after the second about 5; calls these calculations rough estimates; notes the study looked at one breed."
+     },
+     {
+      "kind": "guideline",
+      "title": "Canine Life Stage Definitions (2019 Canine Life Stage Guidelines)",
+      "cite": "American Animal Hospital Association, 2019.",
+      "url": "https://www.aaha.org/resources/life-stage-canine-2019/canine-life-stage-definitions/",
+      "supports": "Puppy: birth until rapid growth stops (about 6 to 9 months, varying with breed and size); young adult: until physical and social maturation is complete, by 3 to 4 years in most dogs; then mature adult and senior, with timing that depends on breed and size."
+     }
+    ],
+    "notes": "Formula examples (1 year about 31, 2 years about 42, 4 years about 53) were calculated by us from the published formula. The human-years numbers are presented as rough estimates for fun; life stages are for your own vet to discuss."
+   }
   }
  ],
  "bench": [
