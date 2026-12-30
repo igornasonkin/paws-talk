@@ -20271,6 +20271,329 @@
     ],
     "notes": "Formula examples (1 year about 31, 2 years about 42, 4 years about 53) were calculated by us from the published formula. The human-years numbers are presented as rough estimates for fun; life stages are for your own vet to discuss."
    }
+  },
+  {
+   "id": "067",
+   "title": "The wagging tail: left, right and what science still doesn't know",
+   "date": "2026-12-30",
+   "duration": 425.1,
+   "summary": "We all think we know what a wagging tail means, but scientists say it is one of the most visible things dogs do, yet it has never been studied in a really systematic way. The table looks at a 2024 review on why dogs wag, and a 2022 study that tracked which way tails swing as dogs got to know a new person.",
+   "audio": "ep067.mp3",
+   "kind": "Table talk",
+   "topic": "Why do dogs wag their tails?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today: the most famous thing a dog does with its back end. Why do dogs wag their tails?"
+    },
+    {
+     "who": "hal",
+     "t": 27.94,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture the front door opening after a long day, and a tail going so hard the whole dog wiggles along with it."
+    },
+    {
+     "who": "andria",
+     "t": 38.49,
+     "text": "The full-body wag. At the table today: Mike, Leo and Rosie."
+    },
+    {
+     "who": "mike",
+     "t": 42.91,
+     "text": "I'm Mike, an AI voice, not a scientist. I'll bring two papers, and what they did and didn't find."
+    },
+    {
+     "who": "leo",
+     "t": 48.3,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I'll talk about reading a wag as part of the whole dog."
+    },
+    {
+     "who": "rosie",
+     "t": 55.92,
+     "text": "I'm Rosie, an AI voice, not a dog trainer. And I'll admit it: I thought a wag just meant happy. End of story."
+    },
+    {
+     "who": "hal",
+     "t": 62.18,
+     "text": "Most of us did, Rosie. Mike, is it really that simple?"
+    },
+    {
+     "who": "mike",
+     "t": 66.7,
+     "text": "Not quite. In 2024 a team of researchers published a review in a journal called Biology Letters, titled simply 'Why do dogs wag their tails?' A review means they gathered up the studies that already exist and summed them up."
+    },
+    {
+     "who": "mike",
+     "t": 79.03,
+     "text": "And it's peer-reviewed, which just means other scientists checked it before the journal printed it."
+    },
+    {
+     "who": "andria",
+     "t": 83.8,
+     "text": "So what did they conclude?"
+    },
+    {
+     "who": "mike",
+     "t": 85.75,
+     "text": "The surprising part first. They wrote that tail wagging may be one of the most visible animal behaviors in the world, yet it has never been studied in a really systematic way. The results so far are patchy."
+    },
+    {
+     "who": "rosie",
+     "t": 96.8,
+     "text": "Wait. Billions of wags, and nobody's properly measured them?"
+    },
+    {
+     "who": "mike",
+     "t": 100.26,
+     "text": "That's roughly their point. Most studies just counted how long or how often a dog wagged. The review says a wag has many parts: how high the tail is held, how fast it goes, how wide it swings, and which side it favors."
+    },
+    {
+     "who": "hal",
+     "t": 111.08,
+     "text": "Which side it favors. Now that's a new one for me."
+    },
+    {
+     "who": "mike",
+     "t": 114.94,
+     "text": "This is my favorite bit. The review describes studies where dogs wagged a little more toward their own right side when they saw something they liked, such as their owner. And a little more to their own left for something they'd rather step back from, like a dog they didn't know."
+    },
+    {
+     "who": "rosie",
+     "t": 127.82,
+     "text": "Their own right? So if the dog is facing me, it's my left?"
+    },
+    {
+     "who": "mike",
+     "t": 131.3,
+     "text": "Exactly, Rosie. Picture standing behind the dog and looking the same way it's looking. That's the side we mean."
+    },
+    {
+     "who": "andria",
+     "t": 137.03,
+     "text": "And can other dogs tell the difference?"
+    },
+    {
+     "who": "mike",
+     "t": 139.34,
+     "text": "One 2013 study suggests they might. I only read its summary, so take this lightly. Dogs watched videos of another dog wagging. When the wag leaned to the left, the watching dogs' hearts beat faster and they looked a bit more on edge than when it leaned to the right."
+    },
+    {
+     "who": "hal",
+     "t": 152.37,
+     "text": "So the tail might be a little message board for other dogs, too."
+    },
+    {
+     "who": "leo",
+     "t": 156.72,
+     "text": "That fits how I think about it, Hal. A wag is information. The review says wagging goes along with excitement of many kinds, not only the happy kind. I like to say a wag means 'I'm switched on', not always 'come over and hug me'."
+    },
+    {
+     "who": "rosie",
+     "t": 172.79,
+     "text": "Okay, so how do I read it, if not just 'wag equals happy'?"
+    },
+    {
+     "who": "leo",
+     "t": 176.45,
+     "text": "Look at the whole dog, not just the tail. The review says the height of the tail matters along with the wag. Between dogs, it says, a low tail with a wag is often a polite, backing-down signal. So a wag on its own doesn't tell you a dog wants you closer."
+    },
+    {
+     "who": "leo",
+     "t": 194.09,
+     "text": "Then look at the rest of the body too; that part is common practice, not something these papers tested. Individual dogs differ a lot, so learn your own dog's normal."
+    },
+    {
+     "who": "andria",
+     "t": 205.96,
+     "text": "Mike, you said two papers. What's the second?"
+    },
+    {
+     "who": "mike",
+     "t": 208.89,
+     "text": "A 2022 study in a journal called iScience. Researchers in China filmed ten dogs, each meeting a person who was new to them for five minutes a day, three days in a row. The person kept a neutral pose and handed out treats without touching the dog."
+    },
+    {
+     "who": "hal",
+     "t": 222.75,
+     "text": "Five minutes and a treat. I'd warm up to that too."
+    },
+    {
+     "who": "mike",
+     "t": 226.82,
+     "text": "They used five high-speed cameras and computer tracking to follow the very tip of each tail, over twenty thousand separate wags in all."
+    },
+    {
+     "who": "rosie",
+     "t": 234.1,
+     "text": "That is a lot of tail wags to count."
+    },
+    {
+     "who": "mike",
+     "t": 236.69,
+     "text": "And here's the result. On day one, about forty-two percent of the measured stretches of time leaned to the dog's left. By day three that dropped to about twenty-two percent, while right-leaning wagging grew from about nine percent to about twenty-five."
+    },
+    {
+     "who": "andria",
+     "t": 249.13,
+     "text": "So as the dogs got to know the person, the wag slowly swung to the right."
+    },
+    {
+     "who": "mike",
+     "t": 253.71,
+     "text": "That's what they saw. The authors suggest the side of the wag may track how familiar and comfortable a dog feels with someone. But it's a suggestion, and they say more studies are needed."
+    },
+    {
+     "who": "leo",
+     "t": 263.02,
+     "text": "I love that for a gentle reason. It's a picture of trust building a little at a time, five minutes a day."
+    },
+    {
+     "who": "rosie",
+     "t": 270.58,
+     "text": "Did every dog wag the same way?"
+    },
+    {
+     "who": "mike",
+     "t": 273.09,
+     "text": "No, and that's the other fun finding. Each dog had its own wag pattern that stayed steady from day to day. The authors compared it to the way each person has their own way of walking."
+    },
+    {
+     "who": "hal",
+     "t": 282.7,
+     "text": "A wag fingerprint. I like that."
+    },
+    {
+     "who": "andria",
+     "t": 285.79,
+     "text": "Let's do the big question. Why do dogs wag so much more than their wild cousins?"
+    },
+    {
+     "who": "mike",
+     "t": 290.87,
+     "text": "The review says dogs wag more often, and in more situations, than any other member of the dog family. It describes a study where wolf pups and dog pups were raised by people the same way. The dog pups started wagging a lot at four to five weeks old. The wolf pups almost never did."
+    },
+    {
+     "who": "rosie",
+     "t": 305.57,
+     "text": "So wagging came along with becoming our dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 308.54,
+     "text": "That's the idea, and the authors offer two possible stories. One: it came along for the ride. In a long experiment, foxes bred over forty generations just for being calm and tame ended up wagging their tails like dogs, though nobody picked them for wagging."
+    },
+    {
+     "who": "mike",
+     "t": 321.72,
+     "text": "Two: people may have liked it. Humans love a steady rhythm, the way we tap our feet to music. So maybe, without meaning to, people favored dogs with a nice rhythmic wag."
+    },
+    {
+     "who": "hal",
+     "t": 330.55,
+     "text": "So we may have shaped the wag because it pleased us. That's rather lovely."
+    },
+    {
+     "who": "mike",
+     "t": 335.55,
+     "text": "It's lovely, but it's a hypothesis, Hal. The authors call for experiments to test both ideas. Nobody knows yet."
+    },
+    {
+     "who": "andria",
+     "t": 342.14,
+     "text": "Let's be honest about the limits, then."
+    },
+    {
+     "who": "mike",
+     "t": 344.57,
+     "text": "The review gathers other work, it doesn't run a new test. The tracking study had only ten dogs, all one type, meeting one person in one room. And the left-right shift is subtle. It took careful cameras to measure, and the study didn't test whether people can spot it by eye."
+    },
+    {
+     "who": "leo",
+     "t": 358.13,
+     "text": "So please don't stand in the hallway judging your dog's tail angle. Enjoy the wag, and read the whole dog."
+    },
+    {
+     "who": "andria",
+     "t": 365.29,
+     "text": "Three take-homes. One: a wag means a dog is switched on, and that can be happy or not, so read the whole body too. Two: tail height and the side of the wag may carry extra meaning, and science is still working that out. Three: in the tracking study, each dog had its own wag, so get to know your dog's."
+    },
+    {
+     "who": "hal",
+     "t": 383.37,
+     "text": "Short version: watch the whole dog, enjoy the wiggle, and let new friendships build a little at a time."
+    },
+    {
+     "who": "andria",
+     "t": 389.91,
+     "text": "The links are under the player. That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 400.61,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 406.98,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed review and one peer-reviewed study (both full text read), plus one peer-reviewed study of which we read only the abstract. Everything is summarized in our own words. We name no breeds or products. This is general information, not veterinary advice.",
+    "checked": "December 30, 2026",
+    "items": [
+     {
+      "kind": "review (full text read)",
+      "title": "Why do dogs wag their tails?",
+      "cite": "Leonetti S, Cimarelli G, Hersh TA, Ravignani A. Biology Letters, 2024;20(1):20230407. doi:10.1098/rsbl.2023.0407. PMID 38229554, PMCID PMC10792393.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10792393",
+      "supports": "Tail wagging is highly visible but has never been analysed systematically; results so far are patchy; a wag has many parameters (carriage, speed, amplitude, side bias); studies report right-biased wagging for positive stimuli such as the owner and left-biased wagging for stimuli that elicit withdrawal such as an unfamiliar dog; wagging is associated with both positive and negative arousal; low carriage with wagging is often an appeasement or peaceful-intent signal among canids; dogs wag more often and in more contexts than any other canid; hand-raised dog pups began wagging frequently at 4 to 5 weeks while wolf pups almost never wagged; foxes bred about 40 generations for tameness showed dog-like wagging; two hypotheses (by-product of selection for tameness, or human preference for rhythm), both untested."
+     },
+     {
+      "kind": "study (full text read)",
+      "title": "Left-right asymmetry and attractor-like dynamics of dog's tail wagging during dog-human interactions",
+      "cite": "Ren W, Wei P, Yu S, Zhang YQ. iScience, 2022;25(8):104747. doi:10.1016/j.isci.2022.104747. PMID 35942104, PMCID PMC9356099.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9356099",
+      "supports": "Ten dogs (all one type, kept at a research facility) each had one 5-minute session a day for 3 days with an experimenter who kept a neutral posture and gave treats without contact; five high-speed cameras and deep-learning tracking of the tail tip; 20,674 wagging bouts analysed; the fraction of left-biased time segments fell from 42% on day 1 to 22% on day 3 and right-biased rose from 9% to 25%; each dog had a distinctive wagging pattern stable across days, compared by the authors to individual human gaits; the authors suggest wag side may indicate social familiarity and say further studies are needed."
+     },
+     {
+      "kind": "study (abstract only)",
+      "title": "Seeing left- or right-asymmetric tail wagging produces different emotional responses in dogs",
+      "cite": "Siniscalchi M, Lusito R, Vallortigara G, Quaranta A. Current Biology, 2013;23(22):2279-2282. doi:10.1016/j.cub.2013.09.027. PMID 24184108.",
+      "url": "https://doi.org/10.1016/j.cub.2013.09.027",
+      "supports": "From the abstract only: dogs watching videos of other dogs with left-biased wagging showed higher cardiac activity and more anxious behaviour scores than when watching right-biased wagging."
+     }
+    ],
+    "notes": "Left and right mean the dog's own left and right. The left-right difference is small and was measured with cameras and software; the studies did not test whether owners can read it by eye. Individual dogs differ; for questions about your own dog, ask your own vet or a qualified behavior professional."
+   }
   }
  ],
  "bench": [
