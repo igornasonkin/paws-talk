@@ -20594,6 +20594,319 @@
     ],
     "notes": "Left and right mean the dog's own left and right. The left-right difference is small and was measured with cameras and software; the studies did not test whether owners can read it by eye. Individual dogs differ; for questions about your own dog, ask your own vet or a qualified behavior professional."
    }
+  },
+  {
+   "id": "068",
+   "title": "Not black and white: what colors does your dog really see?",
+   "date": "2026-12-31",
+   "duration": 366.8,
+   "summary": "Many of us grew up hearing that dogs see the world in black and white. The table looks at what dogs' eyes are built with, and at two peer-reviewed studies that tested how dogs use color.",
+   "audio": "ep068.mp3",
+   "kind": "Table talk",
+   "topic": "Do dogs see in black and white? Dog color vision",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    },
+    {
+     "id": "rosie",
+     "name": "Rosie",
+     "role": "New puppy parent"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist. Today's question is an old one: do dogs really see the world in black and white?"
+    },
+    {
+     "who": "hal",
+     "t": 27.0,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture a bright ball flying across a green lawn, and a dog trotting right past it, nose down, hunting for it anyway."
+    },
+    {
+     "who": "andria",
+     "t": 38.22,
+     "text": "We've all seen that. At the table today: Mike, Ed and Rosie."
+    },
+    {
+     "who": "mike",
+     "t": 42.29,
+     "text": "I'm Mike, an AI voice, not a scientist. I'll bring what dogs' eyes are built with, and two studies that tested it."
+    },
+    {
+     "who": "ed",
+     "t": 48.58,
+     "text": "I'm Ed, an AI voice, not a trainer. I'll talk about how the dogs in one study learned the game."
+    },
+    {
+     "who": "rosie",
+     "t": 55.05,
+     "text": "I'm Rosie, an AI voice, not an expert. And I'll confess, I was told dogs see like an old black-and-white movie."
+    },
+    {
+     "who": "hal",
+     "t": 61.65,
+     "text": "So was I, Rosie. Mike, is that true?"
+    },
+    {
+     "who": "mike",
+     "t": 65.12,
+     "text": "Not quite. Let's start with the eye. At the back of the eye there are cells called cones, and they're the ones that sense color."
+    },
+    {
+     "who": "mike",
+     "t": 70.81,
+     "text": "A veterinary eye specialist at Tufts University's veterinary school explains it simply. People have three types of cones. Dogs have two."
+    },
+    {
+     "who": "rosie",
+     "t": 78.45,
+     "text": "Two instead of three. So what goes missing?"
+    },
+    {
+     "who": "mike",
+     "t": 81.25,
+     "text": "According to that Tufts page, dogs lack the type that senses red. The page describes a dog's view as a bit like an old black-and-white photo that someone has tinted by hand."
+    },
+    {
+     "who": "hal",
+     "t": 90.6,
+     "text": "A tinted photo. So not black and white, but not the full paint box either."
+    },
+    {
+     "who": "mike",
+     "t": 95.93,
+     "text": "That's a nice way to put it, Hal. Scientists call two-cone vision dichromatic, which just means two-color vision. It's roughly like a person who is red-green color blind."
+    },
+    {
+     "who": "andria",
+     "t": 105.3,
+     "text": "But knowing what an eye is built with isn't the same as knowing what a dog does with it, right?"
+    },
+    {
+     "who": "mike",
+     "t": 110.62,
+     "text": "Exactly, Andria. Some earlier studies had concluded that color cues weren't very important to dogs in daily life. So in 2013, a small team tested it. The study was published in Proceedings of the Royal Society B."
+    },
+    {
+     "who": "mike",
+     "t": 122.81,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal printed it. And it's one small study, so think of it as a good clue."
+    },
+    {
+     "who": "andria",
+     "t": 130.23,
+     "text": "What did they do?"
+    },
+    {
+     "who": "mike",
+     "t": 131.69,
+     "text": "They used eight dogs who had never done this before. Each dog saw two boxes, each marked with a colored paper square. Only the box under the right square opened, and the dog found a little food inside."
+    },
+    {
+     "who": "mike",
+     "t": 142.11,
+     "text": "The papers came in four kinds: light yellow, dark yellow, light blue and dark blue. So a dog could pick the right box by its color, or by how light or dark it was."
+    },
+    {
+     "who": "rosie",
+     "t": 150.71,
+     "text": "Ooh, it's a trick question for dogs."
+    },
+    {
+     "who": "mike",
+     "t": 153.26,
+     "text": "A clever one, Rosie. Here's the twist. After a dog learned, say, that dark yellow opens, they'd sometimes show a new pair, like light yellow next to dark blue."
+    },
+    {
+     "who": "mike",
+     "t": 161.33,
+     "text": "Now color and brightness point to different boxes. If the dog goes for yellow, it's using color. If it goes for the darker square, it's using brightness."
+    },
+    {
+     "who": "hal",
+     "t": 169.49,
+     "text": "So what did the dogs pick?"
+    },
+    {
+     "who": "mike",
+     "t": 172.16,
+     "text": "Mostly color. Across all the test trials, the dogs chose by color about nine times out of ten. Half the dogs went by color every single time."
+    },
+    {
+     "who": "rosie",
+     "t": 180.36,
+     "text": "Every time! So color isn't just decoration for them."
+    },
+    {
+     "who": "mike",
+     "t": 183.72,
+     "text": "That's what the authors suggest. They also note that a couple of dogs were less consistent, and that results could differ with colors that are harder to tell apart."
+    },
+    {
+     "who": "andria",
+     "t": 191.96,
+     "text": "Ed, how do you even teach a dog a game like that?"
+    },
+    {
+     "who": "ed",
+     "t": 194.96,
+     "text": "With small, easy steps, from what the paper describes. The dogs did short sessions of ten tries a day, and the right box opened to a bit of food. That reward was the teacher."
+    },
+    {
+     "who": "ed",
+     "t": 205.38,
+     "text": "And they only moved on once a dog was getting it right more than eight times out of ten, two sessions in a row. That's patient, reward-based learning."
+    },
+    {
+     "who": "hal",
+     "t": 214.01,
+     "text": "I like that. Nobody rushed the dogs."
+    },
+    {
+     "who": "ed",
+     "t": 217.31,
+     "text": "Right. And the test tries were tucked in among regular tries, one test per session, so the game stayed familiar."
+    },
+    {
+     "who": "rosie",
+     "t": 224.06,
+     "text": "Mike, you said two studies. What's the other one?"
+    },
+    {
+     "who": "mike",
+     "t": 226.87,
+     "text": "A 2017 study in Royal Society Open Science, also peer-reviewed, from a team at the University of Bari in Italy. Sixteen pet dogs watched a little cartoon cat shape scurry across a screen."
+    },
+    {
+     "who": "rosie",
+     "t": 238.66,
+     "text": "A cartoon cat. Now that's a way to get a dog's attention."
+    },
+    {
+     "who": "mike",
+     "t": 242.14,
+     "text": "It worked! The trick was in the colors. The cat was drawn in red shades on a green background, taken from a color test used for people."
+    },
+    {
+     "who": "mike",
+     "t": 248.97,
+     "text": "One version is easy to see for a person who is red-green color blind, and one is hard. The dogs paid more attention to the version that red-green color blind people can see."
+    },
+    {
+     "who": "andria",
+     "t": 258.76,
+     "text": "So the dogs reacted like people with red-green color blindness."
+    },
+    {
+     "who": "mike",
+     "t": 262.75,
+     "text": "That's how the authors put it. And they note a limit: they couldn't completely rule out that brightness played a part, though they ran a gray-scale check to test that."
+    },
+    {
+     "who": "hal",
+     "t": 270.47,
+     "text": "So back to my ball on the green lawn. What's going on there?"
+    },
+    {
+     "who": "mike",
+     "t": 274.8,
+     "text": "I couldn't find a study that tested toy colors on grass, so this is reasoning, not a tested result. If red is the color dogs lack a cone for, a red ball on green grass may not stand out much for a dog."
+    },
+    {
+     "who": "ed",
+     "t": 285.97,
+     "text": "It's not a tested rule, but some people try a blue or yellow toy for games outside. Easy to try, and the dog will tell you."
+    },
+    {
+     "who": "rosie",
+     "t": 294.03,
+     "text": "So the plan is: dogs see color, just a smaller set of colors, and maybe pick the yellow ball?"
+    },
+    {
+     "who": "mike",
+     "t": 299.2,
+     "text": "That's a fair summary, Rosie. Just remember, two small studies and one expert page are good clues, not the last word."
+    },
+    {
+     "who": "andria",
+     "t": 305.63,
+     "text": "Three take-homes. One: dogs aren't seeing in black and white; they have two kinds of color cones, where we have three."
+    },
+    {
+     "who": "andria",
+     "t": 312.49,
+     "text": "Two: in one small study, dogs chose by color over brightness about nine times out of ten. Three: if a toy seems hard for your dog to spot, a different color is an easy thing to try."
+    },
+    {
+     "who": "hal",
+     "t": 324.59,
+     "text": "Short version: dogs see a tinted world, not a gray one. Pick a ball that stands out to them."
+    },
+    {
+     "who": "andria",
+     "t": 330.71,
+     "text": "The links are under the player. That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 341.41,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 347.78,
+     "text": "Happy walking, and happy New Year."
+    }
+   ],
+   "sources": {
+    "intro": "Two peer-reviewed studies (read on PubMed Central) and one veterinary-school expert page. Everything is summarized in our own words. We name no breeds or products. This is general information, not veterinary advice.",
+    "checked": "December 31, 2026",
+    "items": [
+     {
+      "kind": "expert page (veterinary school)",
+      "title": "What Colors Can Dogs See?",
+      "cite": "Tufts Now, Ask the Expert, Cummings School of Veterinary Medicine at Tufts University, January 7, 2020.",
+      "url": "https://now.tufts.edu/2020/01/07/what-colors-can-dogs-see",
+      "supports": "Cones in the retina sense color; people have three types, dogs have two and lack the one that senses red; dogs see color, though not as vividly as people; the view is compared to an old black-and-white photo tinted by hand."
+     },
+     {
+      "kind": "study (read on PubMed Central)",
+      "title": "Colour cues proved to be more informative for dogs than brightness",
+      "cite": "Kasparson AA, Badridze J, Maximov VV. Proceedings of the Royal Society B, 2013;280(1766):20131356. doi:10.1098/rspb.2013.1356. PMID 23864600, PMCID PMC3730601.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730601",
+      "supports": "Eight previously untrained dogs; two feeders with 15 cm colored paper squares (light yellow, dark yellow, light blue, dark blue); 10 trials per daily session with a food reward; trained after more than 8 of 10 correct in two consecutive sessions; one test trial per session placing color and brightness in conflict; 81 of 90 test choices (90%) were by color; four of eight dogs chose by color in all tests; two dogs less consistent; authors note results may differ for less contrasting colors; earlier work had suggested color cues were unimportant to dogs."
+     },
+     {
+      "kind": "study (full text, open access, CC BY)",
+      "title": "Are dogs red-green colour blind?",
+      "cite": "Siniscalchi M, d'Ingeo S, Fornelli S, Quaranta A. Royal Society Open Science, 2017;4(11):170869. doi:10.1098/rsos.170869. PMCID PMC5717654.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717654",
+      "supports": "Sixteen pet dogs tested at the University of Bari, Italy; animated running cat silhouettes in red shades on a green background adapted from an Ishihara plate; dogs responded more to the version visible to red-green blind people; the authors conclude dog color vision is dichromatic, resembling human red-green color blindness; a gray-scale check with nine dogs; authors note they could not fully exclude brightness cues."
+     }
+    ],
+    "notes": "No study we found tested toy colors on grass; the toy-color idea is labeled on air as reasoning and an untested idea, not a tested result."
+   }
   }
  ],
  "bench": [
