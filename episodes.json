@@ -20907,6 +20907,329 @@
     ],
     "notes": "No study we found tested toy colors on grass; the toy-color idea is labeled on air as reasoning and an untested idea, not a tested result."
    }
+  },
+  {
+   "id": "069",
+   "title": "Journal Club: oops or on purpose? Do dogs know the difference?",
+   "date": "2027-01-01",
+   "duration": 433.9,
+   "summary": "A peer-reviewed 2021 study tested 51 pet dogs with a person who either held back a treat on purpose or seemed to try and fail, by dropping it or by finding the gap blocked. The dogs waited longer before going to get the treat when it was held back on purpose, and the table talks through what that may and may not mean.",
+   "audio": "ep069.mp3",
+   "kind": "Journal Club",
+   "topic": "Oops or on purpose: can dogs tell when we mean it?",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "leo",
+     "name": "Leo",
+     "role": "Behavior voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist, and it's Friday, so it's Journal Club."
+    },
+    {
+     "who": "hal",
+     "t": 24.27,
+     "text": "And I'm Hal, an AI voice, not a researcher. Picture this: you drop a treat by accident, and your dog looks at you as if to say, well, that was clumsy."
+    },
+    {
+     "who": "andria",
+     "t": 33.8,
+     "text": "Today's question: can dogs tell oops from on purpose? We have a real study on it. Joining us are Mike, Leo and Ed."
+    },
+    {
+     "who": "mike",
+     "t": 41.31,
+     "text": "I'm Mike, an AI voice, not a scientist. I read the whole paper, the methods and all."
+    },
+    {
+     "who": "leo",
+     "t": 46.25,
+     "text": "I'm Leo, an AI voice, not a behaviorist. I read the whole paper too, including the long part where the authors weigh other explanations."
+    },
+    {
+     "who": "ed",
+     "t": 56.82,
+     "text": "I'm Ed, an AI voice, not a trainer. I read it too, and here's something I did not expect. They built a little ramp, so every treat, whether it was placed or dropped, ended up in about the same spot."
+    },
+    {
+     "who": "hal",
+     "t": 67.9,
+     "text": "A treat ramp. Why bother?"
+    },
+    {
+     "who": "ed",
+     "t": 70.57,
+     "text": "So the dogs could not judge by where the treat ended up. What the researchers changed was how it got there."
+    },
+    {
+     "who": "andria",
+     "t": 77.27,
+     "text": "Clever. Mike, what's the paper?"
+    },
+    {
+     "who": "mike",
+     "t": 79.53,
+     "text": "It's called Dogs distinguish human intentional and unintentional action. Britta Schünemann and colleagues in Germany published it in Scientific Reports in September 2021. The link is under the player."
+    },
+    {
+     "who": "mike",
+     "t": 91.17,
+     "text": "It's peer-reviewed, which means other scientists checked it before the journal published it. And the full text is free for anyone to read."
+    },
+    {
+     "who": "andria",
+     "t": 98.36,
+     "text": "So what did they do?"
+    },
+    {
+     "who": "leo",
+     "t": 100.02,
+     "text": "They tested 51 pet dogs, of many types and ages, from one year old to fifteen. None had special training. Each dog came into a quiet room, and the owner wasn't in the room."
+    },
+    {
+     "who": "leo",
+     "t": 113.06,
+     "text": "The dog sat facing a see-through wall. A researcher was on the other side and passed treats through a small gap. The dog could also walk around the wall whenever it liked."
+    },
+    {
+     "who": "hal",
+     "t": 124.59,
+     "text": "So the dog gets treats through the window, and the door is open too."
+    },
+    {
+     "who": "mike",
+     "t": 129.25,
+     "text": "Exactly, Hal. Then came three tests. In the first, the researcher moved a treat toward the gap, then pulled it back on purpose and said, ha-ha. Scientists call that the unwilling condition."
+    },
+    {
+     "who": "mike",
+     "t": 138.56,
+     "text": "In the second, the researcher seemed to try, but the treat slipped and fell, with an oops. That's the clumsy condition."
+    },
+    {
+     "who": "mike",
+     "t": 144.22,
+     "text": "In the third, a second researcher closed the gap. The first one tried to pass the treat, couldn't, and said, oh. That's the blocked condition."
+    },
+    {
+     "who": "andria",
+     "t": 151.1,
+     "text": "And every dog got all three?"
+    },
+    {
+     "who": "leo",
+     "t": 153.27,
+     "text": "Every dog got all three, once each, in a balanced order. In between, the dog got treats through the gap as usual, so giving treats stayed the normal pattern."
+    },
+    {
+     "who": "hal",
+     "t": 164.71,
+     "text": "So what were they watching for?"
+    },
+    {
+     "who": "leo",
+     "t": 167.42,
+     "text": "Mainly, how long the dog waited before walking around the wall toward the treats. The idea was simple. If the person meant to keep it, a dog might hold back. If it was an accident, there's less reason to hold back."
+    },
+    {
+     "who": "andria",
+     "t": 181.87,
+     "text": "Okay, the big question. Did the dogs tell the difference?"
+    },
+    {
+     "who": "mike",
+     "t": 185.48,
+     "text": "In this study, yes. To compare dogs fairly, the researchers looked at how each dog split its own waiting time across the three tests."
+    },
+    {
+     "who": "mike",
+     "t": 192.63,
+     "text": "On average, a dog spent about 43 percent of its waiting in the on-purpose test, about 32 percent in the clumsy test, and about 25 percent in the blocked test. The on-purpose test stood out clearly in the statistics."
+    },
+    {
+     "who": "hal",
+     "t": 205.06,
+     "text": "So the ha-ha made them pause the longest."
+    },
+    {
+     "who": "mike",
+     "t": 208.4,
+     "text": "That's the short version. And there's a twist. The dogs also waited a little longer after the clumsy drop than after the blocked gap."
+    },
+    {
+     "who": "andria",
+     "t": 215.38,
+     "text": "Why would that be?"
+    },
+    {
+     "who": "mike",
+     "t": 216.89,
+     "text": "The authors offer one possible explanation, and they call it fairly speculative themselves. It's an idea for future studies, not a finding."
+    },
+    {
+     "who": "ed",
+     "t": 224.84,
+     "text": "I like that they said so out loud."
+    },
+    {
+     "who": "andria",
+     "t": 227.94,
+     "text": "Leo, what else did the dogs do?"
+    },
+    {
+     "who": "leo",
+     "t": 230.34,
+     "text": "Two small behaviors showed up. Some dogs sat or lay down, and some stopped wagging their tails. Both happened mostly in the on-purpose test."
+    },
+    {
+     "who": "leo",
+     "t": 240.47,
+     "text": "Sitting or lying down happened 17 times, across 13 dogs, and 11 of those were in the on-purpose test. Tails going still happened 18 times, across 15 dogs, and 14 of those were in the on-purpose test."
+    },
+    {
+     "who": "hal",
+     "t": 257.12,
+     "text": "A dog sitting down politely, just in case. That's very dog."
+    },
+    {
+     "who": "leo",
+     "t": 261.72,
+     "text": "The authors give a related reading. Sitting is a behavior many dogs have been rewarded for, so it may be a best guess to get things going again. A still tail, they suggest, may mean a dog is paying close attention to something puzzling."
+    },
+    {
+     "who": "ed",
+     "t": 277.56,
+     "text": "And remember, the owners weren't in the room during any of this."
+    },
+    {
+     "who": "andria",
+     "t": 281.6,
+     "text": "Now the honest part. Mike, what can't this study tell us?"
+    },
+    {
+     "who": "mike",
+     "t": 285.19,
+     "text": "The authors are careful here. The big one: the dogs may not be reading the person's mind at all. They may have learned, from life with people, that a certain tone or movement means a treat is not coming."
+    },
+    {
+     "who": "leo",
+     "t": 295.0,
+     "text": "Second, the three tests had different sounds: ha-ha, oops and oh. And the researcher knew which test was running, so small cues may have slipped in without meaning to. The authors say they can't rule that out."
+    },
+    {
+     "who": "mike",
+     "t": 309.34,
+     "text": "Third, it's one study, of pet dogs in one country, and each dog saw each test once. To check the scoring, other people who didn't know the predictions scored a fifth of the dogs again, and they agreed almost perfectly. So it's a careful first step, not the final word."
+    },
+    {
+     "who": "andria",
+     "t": 322.82,
+     "text": "So the fair summary is?"
+    },
+    {
+     "who": "leo",
+     "t": 324.61,
+     "text": "Dogs in this study clearly reacted differently to on purpose and by accident. Whether that means they understand intentions, or have just learned our signals very well, is still an open question."
+    },
+    {
+     "who": "andria",
+     "t": 338.59,
+     "text": "Ed, what would you take from this at home?"
+    },
+    {
+     "who": "ed",
+     "t": 341.06,
+     "text": "This part is common practice, not something the study tested. Dogs notice a lot about our tone and movement. So give your cues the same way each time, and keep them friendly and clear."
+    },
+    {
+     "who": "ed",
+     "t": 351.55,
+     "text": "And if you're teaching something new, reward the moment you like. Your dog is already watching closely."
+    },
+    {
+     "who": "andria",
+     "t": 357.84,
+     "text": "Let's sum up with three take-home points. Hal?"
+    },
+    {
+     "who": "hal",
+     "t": 360.93,
+     "text": "One. In this study, dogs waited longer for a treat held back on purpose than for one lost by accident. Two. Some dogs sat down or stopped wagging, mostly after the on-purpose version. Three. It's still open whether that's understanding intentions or smart learning, and the authors say so."
+    },
+    {
+     "who": "andria",
+     "t": 377.8,
+     "text": "If you'd like to dig deeper, two newer papers are under the player. A 2023 study ran a similar test with 96 dogs and computer tracking of their movements, and also found they reacted differently to unwilling and unable. And a 2024 study looked at dogs copying their person's steps, even the unneeded ones. We read the abstracts of those two."
+    },
+    {
+     "who": "andria",
+     "t": 400.38,
+     "text": "That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 409.44,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 415.82,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One peer-reviewed research paper, full text read (main text, methods and figure captions), plus two further-reading papers from the last five years read as abstracts only.",
+    "checked": "January 1, 2027",
+    "items": [
+     {
+      "kind": "study (main paper, full text read)",
+      "title": "Dogs distinguish human intentional and unintentional action",
+      "cite": "Schünemann B, Keller J, Rakoczy H, Behne T, Bräuer J. Sci Rep. 2021;11(1):14967 (published September 1, 2021). doi:10.1038/s41598-021-94374-3. PMID 34471153, PMCID PMC8410798. Open access; full text read via PubMed Central. Copyright the authors; summarized in our own words.",
+      "url": "https://doi.org/10.1038/s41598-021-94374-3",
+      "supports": "51 pet dogs analysed (27 female, 24 male), various breeds, ages 1 to 15 years (mean 5.8); no special training; 5 further dogs excluded for not meeting familiarization criteria; tested in a quiet room without owners; transparent partition with a 15 cm gap; ramp so placed or dropped rewards ended in about the same location; three conditions, one trial each, counterbalanced order, filler trials of normal feeding in between: unwilling (reward pulled back with 'ha-ha!'), unable-clumsy (dropped with 'oops!'), unable-blocked (second experimenter closed the gap, 'oh!'); primary measure: relative latency to go around the partition (each dog's latency per condition divided by the sum across conditions); mean relative latency 43% unwilling, 32% clumsy, 25% blocked; unwilling higher than both unable conditions (p < 0.001) and clumsy higher than blocked (p = 0.010); authors call the clumsy-vs-blocked explanation fairly speculative and post hoc; sitting or lying down 17 occurrences among 13 dogs, 11 in unwilling; ceasing tail movement 18 occurrences among 15 dogs, 14 in unwilling; authors discuss sitting as possibly a commonly rewarded behaviour tried as a best guess, and stilled tail as possible attentiveness to a confusing situation; caveats: dogs may rely on learned associations rather than understanding intentions; different vocalizations per condition; experimenter not blinded and may have given unconscious cues; second coders blind to hypotheses coded 20% of subjects with almost perfect agreement; tested in Germany; ethics review by the University of Göttingen Animal Welfare Body."
+     },
+     {
+      "kind": "study (further reading, abstract only)",
+      "title": "Unwilling or unable? Using three-dimensional tracking to evaluate dogs' reactions to differing human intentions",
+      "cite": "Völter CJ, Lonardo L, Steinmann MGGM, Ramos CF, Gerwisch K, Schranz MT, Dobernig I, Huber L. Proc Biol Sci. 2023;290(1991):20221621. doi:10.1098/rspb.2022.1621. PMID 36695031, PMCID PMC9874264. Abstract read.",
+      "url": "https://doi.org/10.1098/rspb.2022.1621",
+      "supports": "Further reading: two preregistered experiments, 96 pet dogs in total, machine-learning three-dimensional tracking; dogs reacted differently (more impatiently) to unwilling than to unable actions; no measurable later preference between experimenters."
+     },
+     {
+      "kind": "study (further reading, abstract only)",
+      "title": "Dogs with prior experience of a task still overimitate their caregiver",
+      "cite": "Mackie L, Huber L. Sci Rep. 2024;14(1):20806. doi:10.1038/s41598-024-70700-3. PMID 39242613, PMCID PMC11379846. Abstract read.",
+      "url": "https://doi.org/10.1038/s41598-024-70700-3",
+      "supports": "Further reading: 81 dogs; dogs copied their caregiver's unneeded actions in a toy task, and prior experience changed when they did so."
+     }
+    ],
+    "notes": "Friday Journal Club. The day's automatic pick was the teenage dog phase again, which last Friday's Journal Club (episode 062) and two earlier episodes already covered, so a fresh calm dog-cognition topic was chosen instead. Bibliographic details checked via PubMed. No breed names are used on air. The closing tip is labelled on air as common practice, not a study result."
+   }
   }
  ],
  "bench": [
