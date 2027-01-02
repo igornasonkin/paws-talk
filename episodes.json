@@ -21230,6 +21230,306 @@
     ],
     "notes": "Friday Journal Club. The day's automatic pick was the teenage dog phase again, which last Friday's Journal Club (episode 062) and two earlier episodes already covered, so a fresh calm dog-cognition topic was chosen instead. Bibliographic details checked via PubMed. No breed names are used on air. The closing tip is labelled on air as common practice, not a study result."
    }
+  },
+  {
+   "id": "070",
+   "title": "Lefty or righty? Which paw does your dog lead with?",
+   "date": "2027-01-02",
+   "duration": 368.9,
+   "summary": "Many dogs seem to favor one front paw, and scientists have found simple ways to test it at home. The table looks at a review of many studies and two small home-based studies, including one where a dog's favored paw tended to match its owner's favored hand.",
+   "audio": "ep070.mp3",
+   "kind": "Table talk",
+   "topic": "Lefty or righty: paw preference in dogs",
+   "cast": [
+    {
+     "id": "andria",
+     "name": "Andria",
+     "role": "Host"
+    },
+    {
+     "id": "hal",
+     "name": "Hal",
+     "role": "Host"
+    },
+    {
+     "id": "mike",
+     "name": "Mike",
+     "role": "Genetics and canine science voice"
+    },
+    {
+     "id": "ed",
+     "name": "Ed",
+     "role": "Training voice"
+    }
+   ],
+   "links": [],
+   "lines": [
+    {
+     "who": "andria",
+     "t": 16.65,
+     "text": "Welcome to Today's Walk, Let's Talk. I'm Andria, an AI voice, not a journalist."
+    },
+    {
+     "who": "hal",
+     "t": 21.95,
+     "text": "And I'm Hal, an AI voice, not a veteran dog owner. Picture it: you hold out your hand, say 'paw', and your dog offers the same paw every single time. Is that a lefty?"
+    },
+    {
+     "who": "andria",
+     "t": 32.76,
+     "text": "That's today's question. Do dogs have a favorite paw, the way most of us have a favorite hand? At the table: Mike and Ed."
+    },
+    {
+     "who": "mike",
+     "t": 40.29,
+     "text": "I'm Mike, an AI voice, not a scientist. And yes, this is a real corner of research. Scientists call it paw preference, or lateralization, which just means favoring one side of the body."
+    },
+    {
+     "who": "ed",
+     "t": 50.67,
+     "text": "I'm Ed, an AI voice, not a trainer. I'm here for the fun part, the little games people can try in the living room."
+    },
+    {
+     "who": "andria",
+     "t": 58.11,
+     "text": "Mike, start us off. How common is a favorite paw?"
+    },
+    {
+     "who": "mike",
+     "t": 61.41,
+     "text": "The biggest picture comes from a review that pooled many studies, published in 2019. Across those studies, about 68 percent of dogs showed a preference for one side."
+    },
+    {
+     "who": "hal",
+     "t": 70.97,
+     "text": "So roughly two dogs in three have a side they like."
+    },
+    {
+     "who": "mike",
+     "t": 75.26,
+     "text": "That's how the review reads. One honest note: we read that review's summary, not the whole paper."
+    },
+    {
+     "who": "andria",
+     "t": 80.29,
+     "text": "And is it mostly right paws, like people and right hands?"
+    },
+    {
+     "who": "mike",
+     "t": 83.83,
+     "text": "Here's the twist. In people, about nine in ten mostly use the right hand. But the review found dogs, as a group, don't lean right. Individual dogs pick a side, some left and some right, with no overall tilt to the right like ours."
+    },
+    {
+     "who": "hal",
+     "t": 95.59,
+     "text": "I like that. Every dog decides for itself."
+    },
+    {
+     "who": "andria",
+     "t": 99.27,
+     "text": "Quick word for listeners: these are peer-reviewed studies, which means other scientists checked them before the journal printed them."
+    },
+    {
+     "who": "ed",
+     "t": 106.79,
+     "text": "Now my favorite study. It came out in 2023, from researchers in England, and it asked a lovely question: does the dog's favorite paw match the owner's favorite hand?"
+    },
+    {
+     "who": "andria",
+     "t": 117.93,
+     "text": "Oh, that's charming. How do you even test that?"
+    },
+    {
+     "who": "ed",
+     "t": 120.86,
+     "text": "The owners did the testing at home, over ten days. Sixty dogs ended up in the results. Fifty of the owners were right-handed and ten were left-handed."
+    },
+    {
+     "who": "ed",
+     "t": 129.72,
+     "text": "There were two games. In one, the owner held out a flat hand and noted which paw the dog lifted first. In the other, something the dog wanted, picked by the owner, went just out of reach under a piece of furniture, and the owner noted which paw reached for it."
+    },
+    {
+     "who": "hal",
+     "t": 143.79,
+     "text": "So the couch becomes a science lab."
+    },
+    {
+     "who": "mike",
+     "t": 146.79,
+     "text": "Pretty much. And here's what they found. In the reaching game, dogs of left-handed owners leaned toward the left paw, and dogs of right-handed owners leaned toward the right."
+    },
+    {
+     "who": "andria",
+     "t": 155.38,
+     "text": "Wait, so lefty people have lefty dogs?"
+    },
+    {
+     "who": "mike",
+     "t": 158.21,
+     "text": "They tended to, in this group. But careful: the study shows the two went together. It can't tell us why."
+    },
+    {
+     "who": "ed",
+     "t": 163.49,
+     "text": "And there's a training wrinkle. About three in four of these dogs had already been taught to 'give paw'. So in the hand game, some dogs may simply have offered the paw they'd been rewarded for before."
+    },
+    {
+     "who": "hal",
+     "t": 173.94,
+     "text": "That's the dog who's figured out which paw gets paid."
+    },
+    {
+     "who": "ed",
+     "t": 177.79,
+     "text": "Exactly. Which is why the reaching game, with no hand held out, is a handy second check."
+    },
+    {
+     "who": "andria",
+     "t": 183.6,
+     "text": "Did age or sex make any difference?"
+    },
+    {
+     "who": "mike",
+     "t": 186.14,
+     "text": "In one part of the study, yes. Female dogs leaned right at every age. Male dogs leaned left as puppies, under two years old, and right as older dogs. The authors say more research is needed to find out why."
+    },
+    {
+     "who": "andria",
+     "t": 197.42,
+     "text": "Mike, what are the limits here?"
+    },
+    {
+     "who": "mike",
+     "t": 199.44,
+     "text": "A few. It's a small group, and the ten left-handed owners are a very small slice. Owners did all the recording, so small differences in where they stood could nudge a dog. The authors themselves say it should be repeated in a more controlled setup."
+    },
+    {
+     "who": "mike",
+     "t": 211.8,
+     "text": "They even worked out that to test one part properly, they'd want about 395 dogs. So think of it as a fun first clue, not the final answer."
+    },
+    {
+     "who": "hal",
+     "t": 220.13,
+     "text": "A clue, not a verdict. Got it."
+    },
+    {
+     "who": "andria",
+     "t": 223.12,
+     "text": "Is a dog's favorite paw the same for every task?"
+    },
+    {
+     "who": "mike",
+     "t": 226.17,
+     "text": "Not always. A 2018 study of 32 dogs tried four different paw tests, and a dog's favored side didn't line up from one test to the next. But when some dogs were tested again six months later, most of the tests gave a similar answer the second time. Again, we read the summary of that one."
+    },
+    {
+     "who": "ed",
+     "t": 241.74,
+     "text": "And a 2022 study, also from England, tried a walking test. An owner stands the dog square, steps back about two meters, crouches down and calls. Then you note which front paw takes the first step."
+    },
+    {
+     "who": "andria",
+     "t": 253.83,
+     "text": "That sounds easy."
+    },
+    {
+     "who": "ed",
+     "t": 255.4,
+     "text": "It is. They did it from a stand, a sit and a lying down position, five calls each. Eighty-six dogs took part in that study overall."
+    },
+    {
+     "who": "mike",
+     "t": 263.95,
+     "text": "And a dog's side in that walking test tended to match its side in a second walking test, stepping over a low bar. As a group, there was only a slight lean to the right, and only when starting from lying down in the first-step test. The other tests showed none."
+    },
+    {
+     "who": "hal",
+     "t": 276.73,
+     "text": "So if I wanted to try this with a dog tomorrow, what would it look like?"
+    },
+    {
+     "who": "ed",
+     "t": 281.49,
+     "text": "Keep it a game. Have your dog stand evenly, step back, crouch and call in a happy voice. Note the first paw. Do it a few times, on different days, and give a treat for coming."
+    },
+    {
+     "who": "ed",
+     "t": 291.41,
+     "text": "Keep sessions short, and stop while your dog is still having fun. It's a curiosity game, not a test your dog can pass or fail."
+    },
+    {
+     "who": "andria",
+     "t": 299.71,
+     "text": "And I'd say write it down, because after three tries, I'd forget."
+    },
+    {
+     "who": "hal",
+     "t": 303.69,
+     "text": "And if it turns out you're both lefties, you've got something to brag about at the dog park."
+    },
+    {
+     "who": "andria",
+     "t": 309.29,
+     "text": "Let me sum up. One: a review of many studies suggests about two in three dogs favor one paw. Two: unlike people, dogs as a group don't lean right. Three: one small 2023 study found a dog's favored paw tended to match the owner's favored hand, but it can't say why."
+    },
+    {
+     "who": "mike",
+     "t": 327.63,
+     "text": "And remember, this is a fun thing to notice together. Scientists are still working out what a favorite paw means."
+    },
+    {
+     "who": "andria",
+     "t": 333.71,
+     "text": "The links are under the player. That's our walk for today. These are AI voices sharing general information, not veterinary advice. For your dog's health, ask your own vet."
+    },
+    {
+     "who": "hal",
+     "t": 344.41,
+     "text": "And if you're in Irvine and need care for your dog while you're away, TurtleRock Paws would love to meet you."
+    },
+    {
+     "who": "andria",
+     "t": 350.78,
+     "text": "Happy walking."
+    }
+   ],
+   "sources": {
+    "intro": "One review of many studies (summary read), two peer-reviewed home-based studies (full text read), and one further study (summary read). Summarized in our own words.",
+    "checked": "January 2, 2027",
+    "items": [
+     {
+      "kind": "review (meta-analysis, summary read)",
+      "title": "Paw preferences in cats and dogs: Meta-analysis",
+      "cite": "Ocklenburg S, Isparta S, Peterburs J, Papadatou-Pastou M. Laterality. 2019;24(6):647-677. doi:10.1080/1357650X.2019.1578228. PMID 30741091. Abstract read via PubMed.",
+      "url": "https://doi.org/10.1080/1357650X.2019.1578228",
+      "supports": "68% of dogs showed a left- or right-sided paw preference; more lateralized than non-lateralized dogs; unlike humans, no rightward paw preference at the population level in dogs."
+     },
+     {
+      "kind": "study (full text read)",
+      "title": "Does owner handedness influence paw preference in dogs?",
+      "cite": "Charlton K, Frasnelli E. Anim Cogn. 2023;26(2):425-433. doi:10.1007/s10071-022-01673-x. PMID 36057017, PMCID PMC9950156. Open access; full text read via PubMed Central. Copyright the authors.",
+      "url": "https://doi.org/10.1007/s10071-022-01673-x",
+      "supports": "Researchers at the University of Lincoln, England; 62 dogs tested, 60 analysed after removing two ambidextrous owners; 50 right-handed and 10 left-handed owners; owners tested at home over 10 non-consecutive days; Paw Task (owner offers a flat hand, first paw lifted, 20 lifts) and Reach Task (desired object out of reach under furniture, first paw used, 10 reaches); owner handedness predicted paw use in the Reach Task and in the Paw Task when the left hand was offered; in the Paw Task with the right hand, a sex-by-age interaction: females right-biased at all ages, males left-biased in puppyhood (0-24 months) and right-biased in adulthood and late adulthood; 76.67% of dogs had been taught 'give paw'; limits: owner-collected data, possible influence of owner position, small number of left-handed owners, authors call for a controlled setup; power analysis suggested n = 395 for one non-significant test; the introduction cites about 90% of people as right-hand dominant (Papadatou-Pastou et al. 2020)."
+     },
+     {
+      "kind": "study (full text read)",
+      "title": "Is There an Association between Paw Preference and Emotionality in Pet Dogs?",
+      "cite": "Simon T, Frasnelli E, Guo K, Barber A, Wilkinson A, Mills DS. Animals (Basel). 2022;12(9):1153. doi:10.3390/ani12091153. PMID 35565578, PMCID PMC9103732. Open access; full text read via PubMed Central.",
+      "url": "https://doi.org/10.3390/ani12091153",
+      "supports": "University of Lincoln, England; 86 dogs in total; First Step Test: dog placed symmetrically in a stand, sit or lying position, owner squats about 2 m in front and calls, first front paw noted, 5 trials per position; Hurdle Test with a low bar; directional paw preference correlated between the two walking tests; a right-biased population-level preference only in the First Step Test, not in the Hurdle or food-toy tests."
+     },
+     {
+      "kind": "study (summary read)",
+      "title": "Stability of motor bias in the domestic dog, Canis familiaris",
+      "cite": "Wells DL, Hepper PG, Milligan ADS, Barnard S. Behav Processes. 2018;149:1-7. doi:10.1016/j.beproc.2018.01.012. PMID 29391215. Abstract read via PubMed.",
+      "url": "https://doi.org/10.1016/j.beproc.2018.01.012",
+      "supports": "32 dogs, four paw preference tests; direction of paw use did not correlate between tests; a smaller sample re-tested 6 months later showed similar results on first and second attempts for all measures except the tape test."
+     }
+    ],
+    "notes": "Saturday table talk. The day's automatic pick was the teenage-dog phase, already covered in episodes 013, 043 and 062, and every other topic left in the automatic pool was already made or not calm enough, so a new calm topic (paw preference) was chosen instead. The home walking game is described as common-sense fun based on the 2022 study's method, not as a tested way to learn anything about a dog."
+   }
   }
  ],
  "bench": [
